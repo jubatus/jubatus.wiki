@@ -5,9 +5,9 @@ https://gist.github.com/3930022
 
 1. 出力形式
 以下の2つが選べること
- - stderr
+ - stderr:
   (LogToStderr) 
- - ファイル
+ - ファイル:
   ファイル名は、以下の形式とする。
   [プロセス名].[name].[IP].[ポート].[ServerityName]
   IPとポートは、ZKに登録されているものとする
@@ -49,3 +49,5 @@ https://gist.github.com/3930022
  - mixの開始,終了
  - keeper: ZK のキャッシュ更新情報
  - プロセス終了
+ - (将来的には) リクエスト送信元の client を特定する情報 (IP:port 等)
+    - 現在は msgpack で抽象化されているので取れない
