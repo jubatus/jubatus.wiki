@@ -2,19 +2,32 @@
 
 ## 出力形式
 
-以下の2つが選べること
+起動時のオプションにより、以下の2つが選べること
 
-1. stderr ``google::LogToStderr``
+1. stderr `google::LogToStderr`
 
 2. ファイル:
 
-  * フアイル名は以下の形式とする。IPとポートは、ZKに登録されているものとする。
+  * google-glog による出力フアイル名は以下の形式とする。`google::SetLogDestination`
 
-          [プロセス名].[name].[IP].[ポート].[ServerityName]
+          [プロセス名].[IP]_[ポート番号].[name].[ServerityName].log.[YYYYMMDD-hhmmss].[pid]
 
-  * シンボリックリンク名 ``google::SetLogSymlink``
+      * _[IP]_ と _[ポート番号]_ は、Zookeeper に登録されているものとする。
+      * _[YYYYMMDD-hhmmss]_ と _[pid]_ は google-glog により自動的に付与される。
 
-(将来的には)fluentdに出力
+  * google-glog によるシンボリックリンク名は以下の形式とする。 `google::SetLogSymlink`
+
+          [プロセス名].[IP]_[ポート].[ServerityName]
+
+      * _[IP]_ と _[ポート番号]_ は、Zookeeper に登録されているものとする。
+
+  * Zookeeper のクライアントの出力ファイル名は以下の形式とする。
+
+          [プロセス名].[IP]_[ポート番号].zklog.[pid]
+
+      * _[IP]_ と _[ポート番号]_ は、Zookeeper に登録されているものとする。
+
+(将来的には) fluentd に出力
 
 ## 出力内容
 
