@@ -12,14 +12,16 @@
 
           [プロセス名].[IP]_[ポート番号].[name].[ServerityName].log.[YYYYMMDD-hhmmss].[pid]
 
-      * _[IP]_ と _[ポート番号]_ は、Zookeeper に登録されているものとする。
+      * _[IP]_ と _[ポート番号]_ は Zookeeper に登録されているものとする。
       * _[YYYYMMDD-hhmmss]_ と _[pid]_ は google-glog により自動的に付与される。
 
   * google-glog によるシンボリックリンク名は以下の形式とする。 `google::SetLogSymlink`
 
-          [プロセス名].[IP]_[ポート].[ServerityName]
+          [プロセス名].[IP]_[ポート].[pid].[ServerityName]
 
-      * _[IP]_ と _[ポート番号]_ は、Zookeeper に登録されているものとする。
+      * _[IP]_ と _[ポート番号]_ は Zookeeper に登録されているものとする。
+      * _[ServerityName]_ は google-glog により自動的に付与される。
+      * ポートの衝突が起きた際に、シンボリックリンクが起動失敗したプロセスに向いてしまうので、_[pid]_ を設定する。
 
   * Zookeeper のクライアントの出力ファイル名は以下の形式とする。
 
@@ -67,8 +69,10 @@
 * 出力箇所(例)
     * 起動
         * バージョン
-        * 引数（ZK, インスタンス名, モード）
-        * プロセス実行user, group
+        * 引数（タイムアウト時間、スレッド数、ZooKeeper、インスタンス名 など）
+        * モード（スタンドアロン or マルチノード）
+        * プロセスID
+        * プロセス実行ユーザ
     * サーバ準備
         * 設定ロード
         * (ログの外部出力準備)
