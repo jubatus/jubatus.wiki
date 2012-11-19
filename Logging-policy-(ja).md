@@ -4,7 +4,9 @@
 
 起動時のオプションにより、以下の2つが選べること
 
-1. stderr `google::LogToStderr`
+1. stderr:
+
+  * `google::LogToStderr`
 
 2. ファイル:
 
@@ -84,7 +86,7 @@
     * keeper: ZK のキャッシュ更新情報
     * プロセス終了
     * (将来的には) リクエスト送信元の client を特定する情報 (IP:port 等)
-    * 現在は msgpack で抽象化されているので取れない
+        * 現在は msgpack で抽象化されているので取れない
 
 ## 参考情報
 
