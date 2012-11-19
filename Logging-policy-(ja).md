@@ -80,12 +80,13 @@
         * (ログの外部出力準備)
         * ZKへIPアドレス登録完了（分散環境向け準備完了）
         * TCP (RPCサーバ) listen 完了：port番号
-    * 準備完了 ... 未(server_helper#L114)
+    * 準備完了 ... 未
+        * pficommon::network::mprpc::rpc_server 側
     * 設定変更（設定の動的更新に対応する場合）... 未
     * 外部ファイルからの読み出し/書き込みの完了
         * save
         * load
-    * mixの開始,終了 ... 未
+    * mixの開始,終了
     * keeper: ZK のキャッシュ更新情報 ... 未
     * プロセス終了 ... 未
     * (将来的には) リクエスト送信元の client を特定する情報 (IP:port 等)
