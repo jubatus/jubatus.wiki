@@ -80,8 +80,8 @@
         * ZKへIPアドレス登録完了（分散環境向け準備完了）
         * **[TBD]** TCP (RPCサーバ) listen 完了
             * pficommon::network::mprpc::rpc_server 側に手をいれる必要がある
-        * (設定ロード)
-        * (ログの外部出力準備)
+        * **[TBD]** (設定ロード)
+        * **[TBD]** (ログの外部出力準備)
     * **[TBD]** 準備完了
     * モデルへ対する大きな変更
         * set_config
@@ -90,10 +90,21 @@
         * save
         * load
     * mixの開始,終了
-    * keeper: ZK のキャッシュ更新情報 ... 未
-    * プロセス終了 ... 未
-    * (将来的には) リクエスト送信元の client を特定する情報 (IP:port 等)
+    * **[TBD]** keeper: ZK のキャッシュ更新情報
+    * **[TBD]** プロセス終了
+    * **[TBD]** (将来的には) リクエスト送信元の client を特定する情報 (IP:port 等)
         * 現在は msgpack で抽象化されているので取れない
+
+### DEBUG
+
+* 出力箇所(例)
+    * ZooKeeper 上のファイル操作
+        * create
+        * remove
+    * 他プロセスへのrpc通信
+        * keeper からの server へのリクエスト
+        * mix
+        * graph エンジン内のレプリカ作成
 
 ## 参考情報
 
