@@ -15,6 +15,7 @@
           [プロセス名].[IP]_[ポート番号].[name].[ServerityName].log.[YYYYMMDD-hhmmss].[pid]
 
       * _[IP]_ と _[ポート番号]_ は Zookeeper に登録されているものとする。
+      * _[name]_ が 空の場合は、 `[name].` は付与しない。
       * _[YYYYMMDD-hhmmss]_ と _[pid]_ は google-glog により自動的に付与される。
 
   * google-glog によるシンボリックリンク名は以下の形式とする。 `google::SetLogSymlink`
