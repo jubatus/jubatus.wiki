@@ -87,7 +87,7 @@ google-glog を利用してログを出力する。
         * ZKへIPアドレス登録完了（分散環境向け準備完了）
         * **[TBD]** TCP (RPCサーバ) listen 完了
             * pficommon::network::mprpc::rpc_server 側に手をいれる必要がある
-        * **[TBD]** (設定ロード)
+        * 設定ロード
         * **[TBD]** (ログの外部出力準備)
     * **[TBD]** 準備完了
     * モデルへ対する大きな変更
@@ -107,6 +107,8 @@ google-glog を利用してログを出力する。
 ### DEBUG
 
 * 出力箇所(例)
+    * モデルの更新を伴うRPC
+        * train, update など
     * ZooKeeper 上のファイル操作
         * create
         * remove
