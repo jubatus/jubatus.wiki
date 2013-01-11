@@ -16,8 +16,8 @@ ux-trie       0.1.9 or later
 zookeeper     3.4.3 or later
 ============= ================== ========================================================
 
-Flow to updrade libraries version
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Flow to upgrade libraries version
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 #. Decide version at the start of iteration.
 #. Develop on decided version.
