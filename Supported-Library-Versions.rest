@@ -13,4 +13,4 @@ We are testing Jubatus under the following version of libraries.
 +---------+----------------------------------------------------+---------+--------------+---------------------+-------------+---------+-----------+---------+-----------+
 
 `HEAD` means the version currently under development.
-Though we are choosing which library versions to use for the next version of Jubatus each time after we release the new version of Jubatus, they are subject to change without prior notice.
+Though we are choosing which library versions to use for the next version of Jubatus each time after we release the new version, they are subject to change without prior notice.
