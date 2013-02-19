@@ -5,8 +5,8 @@
 .. _0.3.2: https://github.com/jubatus/jubatus.github.com/archive/b6d4446fc445f94c3c9bfa2b8c61b853d4cee1da.tar.gz
 
 +-----------+----------------+---------------+-----------------+
-|  Jubatus  |             Client             |  Documentation  |
-|           +----------+----------+----------+                 |
+|           |             Client             |                 |
+|  Jubatus  +----------+----------+----------+  Documentation  |
 |           |  Python  |   Ruby   |   Java   |                 |
 +===========+==========+==========+==========+=================+
 | 0.4.1     | 0.4.0-p1 | 0.4.0    | 0.4.1    | Online_         |
