@@ -3,10 +3,10 @@
 Jubatus Wiki
 ============
 
-* `Client Compatibility and Documentation <Client-Compatibility-and-Documentation>`_
-* `Supported Library Versions <Supported-Library-Versions>`_
+* [[Client Compatibility and Documentation|Client-Compatibility-and-Documentation]]
+* [[Supported Library Versions|Supported-Library-Versions]]
 
 Develoment Information
 ----------------------
 
-* `Logging Policy (Japanese) <Logging-policy-(ja)>`_
+* [[Logging Policy (Japanese)|Logging-policy-(ja)]]
