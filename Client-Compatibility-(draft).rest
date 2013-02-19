@@ -1,8 +1,0 @@
-==============  ==============  =============
-Version                         Documentation
-------------------------------  -------------
-Jubatus Client  Jubatus Server  
-==============  ==============  =============
-0.4.0           0.4.0           `Online <http://jubat.us/>`_
-0.3.2           0.3.2 ~ 0.3.4   `Download <https://github.com/jubatus/jubatus.github.com/archive/f20f6785d4b0eed0d9efd79c2e8e68fc1973622e.tar.gz>`_
-==============  ==============  =============
