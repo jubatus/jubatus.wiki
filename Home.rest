@@ -1,5 +1,4 @@
 .. image:: http://jubat.us/en/_static/title.png
-   :align: center
 
 Jubatus Wiki
 ============
