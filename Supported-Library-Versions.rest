@@ -4,7 +4,7 @@ We are testing Jubatus under the following version of libraries.
 .. _jubatus-mpio: https://github.com/jubatus/jubatus-mpio
 .. _jubatus-msgpack-rpc: https://github.com/jubatus/jubatus-msgpack-rpc
 .. _pficommon: https://github.com/pfi/pficommon
-.. _glog: <http://code.google.com/p/google-glog/
+.. _glog: http://code.google.com/p/google-glog/
 .. _mecab: http://code.google.com/p/mecab/
 .. _re2: http://code.google.com/p/re2/
 .. _ux-trie: http://code.google.com/p/ux-trie/
