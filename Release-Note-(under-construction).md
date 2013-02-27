@@ -1,56 +1,184 @@
 ## Release 0.4.1 - 2013/02/15
 
-#### Improvements:
-* New code generator ``jenerator`` for framework users ([#240](https://github.com/jubatus/jubatus/issues/240))
+### Improvements:
+* New code generator 'jenerator' for framework users ([#240](https://github.com/jubatus/jubatus/issues/240))
 * Applied coding rules based on Google C++ Style Guide
-* ``jubaconv`` accepts v0.4.x configuration format ([#223](https://github.com/jubatus/jubatus/issues/223), [#241](https://github.com/jubatus/jubatus/issues/241))
-* ``jubaconfig`` validates JSON syntax of configuration ([#226](https://github.com/jubatus/jubatus/issues/226), [#245](https://github.com/jubatus/jubatus/issues/245))
+* jubaconv accepts v0.4.x configuration format ([#223](https://github.com/jubatus/jubatus/issues/223), [#241](https://github.com/jubatus/jubatus/issues/241))
+* jubaconfig validates JSON syntax of configuration ([#226](https://github.com/jubatus/jubatus/issues/226), [#245](https://github.com/jubatus/jubatus/issues/245))
 * server/keeper behaves more stably in distributed mode when failed to start listening ([#201](https://github.com/jubatus/jubatus/issues/201))
 * pkg-config manifest for Jubatus clients ([#228](https://github.com/jubatus/jubatus/issues/228))
 
-#### Bugfix:
-* ``jubastat`` returns min/max from values only the current window ([#238](https://github.com/jubatus/jubatus/issues/238), [#242](https://github.com/jubatus/jubatus/issues/242))
-* Remove unused files/classes/methods and includes ([#230](https://github.com/jubatus/jubatus/issues/230), [#231](https://github.com/jubatus/jubatus/issues/231), [#233](https://github.com/jubatus/jubatus/issues/233), [#237](https://github.com/jubatus/jubatus/issues/237))
-* Remove unnecessary file from installation ([#248](https://github.com/jubatus/jubatus/issues/248))
-* Add testcode to build target ([#234](https://github.com/jubatus/jubatus/issues/234))
-* Move third-party code to ``third_party`` directory ([#235](https://github.com/jubatus/jubatus/issues/235))
+### Bugfix:
+* jubastat returns min/max from values only the current window ([#238](https://github.com/jubatus/jubatus/issues/238), [#242](https://github.com/jubatus/jubatus/issues/242))
+* [#230](https://github.com/jubatus/jubatus/issues/230), [#231](https://github.com/jubatus/jubatus/issues/231), [#233](https://github.com/jubatus/jubatus/issues/233), [#234](https://github.com/jubatus/jubatus/issues/234), [#235](https://github.com/jubatus/jubatus/issues/235), [#237](https://github.com/jubatus/jubatus/issues/237), [#248](https://github.com/jubatus/jubatus/issues/248)
 
 ## Release 0.4.0 - 2013/01/11
 
 ### New machine learning service:
-* Distributed Anomaly Detection (``jubaanomaly``)
+* Distributed Anomaly Detection (jubaanomaly)
     * Calculate anomaly measure value
-    * See [Official Site](http://jubat.us/en/api_anomaly.html) for more details
 
 ### Improvements:
 * Change RPC implementation to msgpack-rpc based ([#27](https://github.com/jubatus/jubatus/issues/27))
-* Add mpidl's output converter ``mpidlconv`` ([#210](https://github.com/jubatus/jubatus/issues/210))
+    * [ATTENTION] Requires jubatus-mpio and jubatus-msgpack-rpc to install
+    * Add mpidl's output converter 'mpidlconv' ([#210](https://github.com/jubatus/jubatus/issues/210))
 * Remove set_config API
-    * Standalone mode: specify config file using command option ``-f, --configpath``
+    * Standalone mode: specify config file using command option '-f, --configpath'
     * Multinode mode: store config data to Zookeeper using jubaconfig ([#164](https://github.com/jubatus/jubatus/issues/164))
 * More flexible configration ([#38](https://github.com/jubatus/jubatus/issues/38))
-* Support hyper-parameters ([#197](https://github.com/jubatus/jubatus/issues/197))
+    * Support hyper-parameters ([#197](https://github.com/jubatus/jubatus/issues/197))
 * Commonize name of variables and functions ([#203](https://github.com/jubatus/jubatus/issues/203))
 * Add or Change command options
-    * Add bind IP address option ``-b, --listen_addr`` ([#152](https://github.com/jubatus/jubatus/issues/152))
-    * Add bind network interfance option ``-B, --listen_if`` ([#152](https://github.com/jubatus/jubatus/issues/152), [#214](https://github.com/jubatus/jubatus/issues/214))
-    * Check if logging directory specified by ``-l, --logdir`` is writeable ([#206](https://github.com/jubatus/jubatus/issues/206))
-    * Add verbosity of log messages option ``-e, --loglevel`` ([#207](https://github.com/jubatus/jubatus/issues/207))
-    * Add configuration file option ``-f, --configpath``
-    * Change ``-d, --tmpdir`` to ``-d, --datadir`` ([#198](https://github.com/jubatus/jubatus/issues/198))
+    * Add bind IP address option '-b, --listen_addr' ([#152](https://github.com/jubatus/jubatus/issues/152))
+    * Add bind network interfance option '-B, --listen_if' ([#152](https://github.com/jubatus/jubatus/issues/152), [#214](https://github.com/jubatus/jubatus/issues/214))
+    * Check if logging directory specified by '-l, --logdir' is writeable ([#206](https://github.com/jubatus/jubatus/issues/206))
+    * Add verbosity of log messages option '-e, --loglevel' ([#207](https://github.com/jubatus/jubatus/issues/207))
+    * Add configuration file option '-f, --configpath'
+    * Change '-d, --tmpdir' to '-d, --datadir' ([#198](https://github.com/jubatus/jubatus/issues/198))
 * Improve logging
     * Not separate log file for each log level ([#207](https://github.com/jubatus/jubatus/issues/207))
     * Add start save/load logs ([#195](https://github.com/jubatus/jubatus/issues/195))
     * Add many debug logs
 
+### Bugfix:
+* Client symbols may conflict because of using same namespace ([#84](https://github.com/jubatus/jubatus/issues/84))
+* Fix shortest_path when target is found before reaching landmark ([#177](https://github.com/jubatus/jubatus/issues/177))
+* Commonize RPC return types and values ([#193](https://github.com/jubatus/jubatus/issues/193))
+* Segfaults when plugin throws JUBATUS_EXCEPTION ([#211](https://github.com/jubatus/jubatus/issues/211))
+* Fix classifier AROW hyper-parameter conversion ([#225](https://github.com/jubatus/jubatus/issues/225))
+* [#86](https://github.com/jubatus/jubatus/issues/86), [#184](https://github.com/jubatus/jubatus/issues/184), [#204](https://github.com/jubatus/jubatus/issues/204), [#213](https://github.com/jubatus/jubatus/issues/213), [#219](https://github.com/jubatus/jubatus/issues/219)
+
+### Refactoring:
+* [#186](https://github.com/jubatus/jubatus/issues/186), [#187](https://github.com/jubatus/jubatus/issues/187), [#191](https://github.com/jubatus/jubatus/issues/191), [#192](https://github.com/jubatus/jubatus/issues/192), [#199](https://github.com/jubatus/jubatus/issues/199)
+
 ## Release 0.3.4 - 2012/11/26
 
 ### Improvements:
-* Add ``--logdir`` option
-* Add ``--enable-debug`` option to configure ([#130](https://github.com/jubatus/jubatus/issues/130))
+* Add --logdir option
+* Add --enable-debug option to configure ([#130](https://github.com/jubatus/jubatus/issues/130))
 * Catch bad cast of fv_converter ([#170](https://github.com/jubatus/jubatus/issues/170))
 
 ### Bugfix:
 * Plugin basename specification does not work correctly ([#57](https://github.com/jubatus/jubatus/issues/57))
 * MIX put_diff/get_diff and update/analyze RPC can be executed on the same time ([#171](https://github.com/jubatus/jubatus/issues/171))
-* #121, #131, #136, #150, #155, #156, #157, #160, #163, #165, #167, #172, #179, #180
+* [#121](https://github.com/jubatus/jubatus/issues/121), [#131](https://github.com/jubatus/jubatus/issues/131), [#136](https://github.com/jubatus/jubatus/issues/136), [#150](https://github.com/jubatus/jubatus/issues/150), [#155](https://github.com/jubatus/jubatus/issues/155), [#156](https://github.com/jubatus/jubatus/issues/156), [#157](https://github.com/jubatus/jubatus/issues/157), [#160](https://github.com/jubatus/jubatus/issues/160), [#163](https://github.com/jubatus/jubatus/issues/163), [#165](https://github.com/jubatus/jubatus/issues/165), [#167](https://github.com/jubatus/jubatus/issues/167), [#172](https://github.com/jubatus/jubatus/issues/172), [#179](https://github.com/jubatus/jubatus/issues/179), [#180](https://github.com/jubatus/jubatus/issues/180)
+
+## Release 0.3.3 - 2012/10/29
+
+### Improvements:
+* deb package ([#14](https://github.com/jubatus/jubatus/issues/14))
+* Jubatus loads plugin from default directory ([#57](https://github.com/jubatus/jubatus/issues/57))
+* Add hash_max_size option to learn in fixed-size memory ([#67](https://github.com/jubatus/jubatus/issues/67))
+* OS X Homebrew packaging ([#116](https://github.com/jubatus/jubatus/issues/116))
+* GCC compilation version <= 4.2 when zookeeper enabled ([#60](https://github.com/jubatus/jubatus/issues/60))
+* Experimental support for Clang compilation ([#100](https://github.com/jubatus/jubatus/issues/100))
+* Make the timeout smaller in unittest
+* libmecab_splitter works well in multi-thread environment, and now only support mecab ver. 0.99 or later
+* word_splitter::split method is now constant
+* global_id_generator(standalone-mode) for graph, that supports 32 bit environment ([#135](https://github.com/jubatus/jubatus/issues/135))
+* Use (document_frequency + 1) to calculate IDF weight to avoid inifinity
+
+### Bugfix:
+* [#94](https://github.com/jubatus/jubatus/issues/94), [#104](https://github.com/jubatus/jubatus/issues/104), [#106](https://github.com/jubatus/jubatus/issues/106), [#108](https://github.com/jubatus/jubatus/issues/108), [#110](https://github.com/jubatus/jubatus/issues/110), [#111](https://github.com/jubatus/jubatus/issues/111), [#113](https://github.com/jubatus/jubatus/issues/113), [#114](https://github.com/jubatus/jubatus/issues/114), [#117](https://github.com/jubatus/jubatus/issues/117), [#118](https://github.com/jubatus/jubatus/issues/118), [#124](https://github.com/jubatus/jubatus/issues/124), [#126](https://github.com/jubatus/jubatus/issues/126), [#129](https://github.com/jubatus/jubatus/issues/129), [#133](https://github.com/jubatus/jubatus/issues/133), [#138](https://github.com/jubatus/jubatus/issues/138), [#139](https://github.com/jubatus/jubatus/issues/139), [#146](https://github.com/jubatus/jubatus/issues/146), [#148](https://github.com/jubatus/jubatus/issues/148)
+
+## Release 0.3.2 - 2012/09/21
+
+### Improvements:
+* jubavisor/jubactl support jubatus server options ([#75](https://github.com/jubatus/jubatus/issues/75))
+* jubadoc: document generator (.idl => .rst) ([#88](https://github.com/jubatus/jubatus/issues/88))
+* jenerator: enabled -o option to specify output directory
+* yum (RPM) packaging ([#40](https://github.com/jubatus/jubatus/issues/40))
+
+### Bugfix:
+* [#51](https://github.com/jubatus/jubatus/issues/51), [#76](https://github.com/jubatus/jubatus/issues/76), [#77](https://github.com/jubatus/jubatus/issues/77), [#79](https://github.com/jubatus/jubatus/issues/79), [#83](https://github.com/jubatus/jubatus/issues/83), [#90](https://github.com/jubatus/jubatus/issues/90), [#91](https://github.com/jubatus/jubatus/issues/91), [#96](https://github.com/jubatus/jubatus/issues/96), [#98](https://github.com/jubatus/jubatus/issues/98), [#99](https://github.com/jubatus/jubatus/issues/99), [#100](https://github.com/jubatus/jubatus/issues/100), [#101](https://github.com/jubatus/jubatus/issues/101), [#102](https://github.com/jubatus/jubatus/issues/102), [#103](https://github.com/jubatus/jubatus/issues/103)
+
+## Release 0.3.1 - 2012/07/20
+
+### Improvements:
+* RPC enhances to many exceptions and provide new error handling interface ([#49](https://github.com/jubatus/jubatus/issues/49))
+* JSON interface for set_config APIs ([#44](https://github.com/jubatus/jubatus/issues/44))
+* jubavisor close zk connection correctly ([#74](https://github.com/jubatus/jubatus/issues/74))
+
+### Bugfix:
+* [#73](https://github.com/jubatus/jubatus/issues/73), [#69](https://github.com/jubatus/jubatus/issues/69), [#66](https://github.com/jubatus/jubatus/issues/66), [#65](https://github.com/jubatus/jubatus/issues/65)
+
+## Release 0.3.0 - 2012/06/29
+
+### Improvements:
+* Distributed Graph Processing
+    * Centrality computation
+    * Shortest path search
+* New neighbor-search algorithm for recommender: minhash
+* installs pkgconfig file ([#42](https://github.com/jubatus/jubatus/issues/42), jubatus.pc)
+* jubavisor handling signal ([#53](https://github.com/jubatus/jubatus/issues/53))
+* Exception handling and error outputs ([#55](https://github.com/jubatus/jubatus/issues/55))
+
+### Bugfix:
+* internal API get_storage implemented again ([#21](https://github.com/jubatus/jubatus/issues/21))
+* Forgot ignoring signal in keeper [#47](https://github.com/jubatus/jubatus/issues/47)
+* [#54](https://github.com/jubatus/jubatus/issues/54), [#45](https://github.com/jubatus/jubatus/issues/45), [#15](https://github.com/jubatus/jubatus/issues/15)
+
+## Release 0.2.3 - 2012/06/08
+
+### Improvements:
+* Asynchronous call to multiple servers at once, both keeper and mix - common/mprpc
+* Refactor generator
+* Error message improve
+* Timeout in unittest expanded
+
+### Bugfix:
+* jubactl doesn't work ver 0.2 and later [#13](https://github.com/jubatus/jubatus/issues/13)
+* jubavisor doesn't work on daemon mode [#5](https://github.com/jubatus/jubatus/issues/5)
+* Asynchronous mprpc client critical bug
+* [#47](https://github.com/jubatus/jubatus/issues/47), [#50](https://github.com/jubatus/jubatus/issues/50), [#34](https://github.com/jubatus/jubatus/issues/34), [#36](https://github.com/jubatus/jubatus/issues/36), [#37](https://github.com/jubatus/jubatus/issues/37), [#31](https://github.com/jubatus/jubatus/issues/31), [#19](https://github.com/jubatus/jubatus/issues/19), and other small bugfix
+
+## Release 0.2.2 - 2012/04/06
+
+### Improvements:
+* Simpler interfaces at classifier, regression and recommender
+    * Clients are *NOT COMPATIBLE* with previous releases
+* Now mix works concurrently in multiple threads (except tf-idf counting)
+* Asynchronous RPC to multiple servers at once
+* Add --version option
+* Interface description language changed from C++-like to Annotated MessagePack-IDL
+* Minor error handling
+* A bit more tested than previous releases
+
+### Bugfix:
+* [#30](https://github.com/jubatus/jubatus/issues/30), [#29](https://github.com/jubatus/jubatus/issues/29), [#22](https://github.com/jubatus/jubatus/issues/22)
+
+## Release 0.2.1 - 2012/03/13
+
+### Bugfix:
+* [#28](https://github.com/jubatus/jubatus/issues/28)
+
+## Release 0.2.0 - 2012/02/16
+
+### New Features:
+* recommender
+    * support fast similar item search, real-time update, distributed data management
+    * inverted index : exact result, fast search
+    * locality sensitive hash : approximate result, fast search, small working space
+* regression
+    * online SVR using passive agressive algorithm
+    * as fast as current classifier
+* stat
+    * a Key(string)-Value(queue<double>)
+    * O(1) cost of getting sum, standard deviation, max, min, statistic moments for each queue
+* server framework
+    * less-tightly coupled distributed processing framework with each ML implementation
+    * idl & code generator - make it easy to write own jubatus system
+    * removed public release of client libraries (so easy to generate!)
+    * multiple mix - mutiple data objects can be mixed in one jubatus system
+
+### Bugfix:
+* duplicate key entry in fv_converter breaks the parameter
+
+## Release 0.1.1 - 2011/11/15
+
+Bugfix release
+
+## Release 0.1.0 - 2011/10/26
+
+Hello Jubatus!
+First release: including classifier, and mix operation
