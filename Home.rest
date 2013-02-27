@@ -3,6 +3,8 @@
 Jubatus Wiki
 ============
 
+* [[Release Note|Release-Note]]
+
 * [[Client Compatibility and Documentation|Client-Compatibility-and-Documentation]]
 * [[Supported Library Versions|Supported-Library-Versions]]
 
