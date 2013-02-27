@@ -42,3 +42,15 @@
     * Not separate log file for each log level ([#207](https://github.com/jubatus/jubatus/issues/207))
     * Add start save/load logs ([#195](https://github.com/jubatus/jubatus/issues/195))
     * Add many debug logs
+
+## Release 0.3.4 - 2012/11/26
+
+### Improvements:
+* Add ``--logdir`` option
+* Add ``--enable-debug`` option to configure ([#130](https://github.com/jubatus/jubatus/issues/130))
+* Catch bad cast of fv_converter ([#170](https://github.com/jubatus/jubatus/issues/170))
+
+### Bugfix:
+* Plugin basename specification does not work correctly ([#57](https://github.com/jubatus/jubatus/issues/57))
+* MIX put_diff/get_diff and update/analyze RPC can be executed on the same time ([#171](https://github.com/jubatus/jubatus/issues/171))
+* #121, #131, #136, #150, #155, #156, #157, #160, #163, #165, #167, #172, #179, #180
