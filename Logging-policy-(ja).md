@@ -85,11 +85,10 @@ google-glog を利用してログを出力する。
         * **[TBD]** プロセス実行グループ
     * サーバ準備
         * ZKへIPアドレス登録完了（分散環境向け準備完了）
-        * **[TBD]** TCP (RPCサーバ) listen 完了
-            * pficommon::network::mprpc::rpc_server 側に手をいれる必要がある
+        * TCP (RPCサーバ) listen 完了
         * 設定ロード
         * **[TBD]** (ログの外部出力準備)
-    * **[TBD]** 準備完了
+    * 準備完了
     * モデルへ対する大きな変更
         * set_config
         * clear
