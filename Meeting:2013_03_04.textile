@@ -1,0 +1,29 @@
+h2. Development Team Meeting (2013-03-04) *DRAFT*
+
+* Date & Time: 2013-03-04 13:00-14:00 JST
+* Location: PFI Office
+* Attendees: @unnonouno, @suma, @odasatoshi, @rimms, @y-oda-oni-juba, @kmaehashi
+
+h3. Status of Action Items from Last Week
+
+* なし。
+
+h3. Discussion
+
+* 議事録の公開
+** GitHub Wiki 上で公開する
+** ミーティング前日(金曜日)までに、議論することを各自まとめて wiki に公開しておくこと
+
+* homebrew の別リポジトリ化の要望
+** https://twitter.com/unnonouno/status/304758986098479104
+** 対応する
+
+* jubatus-msgpack-rpc #2 (@y-oda-oni-juba)
+** jubatus-msgpack-rpc 側に close インタフェースを追加
+** jubatus クライアントでどのように使うかは要議論
+
+* ...
+
+h3. Action Items
+
+* homebrew 別リポジトリ化 (@unnonouno)
