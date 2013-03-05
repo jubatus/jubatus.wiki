@@ -17,7 +17,7 @@ h3. Issues & Pull-Requests
 ** レビュー後マージ
 * #276: clear インタフェース (@y-tag さん pull-req)
 ** レビュー後マージ
-* #268 (ONICOS小田)
+* #268
 ** pficommon-mprpcの依存性排除完了、close
 * #266: session poolのexpire時間
 ** オプションが増える
