@@ -1,6 +1,6 @@
 h2. Development Team Meeting (2013-03-11)
 
-* Date & Time: 2013-03-04 13:00-14:00 JST
+* Date & Time: 2013-03-11 13:00-14:00 JST
 * Location: PFI Office
 * Attendees: @unnonouno, @suma, @odasatoshi, @rimms, @y-oda-oni-juba, @kmaehashi
 
