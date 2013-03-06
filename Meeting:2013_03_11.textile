@@ -9,7 +9,7 @@ h3. Status of Action Items from Last Week
 * #275 pull-req マージ (unno): 完了
 * #276 pull-req マージ (unno): 完了
 * #278 ヘッダファイルの依存関係修正 (suma): 完了
-* webページからmasterのchangelogファイルにリンクを張る (rimms)
+* webページからmasterのchangelogファイルにリンクを張る (rimms): 完了
 * homebrew 別リポジトリ化 (unno)
 * CW更新式のissue化 (unno): 完了
 * #256 pull-req マージ (suma): 完了
