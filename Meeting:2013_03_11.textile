@@ -13,16 +13,25 @@ h3. Status of Action Items from Last Week
 * homebrew 別リポジトリ化 (unno)
 * CW更新式のissue化 (unno): 完了
 * #256 pull-req マージ (suma): 完了
+
+h3. Issues & Pull-Requests
+
 * #280 STLコンテナのメモリ解放にclear-and-minimize利用 (suma): 完了
 * #278 framework.hppの依存関係修正 (suma): 完了
 * #279, #200 classifier, regression, statにclear RPC追加 (suma): 完了
 * #282 anomaly/recommenderのclearでweight_manager::clearする (suma): 完了
 * #283 コンパイラのTLS拡張をconfigure時にチェック (suma): 完了
 
-h3. Issues & Pull-Requests
-
+* #288 QuickStart の文面 (kmaehashi)
+** インストール手順を書くか、website へのポインタにするか
+** jubatus-installer の使い方はどこで説明するか
+* #286 ux_splitter プラグインのログ出力が欲しい (kmaehashi)
 
 h3. Discussion
 
+* RPC: クライアントから close できるようにする件
+** C++ は jenerator 修正、Python/Ruby/Java はパッチで対応
+* jubatus-example に事前準備不要な twitter ストリーミングのサンプルを追加した (python/java)
+* movielens も jubatus-example に集約してコミュニティでメンテナンスできるようにしたい
 
 h3. Action Items
