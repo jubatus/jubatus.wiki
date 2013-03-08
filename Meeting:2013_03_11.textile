@@ -13,6 +13,11 @@ h3. Status of Action Items from Last Week
 * homebrew 別リポジトリ化 (unno)
 * CW更新式のissue化 (unno): 完了
 * #256 pull-req マージ (suma): 完了
+* #280 STLコンテナのメモリ解放にclear-and-minimize利用 (suma): 完了
+* #278 framework.hppの依存関係修正 (suma): 完了
+* #279, #200 classifier, regression, statにclear RPC追加 (suma): 完了
+* #282 anomaly/recommenderのclearでweight_manager::clearする (suma): 完了
+* #283 コンパイラのTLS拡張をconfigure時にチェック (suma): 完了
 
 h3. Issues & Pull-Requests
 
