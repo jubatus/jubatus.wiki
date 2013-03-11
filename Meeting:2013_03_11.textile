@@ -34,7 +34,7 @@ h3. Discussion
 ** C++ は jenerator 修正、Python/Ruby/Java はパッチで対応
 * jubatus-example に事前準備不要な twitter ストリーミングのサンプルを追加した (python/java)
 * movielens も jubatus-example に集約してコミュニティでメンテナンスできるようにしたい
-* 新MIXについての性質と性能の共有（小田：報告）
+* 新MIXについての性質と性能の共有（odasatoshi：報告）
 * Macへの対応
 * quick start書き方について
 
