@@ -39,7 +39,11 @@ h3. Discussion
 ** 詳細についてWikiに掲載する
 * #286 ux_splitter プラグインのログ出力が欲しい (kmaehashi)
 ** 議論の結果: 各プラグインに同様の箇所がないかどうか水平展開
- Macへの対応
+* (unnonouno) Macへの対応
+** ベストエフォートで動かせる状態を保つ
+** 動作確認できる環境が整備できないため、公式サポートはできない。experimentalな状態にしておく
+** web上でもそのように言及
+** homebrewのリポジトリは、すでに作っていただいたのを本家に取り込んでしまって良いか確認
 * (kmaehashi) quick start書き方について
 ** 以下議論の結果
 ** website の QuickStart のインストール手順を再掲する
@@ -57,3 +61,4 @@ h3. Action Items
 * suma: MessagePack RPCクライアントの振る舞い（接続タイムアウト、通信タイムアウトのエラーハンドリング方法、切断された後の再接続についての振る舞いなど）をドキュメントにまとめるための草案・サンプル作る
 * odasatoshi: MovieLensを公式レポジトリに入れる。MIXについて記載する。
 * kmaehashi: QuickStart の更新。RPC クライアントの get_client メソッド追加。#286 プラグインのログ出力対応。
+* unnonouno: homebrewのリポジトリを本家に移行できる確認
