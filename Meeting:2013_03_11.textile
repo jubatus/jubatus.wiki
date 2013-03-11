@@ -30,15 +30,18 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
-* RPC: クライアントから close できるようにする件
-** C++ は jenerator 修正、Python/Ruby/Java はパッチで対応
-* jubatus-example に事前準備不要な twitter ストリーミングのサンプルを追加した (python/java)
+* (kmaehashi) RPC: クライアントから close できるようにする件: C++ は jenerator 修正、Python/Ruby/Java はパッチで対応
+** 議論の結果: 今週実施、0.4.2 に含める
+* (kmaehashi: 報告) jubatus-example に事前準備不要な twitter ストリーミングのサンプルを追加した (python/java)
 * movielens も jubatus-example に集約してコミュニティでメンテナンスできるようにしたい
 ** 対応する。0.4.0対応したあと、移す(odasatoshi)
 * 新MIXについての性質と性能の共有（odasatoshi：報告）
 ** 詳細についてWikiに掲載する
 * Macへの対応
-* quick start書き方について
+* (kmaehashi) quick start書き方について
+** 以下議論の結果
+** website の QuickStart のインストール手順を再掲する
+** jubatus-installer の手順は pend.
 * (suma) 議事録の取り方、ミーティングでのDiscussionの書き方について（今週から議事録をgithub wikiに書き始めたこと、アジェンダや各自の作業進捗を定例会議まで記述してくるようにしたため）
 ** 以下議論の結果
 ** 自分があげた議題(Discussion)はあげた人が議論内容を更新する
