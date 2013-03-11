@@ -36,5 +36,6 @@ h3. Discussion
 * movielens も jubatus-example に集約してコミュニティでメンテナンスできるようにしたい
 * 新MIXについての性質と性能の共有
 * Macへの対応
+* quick start書き方について
 
 h3. Action Items
