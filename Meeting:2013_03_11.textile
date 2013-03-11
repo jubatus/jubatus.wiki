@@ -22,6 +22,7 @@ h3. Issues & Pull-Requests
 * #282 anomaly/recommenderのclearでweight_manager::clearする (suma): 完了
 * #283 コンパイラのTLS拡張をconfigure時にチェック (suma): 完了
 
+* #287, #266 keeper session pool expire/size option (y-oda-oni-juba)
 * #288 QuickStart の文面 (kmaehashi)
 ** インストール手順を書くか、website へのポインタにするか
 ** jubatus-installer の使い方はどこで説明するか
