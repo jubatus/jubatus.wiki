@@ -34,7 +34,9 @@ h3. Discussion
 ** C++ は jenerator 修正、Python/Ruby/Java はパッチで対応
 * jubatus-example に事前準備不要な twitter ストリーミングのサンプルを追加した (python/java)
 * movielens も jubatus-example に集約してコミュニティでメンテナンスできるようにしたい
+** 対応する。0.4.0対応したあと、移す(odasatoshi)
 * 新MIXについての性質と性能の共有（odasatoshi：報告）
+** 詳細についてWikiに掲載する
 * Macへの対応
 * quick start書き方について
 * (suma) 議事録の取り方、ミーティングでのDiscussionの書き方について（今週から議事録をgithub wikiに書き始めたこと、アジェンダや各自の作業進捗を定例会議まで記述してくるようにしたため）
@@ -48,4 +50,4 @@ h3. Discussion
 h3. Action Items
 
 * suma: MessagePack RPCクライアントの振る舞い（接続タイムアウト、通信タイムアウトのエラーハンドリング方法、切断された後の再接続についての振る舞いなど）をドキュメントにまとめるための草案・サンプル作る
-
+* odasatoshi: MovieLensを公式レポジトリに入れる。MIXについて記載する。
