@@ -10,8 +10,8 @@ h3. Status of Action Items from Last Week
 * MovieLensを公式レポジトリに入れる (@odasatoshi)
 * MIXについてwikiに記載する (@odasatoshi)
 * QuickStart の更新 (@kmaehashi)
-* RPC クライアントの get_client メソッド追加 (@kmaehashi, @rimms, @y-oda-oni-juba)
-* #286 プラグインのログ出力対応 (@kmaehashi)
+* RPC クライアントの get_client メソッド追加 (@kmaehashi, @rimms, @y-oda-oni-juba): 完了
+* #286 プラグインのログ出力対応 (@kmaehashi): 完了
 * homebrewのリポジトリを本家に移行できるか確認 (@unnonouno)
 
 h3. Issues & Pull-Requests
