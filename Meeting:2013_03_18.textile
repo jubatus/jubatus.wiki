@@ -14,6 +14,7 @@ h3. Status of Action Items from Last Week
 * RPC クライアントの get_client メソッド追加 (@kmaehashi, @rimms, @y-oda-oni-juba): 完了
 * #286 プラグインのログ出力対応 (@kmaehashi): 完了
 * homebrewのリポジトリを本家に移行できるか確認 (@unnonouno)
+** 確認しました。OKです　https://twitter.com/ogawa/status/312482375865098240
 
 h3. Announcements
 
