@@ -7,6 +7,7 @@ Jubatus Wiki
 
 * [[Client Compatibility and Documentation|Client-Compatibility-and-Documentation]]
 * [[Supported Library Versions|Supported-Library-Versions]]
+* [[Meeting Notes|Meeting Notes]]
 
 Develoment Information
 ----------------------
