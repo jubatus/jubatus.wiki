@@ -1,5 +1,5 @@
 h2. Recent Meetings
 
-* "Meeting:2013_03_18":Meeting:2013_03_18
-* "Meeting:2013_03_11":Meeting:2013_03_11
-* "Meeting:2013_03_04":Meeting:2013_03_04
+* [[Meeting:2013_03_18]]
+* [[Meeting:2013_03_11]]
+* [[Meeting:2013_03_04]]
