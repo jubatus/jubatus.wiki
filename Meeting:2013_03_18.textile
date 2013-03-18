@@ -17,6 +17,8 @@ h3. Status of Action Items from Last Week
 h3. Announcements
 
 * 0.4.2 released
+* get_client による TCP 切断についても FAQ 化した
+** http://jubat.us/ja/faq.html
 
 h3. Issues & Pull-Requests
 
@@ -27,5 +29,7 @@ h3. Discussion
 
 * jubanearest_neigbor, jubanewclassifierの扱いについて(@odasatoshi)
 ** どのサーバを入れるか？について。
+
+* 0.4.3 に向けた作業内容 (@kmaehashi)
 
 h3. Action Items
