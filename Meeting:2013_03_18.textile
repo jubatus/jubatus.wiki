@@ -9,10 +9,14 @@ h3. Status of Action Items from Last Week
 * MessagePack RPCクライアントの振る舞い(接続タイムアウト、通信タイムアウトのエラーハンドリング方法、切断された後の再接続についての振る舞いなど)をドキュメントにまとめるための草案・サンプル作成 (@suma)
 * MovieLensを公式レポジトリに入れる (@odasatoshi) 完了
 * MIXについてwikiに記載する (@odasatoshi) 
-* QuickStart の更新 (@kmaehashi)
+* QuickStart の更新 (@kmaehashi): 完了
 * RPC クライアントの get_client メソッド追加 (@kmaehashi, @rimms, @y-oda-oni-juba): 完了
 * #286 プラグインのログ出力対応 (@kmaehashi): 完了
 * homebrewのリポジトリを本家に移行できるか確認 (@unnonouno)
+
+h3. Announcements
+
+* 0.4.2 released
 
 h3. Issues & Pull-Requests
 
