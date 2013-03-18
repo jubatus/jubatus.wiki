@@ -18,7 +18,7 @@ h3. Status of Action Items from Last Week
 h3. Announcements
 
 * 0.4.2 released
-* get_client による TCP 切断についても FAQ 化した
+* get_client による TCP 切断, RPC Error について FAQ 化した (kmaehashi)
 ** http://jubat.us/ja/faq.html
 
 h3. Issues & Pull-Requests
