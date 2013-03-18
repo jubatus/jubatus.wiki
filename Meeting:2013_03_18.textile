@@ -9,7 +9,7 @@ h3. Status of Action Items from Last Week
 * MessagePack RPCクライアントの振る舞い(接続タイムアウト、通信タイムアウトのエラーハンドリング方法、切断された後の再接続についての振る舞いなど)をドキュメントにまとめるための草案・サンプル作成 (@suma)
 ** 接続・再接続の振る舞い調査だけ完了 "https://gist.github.com/suma/5184562":https://gist.github.com/suma/5184562
 * MovieLensを公式レポジトリに入れる (@odasatoshi) 完了
-* MIXについてwikiに記載する (@odasatoshi) 
+* MIXについてwikiに記載する (@odasatoshi) "https://gist.github.com/odasatoshi/f34b6d428a8e04069e85"
 * QuickStart の更新 (@kmaehashi): 完了
 * RPC クライアントの get_client メソッド追加 (@kmaehashi, @rimms, @y-oda-oni-juba): 完了
 * #286 プラグインのログ出力対応 (@kmaehashi): 完了
@@ -38,5 +38,4 @@ h3. Action Items
 
 * MessagePack-RPCクライアントの調査継続(@suma)
 * homebrewリポジトリ作成する(@unnonouno)
-
 
