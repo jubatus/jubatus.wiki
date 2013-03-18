@@ -2,7 +2,7 @@ h2. Development Team Meeting (2013-03-18)
 
 * Date & Time: 2013-03-18 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @odasatoshi, @rimms, @y-oda-oni-juba, @kmaehashi
+* Attendees: @unnonouno, @suma, @odasatoshi, @rimms, @kmaehashi
 
 h3. Status of Action Items from Last Week
 
@@ -35,3 +35,8 @@ h3. Discussion
 * 0.4.3 に向けた作業内容 (@kmaehashi)
 
 h3. Action Items
+
+* MessagePack-RPCクライアントの調査継続(@suma)
+* homebrewリポジトリ作成する(@unnonouno)
+
+
