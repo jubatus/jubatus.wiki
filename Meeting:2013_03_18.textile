@@ -34,10 +34,10 @@ h3. Discussion
 ** どのサーバを入れるか？について。
 
 * 0.4.3 に向けた作業内容 (@kmaehashi)
-** サーバー機能とML機能の分離 ("https://github.com/jubatus/jubatus/issues/264":#256)
-** save/load のフォーマットの検討 ("https://github.com/jubatus/jubatus/issues/295":#295)
-** 起動時の load の実現 ("https://github.com/jubatus/jubatus/issues/222":#222)
-** 数値の平準化 ("https://github.com/jubatus/jubatus/issues/255":#255)
+** サーバー機能とML機能の分離 ("#264":https://github.com/jubatus/jubatus/issues/264)
+** save/load のフォーマットの検討 ("#295":https://github.com/jubatus/jubatus/issues/295)
+** 起動時の load の実現 ("#222":https://github.com/jubatus/jubatus/issues/222)
+** 数値の平準化 ("#255":https://github.com/jubatus/jubatus/issues/255)
 
 h3. Action Items
 
