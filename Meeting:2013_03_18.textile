@@ -8,18 +8,19 @@ h3. Status of Action Items from Last Week
 
 * MessagePack RPCクライアントの振る舞い(接続タイムアウト、通信タイムアウトのエラーハンドリング方法、切断された後の再接続についての振る舞いなど)をドキュメントにまとめるための草案・サンプル作成 (@suma)
 ** 接続・再接続の振る舞い調査だけ完了 "https://gist.github.com/suma/5184562":https://gist.github.com/suma/5184562
-* MovieLensを公式レポジトリに入れる (@odasatoshi) 完了
-* MIXについてwikiに記載する (@odasatoshi) "https://gist.github.com/odasatoshi/f34b6d428a8e04069e85":https://gist.github.com/odasatoshi/f34b6d428a8e04069e85
+* MovieLensを公式レポジトリに入れる (@odasatoshi): 完了
+* MIXについてwikiに記載する (@odasatoshi)
+** gist にまとめている "https://gist.github.com/odasatoshi/f34b6d428a8e04069e85":https://gist.github.com/odasatoshi/f34b6d428a8e04069e85
 * QuickStart の更新 (@kmaehashi): 完了
 * RPC クライアントの get_client メソッド追加 (@kmaehashi, @rimms, @y-oda-oni-juba): 完了
 * #286 プラグインのログ出力対応 (@kmaehashi): 完了
-* homebrewのリポジトリを本家に移行できるか確認 (@unnonouno)
+* homebrewのリポジトリを本家に移行できるか確認 (@unnonouno): 完了
 ** 確認しました。OKです　https://twitter.com/ogawa/status/312482375865098240
 
 h3. Announcements
 
 * 0.4.2 released
-* get_client による TCP 切断, RPC Error について FAQ 化した (kmaehashi)
+* get_client による TCP 切断, RPC Error について FAQ 化した (@kmaehashi)
 ** http://jubat.us/ja/faq.html
 
 h3. Issues & Pull-Requests
@@ -33,6 +34,10 @@ h3. Discussion
 ** どのサーバを入れるか？について。
 
 * 0.4.3 に向けた作業内容 (@kmaehashi)
+** サーバー機能とML機能の分離 ("https://github.com/jubatus/jubatus/issues/264":#256)
+** save/load のフォーマットの検討 ("https://github.com/jubatus/jubatus/issues/295":#295)
+** 起動時の load の実現 ("https://github.com/jubatus/jubatus/issues/222":#222)
+** 数値の平準化 ("https://github.com/jubatus/jubatus/issues/255":#255)
 
 h3. Action Items
 
