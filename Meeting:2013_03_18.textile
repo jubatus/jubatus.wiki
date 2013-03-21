@@ -32,6 +32,8 @@ h3. Discussion
 
 * jubanearest_neigbor, jubanewclassifierの扱いについて(@odasatoshi)
 ** どのサーバを入れるか？について。
+** jubanearest_neigborはマージを前提として0.4.2にrebase
+** jubanewckassifierはブランチとして出すが性能比較表を載せて、open problemとして残しておく。
 
 * 0.4.3 に向けた作業内容 (@kmaehashi)
 ** サーバー機能とML機能の分離 ("#264":https://github.com/jubatus/jubatus/issues/264)
