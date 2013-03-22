@@ -2,7 +2,7 @@ h2. Development Team Meeting (2013-03-25)
 
 * Date & Time: 2013-03-25 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @odasatoshi, @rimms
+* Attendees: @unnonouno, @suma, @odasatoshi, @y-oda-oni-juba, @rimms
 
 h3. Status of Action Items from Last Week
 
@@ -16,7 +16,7 @@ h3. Announcements
 h3. Issues & Pull-Requests
 
 * アルゴリズム名のリネーム ("#299":https://github.com/jubatus/jubatus/issues/299) (@suma): マージ完了
-* サーバー機能とML機能の分離 ("#264":https://github.com/jubatus/jubatus/issues/264) (@kmaehashi)
+* サーバー機能とML機能の分離 ("#264":https://github.com/jubatus/jubatus/issues/264) (@kmaehashi, @y-oda-oni-juba)
 ** 完了: classifier, regression, recommender, stat
 ** 残り: graph, anomaly (RPC を呼んでいる箇所の分離が課題)
 * save/load のフォーマットの検討 ("#295":https://github.com/jubatus/jubatus/issues/295) (@rimms)
