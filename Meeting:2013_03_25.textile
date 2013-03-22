@@ -19,11 +19,13 @@ h3. Issues & Pull-Requests
 * サーバー機能とML機能の分離 ("#264":https://github.com/jubatus/jubatus/issues/264) (@kmaehashi)
 ** 完了: classifier, regression, recommender, stat
 ** 残り: graph, anomaly (RPC を呼んでいる箇所の分離が課題)
+* save/load のフォーマットの検討 ("#295":https://github.com/jubatus/jubatus/issues/295) (@rimms)
+** 検討状況の共有: https://gist.github.com/rimms/5218540
 
 h3. Discussion
 
-* VM イメージの扱い(@kmaehashi)
-** オフィシャルコンテンツとして扱うか?
+* VM イメージの扱い(@kmaehashi, @rimms)
+** オフィシャルコンテンツとして扱うか? 管理はどうするか?
 ** ハンズオンで使う Jubatus のバージョンはどうするか?
 
 h3. Action Items
