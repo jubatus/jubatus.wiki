@@ -18,7 +18,7 @@ h3. Issues & Pull-Requests
 * アルゴリズム名のリネーム ("#299":https://github.com/jubatus/jubatus/issues/299) (@suma): マージ完了
 * サーバー機能とML機能の分離 ("#264":https://github.com/jubatus/jubatus/issues/264) (@kmaehashi)
 ** 完了: classifier, regression, recommender, stat
-** 残り: graph, anomaly
+** 残り: graph, anomaly (RPC を呼んでいる箇所の分離が課題)
 
 h3. Discussion
 
