@@ -1,0 +1,27 @@
+Recent Meetings
+-----------------
+
+.. for ((I=0;I<25;I++)); do date +"* [[Meeting:%Y_%m_%d]]" -d "2013/03/04 + ${I} weeks"; done | tac
+
+* [[Meeting:2013_07_29]]
+* [[Meeting:2013_07_22]]
+* [[Meeting:2013_07_15]]
+* [[Meeting:2013_07_08]]
+* [[Meeting:2013_07_01]]
+* [[Meeting:2013_06_24]]
+* [[Meeting:2013_06_17]]
+* [[Meeting:2013_06_10]]
+* [[Meeting:2013_06_03]]
+* [[Meeting:2013_05_27]]
+* [[Meeting:2013_05_20]]
+* [[Meeting:2013_05_13]]
+* [[Meeting:2013_05_06]]
+* [[Meeting:2013_04_29]]
+* [[Meeting:2013_04_22]]
+* [[Meeting:2013_04_15]]
+* [[Meeting:2013_04_08]]
+* [[Meeting:2013_04_01]]
+* [[Meeting:2013_03_25]]
+* [[Meeting:2013_03_18]]
+* [[Meeting:2013_03_11]]
+* [[Meeting:2013_03_04]]
