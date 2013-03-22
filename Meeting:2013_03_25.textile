@@ -20,7 +20,7 @@ h3. Issues & Pull-Requests
 ** 完了: classifier, regression, recommender, stat
 ** 残り: graph, anomaly (RPC を呼んでいる箇所の分離が課題)
 * save/load のフォーマットの検討 ("#295":https://github.com/jubatus/jubatus/issues/295) (@rimms)
-** 検討状況の共有: https://gist.github.com/rimms/5218540
+** 検討状況の共有: "gist:rimms/5218540":https://gist.github.com/rimms/5218540
 
 h3. Discussion
 
