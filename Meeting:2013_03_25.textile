@@ -22,6 +22,8 @@ h3. Issues & Pull-Requests
 ** 残り: graph, anomaly (RPC を呼んでいる箇所の分離が課題)
 * save/load のフォーマットの検討 ("#295":https://github.com/jubatus/jubatus/issues/295) (@rimms)
 ** 検討状況の共有: "gist:rimms/5218540":https://gist.github.com/rimms/5218540
+* PA2でconfigが使用されていない件("#302":https://github.com/jubatus/jubatus/pull/302)
+** バグなので、マージする (@suma)
 
 h3. Discussion
 
@@ -33,14 +35,14 @@ h3. Discussion
 *** 0.4.2 ベースへ変更を行う (@kmaehashi, @rimms)
 * Debian 公式パッケージ化について (@odasatoshi)
 ** pficommonの取り扱い、他のdebian公式レポジトリにない依存ライブラリ(mecab、glogなど)の取り扱いについて
-*** 上記のような依存パッケージとの分離、ABI互換の共有ライブラリの提供 が課題であり、すぐには公式化することは難しい
+*** 上記のような依存パッケージとの分離、ABI互換の共有ライブラリの提供 が課題であり、すぐには対応することは難しい
 * サーバ機能とML機能の分離
 ** anomalyの分離作業の方針はどうするか (@y-oni-oda-juba)
-*** "この方針":https://github.com/jubatus/jubatus/issues/264#issuecomment-15374425 で進める
+*** "この方針":https://github.com/jubatus/jubatus/issues/264#issuecomment-15374425 で進めることで良い
 * save/load のフォーマットの検討の方針について (@rimms)
 ** 形式は msgpack の方向で良い
 ** 他にsaveすべきものがないか、saveしたいってのがないか? (他の開発者の意見も聞いてみる)
-** 他の機械学習ソフトウェアなどと比べてどうか?
+** 他の機械学習ソフトウェアなどと比べてどうか?という点も調査する
 ** 継続検討する
 
 h3. Action Items
