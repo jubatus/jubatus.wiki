@@ -49,3 +49,11 @@ h3. Action Items
 
 * MessagePack-RPCクライアントの調査継続 (@suma)
 * jubanearest_neigbor の 0.4.2 への rebase (@odasatoshi)
+* 依存ライブラリのバージョンアップ調査
+** pficommon (@suma)
+** messagepack (@suma)
+** glog (@odasatoshi)
+** mecab (@unnonouno)
+** re2 (@rimms)
+** ux (@unnonouno)
+** zookeeper (@kmaehashi)
