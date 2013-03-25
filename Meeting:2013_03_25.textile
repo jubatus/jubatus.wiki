@@ -8,7 +8,7 @@ h3. Status of Action Items from Last Week
 
 
 * MessagePack-RPCクライアントの調査継続(@suma)
-* homebrewリポジトリ作成する(@unnonouno)
+* homebrewリポジトリ作成する(@unnonouno) 完了
 
 h3. Announcements
 
