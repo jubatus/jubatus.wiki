@@ -6,12 +6,13 @@ h2. Development Team Meeting (2013-03-25)
 
 h3. Status of Action Items from Last Week
 
-
-* MessagePack-RPCクライアントの調査継続(@suma) 進捗なし
-* homebrewリポジトリ作成する(@unnonouno) 完了
+* MessagePack-RPCクライアントの調査継続 (@suma): 進捗なし
+* homebrewリポジトリ作成する (@unnonouno): 完了
+* jubanearest_neigbor の 0.4.2 への rebase (@odasatoshi): 進捗なし
 
 h3. Announcements
 
+* 特になし
 
 h3. Issues & Pull-Requests
 
@@ -24,13 +25,25 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
-* VM イメージの扱い(@kmaehashi, @rimms)
+* VM イメージの扱い (@kmaehashi, @rimms)
 ** オフィシャルコンテンツとして扱うか? 管理はどうするか?
+*** 動作保証/サポート等はしないが、ハンズオンの開催回とマッピングが出来るかたちで管理する
+*** download.jubat.us に配置する
 ** ハンズオンで使う Jubatus のバージョンはどうするか?
-* Debian 公式パッケージ化について(@odasatoshi)
-** pficommonの取り扱い
-** 他のdebian公式レポジトリにない依存ライブラリの取り扱いについて
+*** 0.4.2 ベースへ変更を行う (@kmaehashi, @rimms)
+* Debian 公式パッケージ化について (@odasatoshi)
+** pficommonの取り扱い、他のdebian公式レポジトリにない依存ライブラリ(mecab、glogなど)の取り扱いについて
+*** 上記のような依存パッケージとの分離、ABI互換の共有ライブラリの提供 が課題であり、すぐには公式化することは難しい
 * サーバ機能とML機能の分離
-** anomalyの分離作業の方針はどうするか(@y-oni-oda-juba)
+** anomalyの分離作業の方針はどうするか (@y-oni-oda-juba)
+*** "この方針":https://github.com/jubatus/jubatus/issues/264#issuecomment-15374425 で進める
+* save/load のフォーマットの検討の方針について (@rimms)
+** 形式は msgpack の方向で良い
+** 他にsaveすべきものがないか、saveしたいってのがないか? (他の開発者の意見も聞いてみる)
+** 他の機械学習ソフトウェアなどと比べてどうか?
+** 継続検討する
 
 h3. Action Items
+
+* MessagePack-RPCクライアントの調査継続 (@suma)
+* jubanearest_neigbor の 0.4.2 への rebase (@odasatoshi)
