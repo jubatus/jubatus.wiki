@@ -27,5 +27,8 @@ h3. Discussion
 * VM イメージの扱い(@kmaehashi, @rimms)
 ** オフィシャルコンテンツとして扱うか? 管理はどうするか?
 ** ハンズオンで使う Jubatus のバージョンはどうするか?
+* Debian 公式パッケージ化について(@odasatoshi)
+** pficommonの取り扱い
+** 他のdebian公式レポジトリにない依存ライブラリの取り扱いについて
 
 h3. Action Items
