@@ -13,7 +13,7 @@ h3. Status of Action Items from Last Week
 ** messagepack (@suma)
 ** glog (@odasatoshi)
 ** mecab (@unnonouno)
-** re2 (@rimms)
+** re2 (@rimms): updateなし
 ** ux (@unnonouno)
 ** zookeeper (@kmaehashi)
 
