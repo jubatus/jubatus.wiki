@@ -7,11 +7,11 @@ h2. Development Team Meeting (2013-04-01)
 h3. Status of Action Items from Last Week
 
 * MessagePack-RPCクライアントの調査継続 (@suma)
-* jubanearest_neigbor の 0.4.2 への rebase (@odasatoshi)
+* jubanearest_neigbor の 0.4.2 への rebase 作業中。(@odasatoshi)
 * 依存ライブラリのバージョンアップ調査
 ** pficommon (@suma) なし
 ** messagepack (@suma) なし 
-** glog (@odasatoshi)
+** glog (@odasatoshi) なし
 ** mecab (@unnonouno)
 ** re2 (@rimms): updateなし
 ** ux (@unnonouno)
