@@ -59,3 +59,4 @@ h3. Action Items
 ** re2 (@rimms)
 ** ux (@unnonouno)
 ** zookeeper (@kmaehashi)
+* サーバ機能とML機能の分離(anomaly, graph)(@y-oda-oni-juba)
