@@ -33,7 +33,6 @@ h3. Issues & Pull-Requests
 h3. Discussion
 
 * feature/jubacore -> develop マージ作業の進め方 (@kmaehashi)
-** #pragma once 除去 etc.
 
 * Ruby 2.0 サポート方針 (@kmaehashi)
 ** msgpack-rpc を msgpack 0.5 対応にしてもらう
