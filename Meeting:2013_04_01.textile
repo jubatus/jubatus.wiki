@@ -7,6 +7,8 @@ h2. Development Team Meeting (2013-04-01)
 h3. Status of Action Items from Last Week
 
 * MessagePack-RPCクライアントの調査継続 (@suma)
+** クライアント Javaを除いて調査完了 "suma/532c412e950b6d58d08e":https://gist.github.com/suma/532c412e950b6d58d08e
+** Jubatus向けタスク洗い出し "suma/d2aecd2f975eff8c202d":https://gist.github.com/suma/d2aecd2f975eff8c202d
 * jubanearest_neigbor の 0.4.2 への rebase 作業中。(@odasatoshi)
 * 依存ライブラリのバージョンアップ調査
 ** pficommon (@suma) なし
