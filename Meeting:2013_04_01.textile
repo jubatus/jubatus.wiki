@@ -39,3 +39,5 @@ h3. Discussion
 ** Jubatus 側で「Ruby 1.9 以降 (msgpack-rpc が対応するバージョン)」と明記?
 
 h3. Action Items
+
+* copyrightの記載の仕方について確認(@odasatoshi)
