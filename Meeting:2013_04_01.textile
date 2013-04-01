@@ -26,7 +26,7 @@ h3. Announcements
 
 h3. Issues & Pull-Requests
 
-* mpio の fd leak ("jubatus-mpio #3":https://github.com/jubatus/jubatus-mpio/pull/4)
+* mpio の fd leak ("jubatus-mpio #3":https://github.com/jubatus/jubatus-mpio/pull/4): 完了(@y_oda_oni_juba)
 
 h3. Discussion
 
