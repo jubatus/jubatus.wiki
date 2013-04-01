@@ -50,5 +50,5 @@ h3. Action Items
 * msgpack-rpc(Ruby)にmsgpack依存バージョンをあげてもらうよう頼む(@suma)
 * websiteでRuby 1.9対応と明記(現在は2.0確認していない, Ruby 2.0 + Rails + msgpack-rpcの組み合わせがマズイ)
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma)
-** save/load のフォーマットの検討、experimentalな実装 ("#295":https://github.com/jubatus/jubatus/issues/295)
+* save/load のフォーマットの検討、experimentalな実装 ("#295":https://github.com/jubatus/jubatus/issues/295)
 * dump出力のAPIが必要か調査（dumpを使って何を実現したいか、dumpの代替でもっと良い物はあるか、等等） (担当者未定)
