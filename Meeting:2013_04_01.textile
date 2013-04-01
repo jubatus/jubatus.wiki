@@ -18,7 +18,7 @@ h3. Status of Action Items from Last Week
 ** zookeeper (@kmaehashi) なし
 
 * wafのPython 2.4対応 ("#296":https://github.com/jubatus/jubatus/issues/296) (@suma) 修正したがpficommonがまだのためcloseしてない
-
+* サーバ機能とML機能の分離(anomaly, graph): 完了(@y-oda-oni-juba)
 
 h3. Announcements
 
