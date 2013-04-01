@@ -14,9 +14,9 @@ h3. Status of Action Items from Last Week
 ** pficommon (@suma) なし
 ** messagepack (@suma) なし 
 ** glog (@odasatoshi) なし
-** mecab (@unnonouno)
+** mecab (@unnonouno) なし
 ** re2 (@rimms): updateなし
-** ux (@unnonouno)
+** ux (@unnonouno) なし
 ** zookeeper (@kmaehashi) なし
 
 * wafのPython 2.4対応 ("#296":https://github.com/jubatus/jubatus/issues/296) (@suma) 修正したがpficommonがまだのためcloseしてない
