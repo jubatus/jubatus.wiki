@@ -12,7 +12,7 @@ h3. Status of Action Items from Last Week
 * websiteでRuby 1.9対応と明記(現在は2.0確認していない, Ruby 2.0 + Rails + msgpack-rpcの組み合わせがマズイ)
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma)
 * save/load のフォーマットの検討、experimentalな実装 (@rimms) ("#295":https://github.com/jubatus/jubatus/issues/295)
-** classifier のみ 検討中のフォーマットで仮実装: "https://github.com/rimms/jubatus/tree/msgpack-base-save":https://github.com/rimms/jubatus/tree/msgpack-base-save"
+** classifier のみ 検討中のフォーマットで仮実装: "https://github.com/rimms/jubatus/tree/msgpack-base-save":https://github.com/rimms/jubatus/tree/msgpack-base-save
 *** 各コンテナレベルでバージョンチェックしてからデシリアライズするような形
 *** checksum は 未
 * dump出力のAPIが必要か調査（dumpを使って何を実現したいか、dumpの代替でもっと良い物はあるか、等等） (担当者未定)
