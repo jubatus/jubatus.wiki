@@ -20,7 +20,11 @@ h3. Status of Action Items from Last Week
 
 h3. Announcements
 
+* "#pragma once" の残り (#313) (kmaehashi) -> やっておきます
+
 h3. Issues & Pull-Requests
+
+* jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (kmaehashi)
 
 h3. Discussion
 
