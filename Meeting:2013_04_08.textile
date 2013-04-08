@@ -28,4 +28,6 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* マニュアルの公開について
+
 h3. Action Items
