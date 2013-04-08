@@ -45,5 +45,6 @@ h3. Discussion
 
 * マニュアルの公開について
 * jubavisor/jubactl について現時点でやるべきことがあるか？ (#151, #215, #259) (@y-oni-oda-juba)
+* python 2.4 - 3.0への対応問題
 
 h3. Action Items
