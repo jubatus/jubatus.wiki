@@ -2,7 +2,7 @@ h2. Development Team Meeting (2013-04-08)
 
 * Date & Time: 2013-04-08 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @odasatoshi, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb
+* Attendees: @unnonouno, @suma, @odasatoshi, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb
 
 h3. Status of Action Items from Last Week
 
