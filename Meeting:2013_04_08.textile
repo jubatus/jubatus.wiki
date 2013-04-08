@@ -13,6 +13,7 @@ h3. Status of Action Items from Last Week
 
 * copyrightの記載の仕方について確認(@odasatoshi)
 * jubanearest_neigbor の 0.4.2 への rebase 作業中。(@odasatoshi)
+** kumagi さんから引き継ぎ中(@gwtnb)
 * msgpack-rpc(Ruby)にmsgpack依存バージョンをあげてもらうよう頼む(@suma): 返信なし
 * websiteでRuby 1.9対応と明記(現在は2.0確認していない, Ruby 2.0 + Rails + msgpack-rpcの組み合わせがマズイ)
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma)
