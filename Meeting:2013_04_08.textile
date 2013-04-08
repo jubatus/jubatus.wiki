@@ -44,5 +44,6 @@ h3. Issues & Pull-Requests
 h3. Discussion
 
 * マニュアルの公開について
+* jubavisor/jubactl について現時点でやるべきことがあるか？ (#151, #215, #259 )
 
 h3. Action Items
