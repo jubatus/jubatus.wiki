@@ -13,6 +13,7 @@ h3. Status of Action Items from Last Week
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma)
 ** 関連して調査 ("#244":https://github.com/jubatus/jubatus/issues/244)
 ** テンプレ作成は着手できてない
+* 利用されてないコードの削除 "#303":https://github.com/jubatus/jubatus/issues/303, "#304":https://github.com/jubatus/jubatus/issues/304 (@suma): 完了
 * feature/jubacoreマージ ("#264":https://github.com/jubatus/jubatus/issues/264) (@suma): 完了
 * anomalyがweight_managerを設定し忘れていた問題 ("#309":https://github.com/jubatus/jubatus/issues/309) (@gwtnb): 完了
 * save/load のフォーマットの検討、experimentalな実装 (@rimms) ("#295":https://github.com/jubatus/jubatus/issues/295)
