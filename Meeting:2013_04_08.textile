@@ -24,8 +24,9 @@ h3. Status of Action Items from Last Week
 h3. Announcements
 
 * "#pragma once" の残り (#313) (kmaehashi) -> やっておきます
-* MessagePack-RPC クライアント調査まとめ、エラー処理が判別しやすいのはC++だけ (@suma)
-** 他は通信層のエラーが全部タイムアウトエラーになる、回避するならcloseするかクライアントのインスタンスを作り直すとよい（パフォーマンスと利便性） ("#244":https://github.com/jubatus/jubatus/issues/244) は閉じますよ？
+* MessagePack-RPC ("#244":https://github.com/jubatus/jubatus/issues/244) (@suma):  結論出しました、閉じてよい？
+** エラーを判別しやすいのはC++だけ
+** 他は2回目のRPCで、タイムアウトエラーになる可能性がある。回避するなら毎回closeする（Ruby, Python）か、クライアントのインスタンスを作り直す(Java)
 
 
 h3. Issues & Pull-Requests
