@@ -8,9 +8,12 @@ h3. Status of Action Items from Last Week
 
 * copyrightの記載の仕方について確認(@odasatoshi)
 * jubanearest_neigbor の 0.4.2 への rebase 作業中。(@odasatoshi)
-* msgpack-rpc(Ruby)にmsgpack依存バージョンをあげてもらうよう頼む(@suma)
+* msgpack-rpc(Ruby)にmsgpack依存バージョンをあげてもらうよう頼む(@suma): 返信なし
 * websiteでRuby 1.9対応と明記(現在は2.0確認していない, Ruby 2.0 + Rails + msgpack-rpcの組み合わせがマズイ)
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma)
+** 関連して調査 ("#244":https://github.com/jubatus/jubatus/issues/244)
+** テンプレ作成は着手できてない
+* feature/jubacoreマージ ("#264":https://github.com/jubatus/jubatus/issues/264) (@suma): 完了
 * save/load のフォーマットの検討、experimentalな実装 (@rimms) ("#295":https://github.com/jubatus/jubatus/issues/295)
 ** classifier のみ 検討中のフォーマットで仮実装: "https://github.com/rimms/jubatus/tree/msgpack-base-save":https://github.com/rimms/jubatus/tree/msgpack-base-save
 *** pficommon の アーカイバ から msgpack 形式へ変更
@@ -21,6 +24,9 @@ h3. Status of Action Items from Last Week
 h3. Announcements
 
 * "#pragma once" の残り (#313) (kmaehashi) -> やっておきます
+* MessagePack-RPC クライアント調査まとめ、エラー処理が判別しやすいのはC++だけ (@suma)
+** 他は通信層のエラーが全部タイムアウトエラーになる、回避するならcloseするかクライアントのインスタンスを作り直すとよい（パフォーマンスと利便性） ("#244":https://github.com/jubatus/jubatus/issues/244) は閉じますよ？
+
 
 h3. Issues & Pull-Requests
 
