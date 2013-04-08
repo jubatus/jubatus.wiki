@@ -14,6 +14,7 @@ h3. Status of Action Items from Last Week
 ** 関連して調査 ("#244":https://github.com/jubatus/jubatus/issues/244)
 ** テンプレ作成は着手できてない
 * feature/jubacoreマージ ("#264":https://github.com/jubatus/jubatus/issues/264) (@suma): 完了
+* anomalyがweight_managerを設定し忘れていた問題 ("#309":https://github.com/jubatus/jubatus/issues/309) (@gwtnb): 完了
 * save/load のフォーマットの検討、experimentalな実装 (@rimms) ("#295":https://github.com/jubatus/jubatus/issues/295)
 ** classifier のみ 検討中のフォーマットで仮実装: "https://github.com/rimms/jubatus/tree/msgpack-base-save":https://github.com/rimms/jubatus/tree/msgpack-base-save
 *** pficommon の アーカイバ から msgpack 形式へ変更
