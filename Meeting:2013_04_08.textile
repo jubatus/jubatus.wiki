@@ -31,7 +31,7 @@ h3. Status of Action Items from Last Week
 
 h3. Announcements
 
-* "#pragma once" の残り (#313) (kmaehashi) -> やっておきます
+* "#pragma once" の残り (#313) (@kmaehashi)
 * MessagePack-RPC ("#244":https://github.com/jubatus/jubatus/issues/244) (@suma):  結論出しました、閉じてよい？
 ** エラーを判別しやすいのはC++だけ
 ** 他は2回目のRPCで、タイムアウトエラーになる可能性がある。回避するなら毎回closeする（Ruby, Python）か、クライアントのインスタンスを作り直す(Java)
@@ -39,7 +39,7 @@ h3. Announcements
 
 h3. Issues & Pull-Requests
 
-* jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (kmaehashi)
+* jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (@kmaehashi)
 
 h3. Discussion
 
@@ -48,3 +48,9 @@ h3. Discussion
 * python 2.4 - 3.0への対応問題
 
 h3. Action Items
+
+* websiteでRuby 1.9対応と明記(現在は2.0確認していない, Ruby 2.0 + Rails + msgpack-rpcの組み合わせがマズイ) (@kmaehashi)
+* "#pragma once" の残り (#313) (@kmaehashi)
+* jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (@kmaehashi)
+* マニュアルの website リポジトリへのマージ (w/ Luoさん) (@kmaeahshi)
+* 分散システム管理ツールの調査観点と対象製品リストアップ (@kmaehashi)
