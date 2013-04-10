@@ -2,7 +2,7 @@ h2. Development Team Meeting (2013-04-08)
 
 * Date & Time: 2013-04-08 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @odasatoshi, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb
+* Attendees: @unnonouno, @suma, @odasatoshi, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb
 
 
 h3. Release Schedule
@@ -54,3 +54,5 @@ h3. Action Items
 * jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (@kmaehashi)
 * マニュアルの website リポジトリへのマージ (w/ Luoさん) (@kmaeahshi)
 * 分散システム管理ツールの調査観点と対象製品リストアップ (@kmaehashi)
+* dumpについて要件を調べる(@kumagi)
+* マニュアルをwebsiteにmergeしpull requestを行う(@luomin)
