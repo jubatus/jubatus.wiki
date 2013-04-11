@@ -11,8 +11,8 @@ h3. Release Schedule
 
 h3. Status of Action Items from Last Week
 
-* websiteでRuby 1.9対応と明記(現在は2.0確認していない, Ruby 2.0 + Rails + msgpack-rpcの組み合わせがマズイ) (@kmaehashi)
-* "#pragma once" の残り (#313) (@kmaehashi)
+* websiteでRuby 1.9対応と明記(現在は2.0確認していない, Ruby 2.0 + Rails + msgpack-rpcの組み合わせがマズイ) (@kmaehashi): 完了
+* "#pragma once" の残り (#313) (@kmaehashi): 完了
 * jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (@kmaehashi)
 * マニュアルの website リポジトリへのマージ (w/ Luoさん) (@kmaeahshi)
 * 分散システム管理ツールの調査観点と対象製品リストアップ (@kmaehashi)
