@@ -18,7 +18,7 @@ h3. Status of Action Items from Last Week
 * 分散システム管理ツールの調査観点と対象製品リストアップ (@kmaehashi)
 * generatorのC++テンプレートの修正 pull req "#314":https://github.com/jubatus/jubatus/pull/314  by unnonouno  (@suma): マージ完了
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma): 進捗なし
-* feature/nearest_neighbor_and_push_mixer: コンパイルとテスト通した
+* feature/nearest_neighbor_and_push_mixer(@gwtnb, @suma): コンパイルとテスト通した
 h3. Announcements
 
 h3. Issues & Pull-Requests
