@@ -14,12 +14,15 @@ h3. Status of Action Items from Last Week
 * websiteでRuby 1.9対応と明記(現在は2.0確認していない, Ruby 2.0 + Rails + msgpack-rpcの組み合わせがマズイ) (@kmaehashi): 完了
 * "#pragma once" の残り (#313) (@kmaehashi): 完了
 * jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (@kmaehashi)
-* マニュアルの website リポジトリへのマージ (w/ Luoさん) (@kmaeahshi)
-* 分散システム管理ツールの調査観点と対象製品リストアップ (@kmaehashi)
+* マニュアルの website リポジトリへのマージ (w/ Luoさん) (@kmaeahshi): 作業中
+* 分散システム管理ツールの調査観点と対象製品リストアップ (@kmaehashi): Discussion参照
 * generatorのC++テンプレートの修正 pull req "#314":https://github.com/jubatus/jubatus/pull/314  by unnonouno  (@suma): マージ完了
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma): 進捗なし
 * feature/nearest_neighbor_and_push_mixer(@gwtnb, @suma): コンパイルとテスト通した
+
 h3. Announcements
+
+* 新メンバの方、websiteのメンバー一覧にpull-reqお願いします
 
 h3. Issues & Pull-Requests
 
@@ -32,7 +35,7 @@ h3. Discussion
 * （議論）Jubatusの*_serv.cppに実装されていた部分をcore(仮称)というモジュールへラッパとして分離したが名前を決めていなかったので、0.4.3リリースまでに決定・変更したい。 "#311":https://github.com/jubatus/jubatus/issues/311 (@suma)
 ** 考えてもらいたいこと
 *** まずはsrc/coreのcoreをリネームするだけでよいか。
-*** 変更後の名前は何が良いか。案： node, driver, container
+*** 変更後の名前は何が良いか。案： node, driver, container, task
 *** リストアップされたものの1つへcoreから変更します（将来的に、もっと良い名前が見つかった時に再度変更してもよい）。
 ** 結論： (MTG後に書く)
 
@@ -56,5 +59,7 @@ h3. Discussion
 *** 1年以内に、我々以外で利用される実例を作る、というような目標はどうでしょう (@unnonouno)
 ** 結論
 *** (MTG後に書く)
+
+* クラスタ管理ツール調査 (@kmaehashi): https://gist.github.com/kmaehashi/5c2bab221ed05a85d696
 
 h3. Action Items
