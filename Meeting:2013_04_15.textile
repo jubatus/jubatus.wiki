@@ -23,9 +23,9 @@ h3. Announcements
 
 h3. Issues & Pull-Requests
 
-* config のエラーメッセージを user-friendly に変更 "https://github.com/jubatus/jubatus/pull/312" (@kmaehashi, @y-oda-oni-juba): 対応中
+* config のエラーメッセージを user-friendly に変更 "#312":https://github.com/jubatus/jubatus/pull/312 (@kmaehashi, @y-oda-oni-juba): 対応中
 
-* 非同期大量データ一括writeでイベントループが固まるケースの修正 jubatus-mpio(#1) (@y-oda-oni-juba): 対応中
+* 非同期大量データ一括writeでイベントループが固まるケースの修正 jubatus-mpio "#1":https://github.com/jubatus/jubatus-mpio/issues/1 (@y-oda-oni-juba): 対応中
 
 h3. Discussion
 
