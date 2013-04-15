@@ -13,14 +13,13 @@ h3. Status of Action Items from Last Week
 
 * websiteでRuby 1.9対応と明記(現在は2.0確認していない, Ruby 2.0 + Rails + msgpack-rpcの組み合わせがマズイ) (@kmaehashi): 完了
 * "#pragma once" の残り (#313) (@kmaehashi): 完了
-* jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (@kmaehashi)
-* マニュアルの website リポジトリへのマージ (w/ Luoさん) (@kmaeahshi): 作業中
+* jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (@kmaehashi): 未着手
+* マニュアルの website リポジトリへのマージ (w/ @luomin) (@kmaeahshi): 作業中
 * 分散システム管理ツールの調査観点と対象製品リストアップ (@kmaehashi): Discussion参照
 * generatorのC++テンプレートの修正 pull req "#314":https://github.com/jubatus/jubatus/pull/314  by unnonouno  (@suma): マージ完了
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma): 進捗なし
 * feature/nearest_neighbor_and_push_mixer(@gwtnb, @suma): コンパイルとテスト通した
 * saveフォーマットドキュメント化(@rimms): 作業中("gist":https://gist.github.com/rimms/5343003)
-
 
 h3. Announcements
 
@@ -82,8 +81,9 @@ h3. Discussion
 h3. Action Items
 
 * dumpについて要件を調べる(@kumagi)
-* マニュアルをwebsiteにmergeしpull requestを行う(@luomin)
+* マニュアルをwebsiteにmergeしpull requestを行う(@luomin, @kmaehashi)
 * 来週まで：サーバとモジュールの分離作業にあたってどんな作業が必要かタスク洗い出し (@suma)
 * 来週まで：1年後のOSSどうするか目標
 ** OSSプロジェクトとしてどう達成するか
 ** フレームワークとして何を提供すべきか、何を提供すべきでないか
+* jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (@kmaehashi)
