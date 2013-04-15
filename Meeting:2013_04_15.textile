@@ -67,3 +67,6 @@ h3. Discussion
 * クラスタ管理ツール調査 (@kmaehashi): https://gist.github.com/kmaehashi/5c2bab221ed05a85d696
 
 h3. Action Items
+
+* dumpについて要件を調べる(@kumagi)
+* マニュアルをwebsiteにmergeしpull requestを行う(@luomin)
