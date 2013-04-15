@@ -34,6 +34,8 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* "参考資料":https://docs.google.com/presentation/d/1gvOcER_WcA8E6hA1vZjlY4nFMtHUS_222uTaIag2QSI/edit
+
 * （議論）Jubatusの*_serv.cppに実装されていた部分をcore(仮称)というモジュールへラッパとして分離したが名前を決めていなかったので、0.4.3リリースまでに決定・変更したい。 "#311":https://github.com/jubatus/jubatus/issues/311 (@suma)
 ** 考えてもらいたいこと
 *** まずはsrc/coreのcoreをリネームするだけでよいか。
