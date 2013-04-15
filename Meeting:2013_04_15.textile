@@ -19,7 +19,7 @@ h3. Status of Action Items from Last Week
 * generatorのC++テンプレートの修正 pull req "#314":https://github.com/jubatus/jubatus/pull/314  by unnonouno  (@suma): マージ完了
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma): 進捗なし
 * feature/nearest_neighbor_and_push_mixer(@gwtnb, @suma): コンパイルとテスト通した
-* saveフォーマットドキュメント化(@rimms): 作業中(https://gist.github.com/rimms/5343003)
+* saveフォーマットドキュメント化(@rimms): 作業中("https://gist.github.com/rimms/5343003")
 
 
 h3. Announcements
