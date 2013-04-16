@@ -23,7 +23,7 @@ h3. Status of Action Items from Last Week
 
 h3. Announcements
 
-* 新メンバの方、websiteのメンバー一覧にpull-reqお願いします
+* 新メンバの方、websiteのメンバー一覧にpull-reqお願いします (@kmaehashi) > 全体
 
 h3. Issues & Pull-Requests
 
@@ -83,7 +83,13 @@ h3. Action Items
 * dumpについて要件を調べる(@kumagi)
 * マニュアルをwebsiteにmergeしpull requestを行う(@luomin, @kmaehashi)
 * 来週まで：サーバとモジュールの分離作業にあたってどんな作業が必要かタスク洗い出し (@suma)
-* 来週まで：1年後のOSSどうするか目標
+* 来週まで：1年後のOSSどうするか目標 (全員)
 ** OSSプロジェクトとしてどう達成するか
 ** フレームワークとして何を提供すべきか、何を提供すべきでないか
-* jubacoreから依存しているヘッダファイルの依存性解決が必要 (#95) (@kmaehashi)
+* jubacoreから依存しているヘッダファイルの依存性解決 (#95) (@kmaehashi)
+* 再来週まで: クラスタ管理ツールの調査
+** Cloudera: @rimms
+** Hortonworks: @ unnonouno
+** Riak: @odasatoshi
+** Cassandra: @y-oda-oni-juba
+** kumofs: @gwtnb
