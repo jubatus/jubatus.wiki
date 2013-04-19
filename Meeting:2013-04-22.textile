@@ -1,0 +1,42 @@
+h2. Development Team Meeting (2013-04-22)
+
+* Date & Time: 2013-04-22 13:00-14:00 JST
+* Location: PFI Office
+* Attendees: @unnonouno, @suma, @odasatoshi, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb
+
+
+h3. Release Schedule
+
+* Jubatus 0.4.5: 2013-06-20
+
+h3. Status of Action Items from Last Week
+
+* dumpについて要件を調べる(@kumagi)
+* マニュアルをwebsiteにmergeしpull requestを行う(@luomin, @kmaehashi)
+* 来週まで：サーバとモジュールの分離作業にあたってどんな作業が必要かタスク洗い出し (@suma): Disucssion参照
+* jubacoreから依存しているヘッダファイルの依存性解決 (#95) (@kmaehashi)
+* MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma): 進捗なし
+* クラスタ管理ツールの調査
+** Cloudera: @rimms
+** Hortonworks: @ unnonouno
+** Riak: @odasatoshi
+** Cassandra: @y-oda-oni-juba
+** kumofs: @gwtnb
+
+h3. Announcements
+
+
+h3. Issues & Pull-Requests
+
+
+h3. Discussion
+
+* サーバとモジュールの分離作業にあたってどんな作業が必要かタスク洗い出し (@suma)
+** "suma/5402519":https://gist.github.com/suma/5402519
+* 1年後のOSSどうするか目標 (全員)
+** OSSプロジェクトとしてどう達成するか
+** フレームワークとして何を提供すべきか、何を提供すべきでないか
+
+h3. Action Items
+
+* dumpについて要件を調べる(@kumagi)
