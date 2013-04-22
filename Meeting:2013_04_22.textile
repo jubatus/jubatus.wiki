@@ -16,6 +16,9 @@ h3. Status of Action Items from Last Week
 * 来週まで：サーバとモジュールの分離作業にあたってどんな作業が必要かタスク洗い出し (@suma): Disucssion参照
 * jubacoreから依存しているヘッダファイルの依存性解決 (#95) (@kmaehashi): 完了(0.4.3 でリリース済)
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma): 進捗なし
+* save/load のフォーマットの検討 (@rimms) ("#295":https://github.com/jubatus/jubatus/issues/295)
+** magic number を追加するなどの構造の見直し、文章化を実施
+** Issues および Issues からリンクしている gist にコメントを頂きたい
 * クラスタ管理ツールの調査
 ** Cloudera: @rimms
 ** Hortonworks: @ unnonouno
