@@ -23,7 +23,7 @@ h3. Status of Action Items from Last Week
 ** Cloudera: @rimms: 調査中
 ** Hortonworks: @ unnonouno
 ** Riak: @odasatoshi
-** Cassandra: @y-oda-oni-juba
+** Cassandra: @y-oda-oni-juba: 進捗なし
 ** kumofs: @gwtnb
 
 h3. Announcements
@@ -42,6 +42,7 @@ h3. Discussion
 * 1年後のOSSどうするか目標 (全員)
 ** OSSプロジェクトとしてどう達成するか
 ** フレームワークとして何を提供すべきか、何を提供すべきでないか
+* jubatus サーバプロセスのユーザオペレーション誤りによるエラー終了時の挙動整理 ( "#321":https://github.com/jubatus/jubatus/issues/321 )
 
 h3. Action Items
 
