@@ -42,7 +42,7 @@ h3. Discussion
 * 1年後のOSSどうするか目標 (全員)
 ** OSSプロジェクトとしてどう達成するか
 ** フレームワークとして何を提供すべきか、何を提供すべきでないか
-* jubatus サーバプロセスのユーザオペレーション誤りによるエラー終了時の挙動整理 ( "#321":https://github.com/jubatus/jubatus/issues/321 )
+* jubatus サーバプロセスのユーザオペレーション誤りによるエラー終了時の挙動整理 ( "#321":https://github.com/jubatus/jubatus/issues/321 ) (@y-oda-oni-juba)
 
 h3. Action Items
 
