@@ -42,6 +42,7 @@ h3. Discussion
 * 1年後のOSSどうするか目標 (全員)
 ** OSSプロジェクトとしてどう達成するか
 ** フレームワークとして何を提供すべきか、何を提供すべきでないか
+** "google docs":https://docs.google.com/document/d/1Urt2LkxPHnOZK5P3uIJ3qE6yaHhVGT0BjIo6pgGF-Ks/edit?usp=sharing へ書きながら話し合いましょう(@suma) 
 * jubatus サーバプロセスのユーザオペレーション誤りによるエラー終了時の挙動整理 ( "#321":https://github.com/jubatus/jubatus/issues/321 ) (@y-oda-oni-juba)
 
 h3. Action Items
