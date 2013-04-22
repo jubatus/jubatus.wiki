@@ -21,7 +21,7 @@ h3. Status of Action Items from Last Week
 ** Issues または Issues からリンクしている gist にコメントを頂きたい
 * クラスタ管理ツールの調査
 ** Cloudera: @rimms: 調査中
-** Hortonworks: @ unnonouno
+** Hortonworks: @ unnonouno: 調査中、Apache Ambariを利用している
 ** Riak: @odasatoshi
 ** Cassandra: @y-oda-oni-juba: 進捗なし
 ** kumofs: @gwtnb: 調査中
