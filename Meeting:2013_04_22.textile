@@ -12,9 +12,9 @@ h3. Release Schedule
 h3. Status of Action Items from Last Week
 
 * dumpについて要件を調べる(@kumagi)
-* マニュアルをwebsiteにmergeしpull requestを行う(@luomin, @kmaehashi)
+* マニュアルをwebsiteにmergeしpull requestを行う(@luomin, @kmaehashi): 完了(0.4.3 でリリース済)
 * 来週まで：サーバとモジュールの分離作業にあたってどんな作業が必要かタスク洗い出し (@suma): Disucssion参照
-* jubacoreから依存しているヘッダファイルの依存性解決 (#95) (@kmaehashi)
+* jubacoreから依存しているヘッダファイルの依存性解決 (#95) (@kmaehashi): 完了(0.4.3 でリリース済)
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma): 進捗なし
 * クラスタ管理ツールの調査
 ** Cloudera: @rimms
