@@ -18,9 +18,9 @@ h3. Status of Action Items from Last Week
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma): 進捗なし
 * save/load のフォーマットの検討 (@rimms) ("#295":https://github.com/jubatus/jubatus/issues/295)
 ** magic number を追加するなどの構造の見直し、文章化を実施
-** Issues および Issues からリンクしている gist にコメントを頂きたい
+** Issues または Issues からリンクしている gist にコメントを頂きたい
 * クラスタ管理ツールの調査
-** Cloudera: @rimms
+** Cloudera: @rimms: 調査中
 ** Hortonworks: @ unnonouno
 ** Riak: @odasatoshi
 ** Cassandra: @y-oda-oni-juba
