@@ -24,7 +24,7 @@ h3. Status of Action Items from Last Week
 ** Hortonworks: @ unnonouno
 ** Riak: @odasatoshi
 ** Cassandra: @y-oda-oni-juba: 進捗なし
-** kumofs: @gwtnb
+** kumofs: @gwtnb: 調査中
 
 h3. Announcements
 
