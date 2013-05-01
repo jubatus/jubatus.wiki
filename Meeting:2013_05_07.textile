@@ -1,0 +1,34 @@
+h2. Development Team Meeting
+
+* Date & Time: 2013-05-07 15:30-16:30 JST
+* Location: PFI Office
+* Attendees: @unnonouno, @suma, @odasatoshi, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb, @murasehiroaki, mizuno
+
+h3. Release Schedule
+
+* Jubatus 0.4.4: 2013-06-21
+
+h3. Status of Action Items from Last Week
+
+* dumpについて要件を調べる(@kumagi)
+* MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma -> @y-oda-oni-juba)
+* 個人の目標を決める、メンバ一覧に書いて宣言する (全員)
+* クラスタ管理ツールの調査
+** Cloudera: @rimms
+** Hortonworks: @unnonouno: Apache Ambariを利用している
+** Riak: @odasatoshi: 
+** Cassandra: @y-oda-oni-juba: 
+** kumofs: @gwtnb: 
+** その他: @kmaehashi: 
+
+h3. Announcements
+
+
+h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open
+
+
+h3. Discussion
+
+
+h3. Action Items
+
