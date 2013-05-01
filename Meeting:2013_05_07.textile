@@ -14,7 +14,7 @@ h3. Status of Action Items from Last Week
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma -> @y-oda-oni-juba)
 * 個人の目標を決める、メンバ一覧に書いて宣言する (全員)
 * クラスタ管理ツールの調査
-** Cloudera: @rimms
+** Cloudera: @rimms : "調査完了":https://gist.github.com/rimms/ca53eb5c6ad5e1ec389d
 ** Hortonworks: @unnonouno: Apache Ambariを利用している
 ** Riak: @odasatoshi: 
 ** Cassandra: @y-oda-oni-juba: 
@@ -31,4 +31,3 @@ h3. Discussion
 
 
 h3. Action Items
-
