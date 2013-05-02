@@ -12,7 +12,6 @@ h3. Status of Action Items from Last Week
 
 * dumpについて要件を調べる(@kumagi)
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma -> @y-oda-oni-juba)
-* refactoring/coreブランチでのサーバのディレクトリ分離作業(@luomin, @y-oda-oni-juba, @kmaehashi, @gwtnb, @odasatoshi, @suma) "#323":https://github.com/jubatus/jubatus/issues/323 : 完了、developへマージ済み
 * 個人の目標を決める、メンバ一覧に書いて宣言する (全員)
 * クラスタ管理ツールの調査
 ** Cloudera: @rimms : "調査完了":https://gist.github.com/rimms/ca53eb5c6ad5e1ec389d
