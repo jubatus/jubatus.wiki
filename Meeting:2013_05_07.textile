@@ -30,7 +30,7 @@ h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/
 * refactoring/coreブランチでのサーバのディレクトリ分離作業(@luomin, @y-oda-oni-juba, @kmaehashi, @gwtnb, @odasatoshi, @suma) "#323":https://github.com/jubatus/jubatus/issues/323 : 完了、developへマージ済み
 * graph::remove_node may cause dead lock "#311":https://github.com/jubatus/jubatus/issues/331 (@gwtnb): 対応中
 * Dead lock in anomaly::add method. "#329":https://github.com/jubatus/jubatus/pull/329 (@gwtnb): 完了、developへマージ済み
-
+* Some names are reserved for implementation. "#333": https://github.com/jubatus/jubatus/issues/333: 完了
 
 h3. Discussion
 
