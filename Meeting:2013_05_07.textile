@@ -19,7 +19,7 @@ h3. Status of Action Items from Last Week
 ** Hortonworks: @unnonouno: Apache Ambariを利用している
 ** Riak: @odasatoshi: "riak control":https://gist.github.com/odasatoshi/5524441
 ** Cassandra: @y-oda-oni-juba: "完了":https://gist.github.com/y-oda-oni-juba/5524170
-** kumofs: @gwtnb: 
+** kumofs: @gwtnb: "kumofs":https://gist.github.com/gwtnb/cc7a5d636eeb176ee1ef
 ** その他: @kmaehashi: 
 ** Jubatus0.4: "jubavisor/ctl":https://gist.github.com/y-oda-oni-juba/5530148
 
