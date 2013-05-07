@@ -48,6 +48,8 @@ h3. Discussion
 ** developブランチ内ではserverとcoreに分離したため、サーバアプリ・モジュールのそれぞれでバージョンを付けることも可能にはなった。
 ** 長い期間メジャーバージョンが1にならなかったライブラリの例として、OpenSSLがある
 
+* debian testingでお願いする件どうなった?(@suma)
+
 * "issue #318":https://github.com/jubatus/jubatus/pull/318 (global_id_generator のヘッダのデグレードの件) の反省を生かして、次のルール/ガイドライン決めをしたい (@kmaehashi)
 ** チームメンバのpull-request/commit使い分けルール
 *** どういうときに pr し、どういうときに commit するのか
