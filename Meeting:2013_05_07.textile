@@ -31,6 +31,8 @@ h3. Announcements
 
 h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open
 
+* ここに上がってこない issue/pr を放置することを防止するため、毎回最初に上記リンクで Issue の全体を確認したい (@kmaehashi)
+
 * Add ranking by y-tag "#328":https://github.com/jubatus/jubatus/pull/328 (@odasatoshi):
 * Error in lof with inverted_index. "#315":https://github.com/jubatus/jubatus/issues/315 (@suma): 完了
 * refactoring/coreブランチでのサーバのディレクトリ分離作業(@luomin, @y-oda-oni-juba, @kmaehashi, @gwtnb, @odasatoshi, @suma) "#323":https://github.com/jubatus/jubatus/issues/323 : 完了、developへマージ済み
