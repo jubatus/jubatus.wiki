@@ -16,7 +16,7 @@ h3. Status of Action Items from Last Week
 * クラスタ管理ツールの調査
 ** Cloudera: @rimms : "調査完了":https://gist.github.com/rimms/ca53eb5c6ad5e1ec389d
 ** Hortonworks: @unnonouno: Apache Ambariを利用している
-** Riak: @odasatoshi: "完了":https://gist.github.com/odasatoshi/5524441
+** Riak: @odasatoshi: "riak control":https://gist.github.com/odasatoshi/5524441
 ** Cassandra: @y-oda-oni-juba: "完了":https://gist.github.com/y-oda-oni-juba/5524170
 ** kumofs: @gwtnb: 
 ** その他: @kmaehashi: 
