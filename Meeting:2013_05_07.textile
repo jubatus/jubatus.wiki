@@ -13,6 +13,7 @@ h3. Status of Action Items from Last Week
 * dumpについて要件を調べる(@kumagi)
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma -> @y-oda-oni-juba)
 * 個人の目標を決める、メンバ一覧に書いて宣言する (全員)
+** websiteのテンプレ準備が整ってないためgistにコメントするのはどうでしょう "suma/8e89a5da2abd7a82a3c2":https://gist.github.com/suma/8e89a5da2abd7a82a3c2
 * クラスタ管理ツールの調査
 ** Cloudera: @rimms : "調査完了":https://gist.github.com/rimms/ca53eb5c6ad5e1ec389d
 ** Hortonworks: @unnonouno: Apache Ambariを利用している
