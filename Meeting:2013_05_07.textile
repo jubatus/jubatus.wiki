@@ -63,7 +63,7 @@ h3. Discussion
 *** 参考: "Scalaのポリシ":https://github.com/scala/scala/wiki/Pull-Request-Policy
 
 * リリース作業のスケジュールの見直し (@y-oda-oni-juba)
-** リリース日より前に code-freeze 日を設定したい。（Jubatus本体は自動テストがあるのでまだ良いが、その他周辺のコードはリリース当日に動作確認を行なっており、余裕がない）
+** リリース日より前に Jubatus本体の code-freeze 日を設定したい。（Jubatus本体は自動テストがあるのでまだ良いが、その他周辺のコードはリリース当日に動作確認を行なっており、余裕がない）
 ** feature-freeze 日は必要か？
 
 h3. Action Items
