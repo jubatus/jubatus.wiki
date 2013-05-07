@@ -25,6 +25,9 @@ h3. Status of Action Items from Last Week
 
 h3. Announcements
 
+* Jubatusをフレームワークとしてどこまで持って行くのか決めるため、機械学習のタスク洗い出しをやりたい (@suma)
+** 背景：現状ではdatum型を入力し、fv_converterでJubatus内部のsfv_t(sparse feature vector: vector<pair<string, float> >)で表現されて、sfv_t向けに実装されたアルゴリズムのみJubatusは機能を提供している。そのため、datumとsfv_t以外のにもJubatusで扱いたいと考えている対象タスクを洗い出し、実装する機能を見極めたい。
+** また、Jubatus開発チームではない開発者(ユーザ)が独自に機械学習のアルゴリズムを実装することを想定したとき、Jubatusはどんな機能を提供するのか最低限のラインを決めたい。もしくはそれを想定するのか・しないのかをはっきりさせたい。（例：○○というタスク・アルゴリズムをJubatusのコードをもとに自作したいという人が出てきたとき、Jubatus公式ではどのモジュールを使うと実現できると説明するか、どのような拡張のされ方を想定するのか、どのように使って欲しいのか。という点を可能な限りはっきりさせる）
 
 h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open
 
