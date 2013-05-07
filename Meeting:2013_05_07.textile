@@ -34,5 +34,13 @@ h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/
 
 h3. Discussion
 
+* nearest_neighbor/新mixer ("feature/nearest_neighbor_and_push_mixer":https://github.com/jubatus/jubatus/tree/feature/nearest_neighbor_and_push_mixer )のマージをどうするのか (@suma)
+* クローズドで開発していた機能をOSSへ取り込むときの方針はどうするのか？ (@suma)
+** 背景：いままでgraph(0.3)やanomaly(0.4)をマイナー番号のインクリメントと一緒に追加してきた。機能追加にあたって、既存のインタフェース(コマンドラインオプション)の互換性を維持したまま機能追加をするのは簡単ではない。また、最新のgit developブランチへrebaseする作業の労力も大きい。
+* バージョンアップ(機能追加時の番号インクリメント)の方針はどうするか？ (@suma)
+** 現在：機能追加でマイナー番号(2つめ)、メンテナンスではリビジョン番号(3つめ)のインクリメント。マイナー番号のインクリメントではインタフェースの互換性を壊す変更が多い(0.2→0.3, 0.3→0.4)。
+** developブランチ内ではserverとcoreに分離したため、サーバアプリ・モジュールのそれぞれでバージョンを付けることも可能にはなった。
+** 長い期間メジャーバージョンが1にならなかったライブラリの例として、OpenSSLがある
+
 
 h3. Action Items
