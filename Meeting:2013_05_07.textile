@@ -68,6 +68,10 @@ h3. Discussion
 
 h3. Action Items
 
+* dumpについて要件を調べる(@kumagi)
+* MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@suma -> @y-oda-oni-juba)
+* 個人の目標を決める、メンバ一覧に書いて宣言する (全員): "suma/5530146":https://gist.github.com/suma/5530146
+
 * 個人目標を website に書けるよう sphinx テンプレート修正 (@kmaehashi)
 * クラスタ管理ツールの調査まとめ (@rimms)
 * Issues & Pull-Requests 棚卸方針 (@kmaehashi)
