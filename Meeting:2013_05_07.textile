@@ -74,6 +74,6 @@ h3. Action Items
 
 * 個人目標を website に書けるよう sphinx テンプレート修正 (@kmaehashi)
 * クラスタ管理ツールの調査まとめ (@rimms)
-* Issues & Pull-Requests 棚卸方針 (@kmaehashi)
-* pull-request などの扱い方針 (@kmaehashi)
-* debian testing の依頼メール (@unnonouno)
+* Issues & Pull-Requests 棚卸方針ドラフト作成 (@kmaehashi)
+* pull-request などの扱い方針ドラフト作成 (@kmaehashi)
+* debian testing の依頼メール送信 (@unnonouno)
