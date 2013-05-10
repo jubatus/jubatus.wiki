@@ -10,12 +10,10 @@ h3. Release Schedule
 
 h3. Status of Action Items from Last Week
 
-
 * dumpについて要件を調べる(@kumagi)
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@y-oda-oni-juba)
 * 個人の目標を決める、メンバ一覧に書いて宣言する (全員): "suma/5530146":https://gist.github.com/suma/5530146
-
-* 個人目標を website に書けるよう sphinx テンプレート修正 (@kmaehashi)
+* 個人目標を website に書けるよう sphinx テンプレート修正 (@kmaehashi): 完了
 * クラスタ管理ツールの調査まとめ (@rimms)
 * Issues & Pull-Requests 棚卸方針ドラフト作成 (@kmaehashi)
 * pull-request などの扱い方針ドラフト作成 (@kmaehashi)
@@ -23,6 +21,9 @@ h3. Status of Action Items from Last Week
 * 機械学習のアルゴリズム・タスク等の洗い出し (@suma)
 
 h3. Announcements
+
+* 個人の目標宣言について (全体打合せでアナウンス) (@kmaehashi)
+** 全体打合せの時点までにExcelに書いてある内容はこちらで反映しておきます。以後は pull-req してください。
 
 h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open
 
