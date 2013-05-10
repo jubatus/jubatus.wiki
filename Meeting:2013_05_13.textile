@@ -18,7 +18,7 @@ h3. Status of Action Items from Last Week
 * Issues & Pull-Requests 棚卸方針ドラフト作成 (@kmaehashi)
 * pull-request などの扱い方針ドラフト作成 (@kmaehashi)
 * debian testing の依頼メール送信 (@unnonouno)
-* 機械学習のアルゴリズム・タスク等の洗い出し (@suma)
+* 機械学習のアルゴリズム・タスク等の洗い出し (@suma): 洗い出しの候補準備、作業依頼
 
 h3. Announcements
 
@@ -29,6 +29,7 @@ h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/
 
 * Add ranking by y-tag "#328":https://github.com/jubatus/jubatus/pull/328 (@odasatoshi)
 * graph::remove_node may cause dead lock "#311":https://github.com/jubatus/jubatus/issues/331 (@gwtnb): 
+* move machine-learning testing to driver from server "#322":https://github.com/jubatus/jubatus/issues/322 (@suma): 完了
 
 h3. Discussion
 
