@@ -28,9 +28,13 @@ h3. Announcements
 h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open
 
 * Add ranking by y-tag "#328":https://github.com/jubatus/jubatus/pull/328 (@odasatoshi)
-* graph::remove_node may cause dead lock "#311":https://github.com/jubatus/jubatus/issues/331 (@gwtnb): 対応中
+* graph::remove_node may cause dead lock "#311":https://github.com/jubatus/jubatus/issues/331 (@gwtnb): 
 
 h3. Discussion
 
+* 記録とプロモーションの意味合いで、成果の見える化を実施したい (@kmaehashi)
+** Wiki に Contributor List を作る
+** Publications の最新化を行う: http://jubat.us/en/misc.html#publications
+*** これも wiki に移行して、手軽に更新できるようにしてもよいかも
 
 h3. Action Items
