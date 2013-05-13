@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-05-07 15:30-16:30 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @odasatoshi, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb, @murasehiroaki, mizuno
+* Attendees: @unnonouno, @suma, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb, @murasehiroaki, mizuno
 
 h3. Release Schedule
 
