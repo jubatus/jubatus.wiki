@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-05-13 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @odasatoshi, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb, @murasehiroaki, mizuno
+* Attendees: @unnonouno, @suma, @odasatoshi, @luomin, @gwtnb
 
 h3. Release Schedule
 
@@ -10,15 +10,17 @@ h3. Release Schedule
 
 h3. Status of Action Items from Last Week
 
-* dumpについて要件を調べる(@kumagi)
+* dumpについて要件を調べる(@kumagi): 作業中（今週水曜に進む）
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@y-oda-oni-juba)
 * 個人の目標を決める、メンバ一覧に書いて宣言する (全員): "suma/5530146":https://gist.github.com/suma/5530146
 * 個人目標を website に書けるよう sphinx テンプレート修正 (@kmaehashi): 完了
 * クラスタ管理ツールの調査まとめ (@rimms)
 * Issues & Pull-Requests 棚卸方針ドラフト作成 (@kmaehashi)
 * pull-request などの扱い方針ドラフト作成 (@kmaehashi)
-* debian testing の依頼メール送信 (@unnonouno)
-* 機械学習のアルゴリズム・タスク等の洗い出し (@suma): 洗い出しの候補準備、作業依頼
+* debian testing の依頼メール送信 (@unnonouno): これからやる
+* 機械学習のアルゴリズム・タスク等の洗い出し (@suma): 洗い出しの候補準備、作業依頼。
+** アウトプット：フレームワークの設計、開発（実装）
+** 作業優先度は高いか？ → odasatoshi, luomin, unnonouno, suma, gwtnbにとっての優先度は高いので、継続的に作業をしていきたい。ユースケース・洗い出しのやり方はまた考えましょう。
 
 h3. Announcements
 
@@ -28,7 +30,7 @@ h3. Announcements
 h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open
 
 * Add ranking by y-tag "#328":https://github.com/jubatus/jubatus/pull/328 (@odasatoshi): 実装範囲把握、特許調査開始
-* graph::remove_node may cause dead lock "#311":https://github.com/jubatus/jubatus/issues/331 (@gwtnb): 
+* graph::remove_node may cause dead lock "#331":https://github.com/jubatus/jubatus/issues/331 (@gwtnb): 進捗なし
 * move machine-learning testing to driver from server "#322":https://github.com/jubatus/jubatus/issues/322 (@suma): 完了
 * stat doesn't serialize stats_ field "#320":https://github.com/jubatus/jubatus/issues/320 (@suma): 完了
 
@@ -38,5 +40,18 @@ h3. Discussion
 ** Wiki に Contributor List を作る
 ** Publications の最新化を行う: http://jubat.us/en/misc.html#publications
 *** これも wiki に移行して、手軽に更新できるようにしてもよいかも
+** 議論：Contributor Listはまた来週議論。Publicationsは更新する必要がある。
+** websiteに更新していたらwikiに必要する必要はない。
 
 h3. Action Items
+
+* dumpについて要件を調べる(@kumagi)
+* MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@y-oda-oni-juba)
+* クラスタ管理ツールの調査まとめ (@rimms)
+* Issues & Pull-Requests 棚卸方針ドラフト作成 (@kmaehashi)
+* pull-request などの扱い方針ドラフト作成 (@kmaehashi)
+* debian testing の依頼メール送信 (@unnonouno)
+* Publications の最新化(XLDB Asia, XLDB, YouTube)(@unnonouno)
+* 2013年度のマイルストーン・目標の議論案を来週持ってくる(予定) (@odasatoshi)
+** リファクタリングよりも先の話：フレームワークとしてのJubatus、分散環境での試験・評価のための設計、ドキュメンテーション。
+
