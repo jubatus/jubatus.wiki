@@ -22,6 +22,7 @@ h3. Status of Action Items from Last Week
 ** kumofs: @gwtnb: "kumofs":https://gist.github.com/gwtnb/cc7a5d636eeb176ee1ef
 ** その他: @kmaehashi: 
 ** Jubatus0.4: "jubavisor/ctl":https://gist.github.com/y-oda-oni-juba/5530148
+** 結論: 各ツールの機能の和集合に対して、どうのように活用するか、代替手段は有るか、実際にどれくらいコストがかかるかの3点をまとめる (@rimms)
 
 h3. Announcements
 
@@ -65,6 +66,7 @@ h3. Discussion
 * リリース作業のスケジュールの見直し (@y-oda-oni-juba)
 ** リリース日より前に Jubatus本体の code-freeze 日を設定したい。（Jubatus本体は自動テストがあるのでまだ良いが、その他周辺のコードはリリース当日に動作確認を行なっており、余裕がない）
 ** feature-freeze 日は必要か？
+*** 結論: code-freeze日を作る（2日前）、feature-freezeまでは要らない
 
 h3. Action Items
 
