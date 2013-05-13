@@ -27,7 +27,7 @@ h3. Announcements
 
 h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open
 
-* Add ranking by y-tag "#328":https://github.com/jubatus/jubatus/pull/328 (@odasatoshi)
+* Add ranking by y-tag "#328":https://github.com/jubatus/jubatus/pull/328 (@odasatoshi): 実装範囲把握、特許調査開始
 * graph::remove_node may cause dead lock "#311":https://github.com/jubatus/jubatus/issues/331 (@gwtnb): 
 * move machine-learning testing to driver from server "#322":https://github.com/jubatus/jubatus/issues/322 (@suma): 完了
 * stat doesn't serialize stats_ field "#320":https://github.com/jubatus/jubatus/issues/320 (@suma): 完了
