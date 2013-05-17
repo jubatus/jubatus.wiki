@@ -12,7 +12,7 @@ h3. Status of Action Items from Last Week
 
 * dumpについて要件を調べる(@kumagi)
 * MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@y-oda-oni-juba)
-* クラスタ管理ツールの調査まとめ (@rimms)
+* クラスタ管理ツールの調査まとめ (@rimms): 完了(本日議論)
 * Issues & Pull-Requests 棚卸方針ドラフト作成 (@kmaehashi): 完了(本日議論)
 * pull-request などの扱い方針ドラフト作成 (@kmaehashi): 完了(本日議論)
 * debian testing の依頼メール送信 (@unnonouno)
@@ -36,7 +36,7 @@ h3. Discussion
 ** "Pull-Request ポリシ":https://gist.github.com/kmaehashi/f1b25f46c7809df2e6dd
 *** 参考: "Scala: Pull-Request Policy":https://github.com/scala/scala/wiki/Pull-Request-Policy
 ** "各領域の担当者":https://gist.github.com/kmaehashi/771a85be03662c515012
+* クラスタ管理ツール の 機能 と 開発優先度 の議論 ("資料":https://docs.google.com/spreadsheet/ccc?key=0AvVV0QB-p1UodEdvMlVyelM2TGxVZk1oNnU0LURQSFE#gid=1)
 
 h3. Action Items
-
 
