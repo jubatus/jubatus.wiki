@@ -29,6 +29,14 @@ h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/
 
 h3. Discussion
 
+* Issue/Pull-request などの取り扱い方法について標準を決める (@kmaehashi)
+** 開発ポリシ: https://gist.github.com/kmaehashi/ba86f7c93602b4c3ba0f
+** Issue ポリシ: https://gist.github.com/kmaehashi/4cd58d153d7c2e939e0d
+*** 参考: vim-jp の Issue 管理ラベル
+** Pull-Request ポリシ: https://gist.github.com/kmaehashi/f1b25f46c7809df2e6dd
+*** 参考: Scala: Pull-Request Policy
+** 各領域の担当者: https://gist.github.com/kmaehashi/771a85be03662c515012
+
 h3. Action Items
 
 
