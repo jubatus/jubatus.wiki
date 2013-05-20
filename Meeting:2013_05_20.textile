@@ -41,7 +41,7 @@ h3. Discussion
 * "クラスタ管理ツール の 機能 と 開発優先度 の議論":https://docs.google.com/spreadsheet/ccc?key=0AvVV0QB-p1UodEdvMlVyelM2TGxVZk1oNnU0LURQSFE#gid=1 (@rimms)
 
 * RPCエラー処理について (@y-oda-oni-juba)
-** genderを題材にたたき台作成した。"レビューお願いします":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
+** genderを題材にたたき台作成した。 "レビューお願いします":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
 ** ユーザへのリリース方法: *-client-skelton への取り込み？ ドキュメント？
 ** Javaクライアントライブラリのエラーの扱いに問題がある: java-msgpack-rpc本家に修正依頼？ 本家に pull-req?
 
