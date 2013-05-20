@@ -27,6 +27,8 @@ h3. Announcements
 
 h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open
 
+* juba*keeper can't use 30 seconds or more as timeout time "#330":https://github.com/jubatus/jubatus/pull/330 (@y-oda-oni-juba): 完了
+
 h3. Discussion
 
 * Issue/Pull-request などの取り扱い方法について標準を決める (@kmaehashi)
@@ -39,4 +41,3 @@ h3. Discussion
 * "クラスタ管理ツール の 機能 と 開発優先度 の議論":https://docs.google.com/spreadsheet/ccc?key=0AvVV0QB-p1UodEdvMlVyelM2TGxVZk1oNnU0LURQSFE#gid=1 (@rimms)
 
 h3. Action Items
-
