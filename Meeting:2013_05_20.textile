@@ -28,6 +28,7 @@ h3. Announcements
 h3. "Issues & Pull-Requests":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open
 
 * juba*keeper can't use 30 seconds or more as timeout time "#330":https://github.com/jubatus/jubatus/pull/330 (@y-oda-oni-juba): 完了
+* Fixed namespace of types under jubatus/core/common "#335":https://github.com/jubatus/jubatus/pull/335 "#345":https://github.com/jubatus/jubatus/pull/345 (@gwtnb): cpplint
 
 h3. Discussion
 
