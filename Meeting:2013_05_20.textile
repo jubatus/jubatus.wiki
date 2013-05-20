@@ -11,7 +11,7 @@ h3. Release Schedule
 h3. Status of Action Items from Last Week
 
 * dumpについて要件を調べる(@kumagi)
-* MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@y-oda-oni-juba)
+* MessagePack-RPCのエラーについてまずclassifierなどでテンプレを作る(@y-oda-oni-juba): たたき台完了。レビュー希望
 * クラスタ管理ツールの調査まとめ (@rimms): 完了(本日議論)
 * Issues & Pull-Requests 棚卸方針ドラフト作成 (@kmaehashi): 完了(本日議論)
 * pull-request などの扱い方針ドラフト作成 (@kmaehashi): 完了(本日議論)
