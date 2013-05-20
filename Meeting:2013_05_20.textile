@@ -15,8 +15,8 @@ h3. Status of Action Items from Last Week
 * クラスタ管理ツールの調査まとめ (@rimms): 完了(本日議論)
 * Issues & Pull-Requests 棚卸方針ドラフト作成 (@kmaehashi): 完了(本日議論)
 * pull-request などの扱い方針ドラフト作成 (@kmaehashi): 完了(本日議論)
-* debian testing の依頼メール送信 (@unnonouno)
-* Publications の最新化(XLDB Asia, XLDB, YouTube)(@unnonouno)
+* debian testing の依頼メール送信 (@unnonouno): 返信きたので対応中
+* Publications の最新化(XLDB Asia, XLDB, YouTube)(@unnonouno): 修正完了、pullrequestで送ったので確認後マージ
 * 2013年度のマイルストーン・目標の議論案を来週持ってくる(予定) (@odasatoshi)
 ** リファクタリングよりも先の話：フレームワークとしてのJubatus、分散環境での試験・評価のための設計、ドキュメンテーション。
 
