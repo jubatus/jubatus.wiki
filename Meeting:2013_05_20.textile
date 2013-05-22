@@ -39,12 +39,18 @@ h3. Discussion
 ** "Pull-Request ポリシ":https://gist.github.com/kmaehashi/f1b25f46c7809df2e6dd
 *** 参考: "Scala: Pull-Request Policy":https://github.com/scala/scala/wiki/Pull-Request-Policy
 ** "各領域の担当者":https://gist.github.com/kmaehashi/771a85be03662c515012
+ → 5/22までにレビューを行い、必要に応じてコメントを付ける。
+ → 次週MTGまでに、コメントの吸収したものを再提示する。
 * "クラスタ管理ツール の 機能 と 開発優先度 の議論":https://docs.google.com/spreadsheet/ccc?key=0AvVV0QB-p1UodEdvMlVyelM2TGxVZk1oNnU0LURQSFE#gid=1 (@rimms)
+ → 5/22までにレビューを行い、必要に応じてコメントを付ける。
+ → 次週MTGまでに、コメントの吸収したものを再提示する。
 
 * RPCエラー処理について (@y-oda-oni-juba)
 ** genderを題材にたたき台作成した。 "レビューお願いします":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
 ** ユーザへのリリース方法: *-client-skelton への取り込み？ ドキュメント？
+ → 両者を実施。まずは、skeltonから
 ** Javaクライアントライブラリのエラーの扱いに問題がある(すべてのエラーが1種類の例外クラスで報告されてしまう）。java-msgpack-rpc本家に修正依頼？ 本家に pull-req?
 ** Java以外のクライアントにも問題はあるが、許容できる範囲と考える。 "問題点一覧":https://gist.github.com/y-oda-oni-juba/49876480a315b50bb145
+ → 0.4.4までにJava以外のクライアントに対応する。
 
 h3. Action Items
