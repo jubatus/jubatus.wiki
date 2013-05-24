@@ -1,0 +1,43 @@
+h2. Development Team Meeting
+
+* Date & Time: 2013-05-27 13:00-14:00 JST
+* Location: PFI Office
+* Attendees: @unnonouno, @suma, @odasatoshi, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb, @murasehiroaki, mizuno
+
+h3. Release Schedule
+
+* Jubatus 0.4.4: 2013-06-21
+
+h3. Status of Action Items from Last Week
+
+* dumpについて要件を調べる (@kumagi)
+* 各ポリシーのレビュー (各自): 完了
+* MessagePack-RPCのエラーについてテンプレ: たたき台のレビュー (各自)
+* クラスタ管理ツールのまとめレビュー (各自)
+* 個人の目標宣言の website マージ (@kmaehashi): 完了
+* Fixed namespace of types under jubatus/core/common "#335":https://github.com/jubatus/jubatus/pull/335 "#345":https://github.com/jubatus/jubatus/pull/345 (@gwtnb): cpplint
+* debian testing の依頼メール対応 (@unnonouno)
+* Publications の最新化(XLDB Asia, XLDB, YouTube)　確認後マージ　(@unnonouno)
+* 2013年度のマイルストーン・目標の議論案を持ってくる(予定) (@odasatoshi)
+
+h3. Announcements
+
+
+h3. Issues & Pull-Requests ("Open":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open | "Closed":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&page=1&sort=updated&state=closed | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+
+h3. Discussion
+
+* Issue/Pull-request などの扱い レビュー結果確認 (@kmaehashi)
+** "開発ポリシ":https://gist.github.com/kmaehashi/ba86f7c93602b4c3ba0f
+** "Issue ポリシ":https://gist.github.com/kmaehashi/4cd58d153d7c2e939e0d
+** "Pull-Request ポリシ":https://gist.github.com/kmaehashi/f1b25f46c7809df2e6dd
+** "各領域の担当者":https://gist.github.com/kmaehashi/771a85be03662c515012
+** 合意であれば、手分けして Issue 再ラベル作業に着手したい
+ 
+* "クラスタ管理ツール の 機能 と 開発優先度 の議論":https://docs.google.com/spreadsheet/ccc?key=0AvVV0QB-p1UodEdvMlVyelM2TGxVZk1oNnU0LURQSFE#gid=1 レビュー結果確認 (@rimms)
+
+* RPCエラー処理について レビュー結果確認 (@y-oda-oni-juba)
+** genderを題材にたたき台作成した。 "レビューお願いします":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
+
+h3. Action Items
