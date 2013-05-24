@@ -54,3 +54,13 @@ h3. Discussion
  → 0.4.4までにJava以外のクライアントに対応する。
 
 h3. Action Items
+
+* dumpについて要件を調べる (@kumagi)
+* 各ポリシーのレビュー (各自)
+* MessagePack-RPCのエラーについてテンプレ: たたき台のレビュー (各自)
+* クラスタ管理ツールのまとめレビュー (各自)
+* 個人の目標宣言の website マージ (@kmaehashi)
+* Fixed namespace of types under jubatus/core/common "#335":https://github.com/jubatus/jubatus/pull/335 "#345":https://github.com/jubatus/jubatus/pull/345 (@gwtnb): cpplint
+* debian testing の依頼メール対応 (@unnonouno)
+* Publications の最新化(XLDB Asia, XLDB, YouTube)　確認後マージ　(@unnonouno)
+* 2013年度のマイルストーン・目標の議論案を持ってくる(予定) (@odasatoshi)
