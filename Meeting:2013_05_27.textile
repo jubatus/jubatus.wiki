@@ -10,21 +10,22 @@ h3. Release Schedule
 
 h3. Status of Action Items from Last Week
 
-* dumpについて要件を調べる (@kumagi)
+* dumpについて要件を調べる (@kumagi): ヒヤリングを実施。詳細はディスカッション中
 * 各ポリシーのレビュー (各自): 完了
-* MessagePack-RPCのエラーについてテンプレ: たたき台のレビュー (各自)
-* クラスタ管理ツールのまとめレビュー (各自)
+* MessagePack-RPCのエラーについてテンプレ: たたき台のレビュー (各自): 本日議論
+* クラスタ管理ツールのまとめレビュー (各自): 完了(本日議論)
 * 個人の目標宣言の website マージ (@kmaehashi): 完了
 * Fixed namespace of types under jubatus/core/common "#335":https://github.com/jubatus/jubatus/pull/335 "#345":https://github.com/jubatus/jubatus/pull/345 (@gwtnb): 完了
 * debian testing の依頼メール対応 (@unnonouno): 継続
 * Publications の最新化(XLDB Asia, XLDB, YouTube)　確認後マージ　(@unnonouno): 完了
-* 2013年度のマイルストーン・目標の議論案を持ってくる(予定) (@odasatoshi)
-* "オペレーションミス時のエラー方針について #321":https://github.com/jubatus/jubatus/issues/321 (@rimms, @y-oda-oni-juba): "進め方を検討中":https://gist.github.com/rimms/5762264379e1beaa29c9 (本日議論)
+* 2013年度のマイルストーン・目標の議論案を持ってくる(予定) (@odasatoshi): 本日議論
+* "オペレーションミス時のエラー方針について #321":https://github.com/jubatus/jubatus/issues/321 (@rimms, @y-oda-oni-juba): "進め方を検討中":https://gist.github.com/rimms/5762264379e1beaa29c9: 本日議論
 
 h3. Announcements
 
 
 h3. Issues & Pull-Requests ("Open":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open | "Closed":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&page=1&sort=updated&state=closed | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
 
 h3. Discussion
 
@@ -34,10 +35,29 @@ h3. Discussion
 ** "Pull-Request ポリシ":https://gist.github.com/kmaehashi/f1b25f46c7809df2e6dd
 ** "各領域の担当者":https://gist.github.com/kmaehashi/771a85be03662c515012
 ** 合意であれば、手分けして Issue 再ラベル作業に着手したい
- 
+*** -> まずはこれで回してみる
+
 * "クラスタ管理ツール の 機能 と 開発優先度 の議論":https://docs.google.com/spreadsheet/ccc?key=0AvVV0QB-p1UodEdvMlVyelM2TGxVZk1oNnU0LURQSFE#gid=1 レビュー結果確認 (@rimms)
+** ポリシーに従って Issue として挙げる (@rimms)
 
 * RPCエラー処理について レビュー結果確認 (@y-oda-oni-juba)
 ** genderを題材にたたき台作成した。 レビューお願いします。 "まとめ文書":https://gist.github.com/y-oda-oni-juba/b28674a085340f6eda3e  /  "(コード)":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
+** -> レビューを行い、まとめ文書にコメントする
+
+* "オペレーションミス時のエラー方針について #321":https://github.com/jubatus/jubatus/issues/321 (@rimms, @y-oda-oni-juba): "進め方を検討中":https://gist.github.com/rimms/5762264379e1beaa29c9
 
 h3. Action Items
+
+* ポリシー関連
+** ラベル作成とリラベル作業の分担決めを行う (@kmaehashi)
+** ポリシーから洗い出した Contribution Guildeline を作成する (@luomin, @kmaehashi)
+** Pull-Request ポリシ: 権利周りについては、確認を行う (@odasatoshi)
+* RPCエラー処理について: まとめ文書":https://gist.github.com/y-oda-oni-juba/b28674a085340f6eda3e  /  "(コード)":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
+** -> レビューを行い、まとめ文書にコメントする。担当は以下:
+*** まとめ文章/C++/Ruby (@suma)
+*** Python (@kmaehashi)
+* クラスタ管理ツールのまとめレビュー (各自): Issue 化して他の　Issue とフラットに議論できるようにする (@rimms)
+* オペレーションミス時のエラー方針について #321: 他の　Issue とフラットに議論できるレベルで詳細を追記 (@rimms)
+* debian testing の依頼メール対応 (@unnonouno)
+* Publications にテレビ番組 (YouTube) 追加　(@odasatoshi)
+* dumpについて要件を調べる (@kumagi)
