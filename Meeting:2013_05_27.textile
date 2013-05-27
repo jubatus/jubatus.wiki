@@ -52,7 +52,7 @@ h3. Action Items
 ** ラベル作成とリラベル作業の分担決めを行う (@kmaehashi)
 ** ポリシーから洗い出した Contribution Guildeline を作成する (@luomin, @kmaehashi)
 ** Pull-Request ポリシ: 権利周りについては、確認を行う (@odasatoshi)
-* RPCエラー処理について: まとめ文書":https://gist.github.com/y-oda-oni-juba/b28674a085340f6eda3e  /  "(コード)":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
+* RPCエラー処理について: "まとめ文書":https://gist.github.com/y-oda-oni-juba/b28674a085340f6eda3e  /  "(コード)":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
 ** -> レビューを行い、まとめ文書にコメントする。担当は以下:
 *** まとめ文章/C++/Ruby (@suma)
 *** Python (@kmaehashi)
