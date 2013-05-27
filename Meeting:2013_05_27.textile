@@ -38,6 +38,6 @@ h3. Discussion
 * "クラスタ管理ツール の 機能 と 開発優先度 の議論":https://docs.google.com/spreadsheet/ccc?key=0AvVV0QB-p1UodEdvMlVyelM2TGxVZk1oNnU0LURQSFE#gid=1 レビュー結果確認 (@rimms)
 
 * RPCエラー処理について レビュー結果確認 (@y-oda-oni-juba)
-** genderを題材にたたき台作成した。 "レビューお願いします":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
+** genderを題材にたたき台作成した。 レビューお願いします。 "まとめ文書":https://gist.github.com/y-oda-oni-juba/b28674a085340f6eda3e  /  "(コード)":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
 
 h3. Action Items
