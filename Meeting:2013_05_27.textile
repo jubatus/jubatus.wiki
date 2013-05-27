@@ -16,8 +16,8 @@ h3. Status of Action Items from Last Week
 * クラスタ管理ツールのまとめレビュー (各自)
 * 個人の目標宣言の website マージ (@kmaehashi): 完了
 * Fixed namespace of types under jubatus/core/common "#335":https://github.com/jubatus/jubatus/pull/335 "#345":https://github.com/jubatus/jubatus/pull/345 (@gwtnb): 完了
-* debian testing の依頼メール対応 (@unnonouno)
-* Publications の最新化(XLDB Asia, XLDB, YouTube)　確認後マージ　(@unnonouno)
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* Publications の最新化(XLDB Asia, XLDB, YouTube)　確認後マージ　(@unnonouno): 完了
 * 2013年度のマイルストーン・目標の議論案を持ってくる(予定) (@odasatoshi)
 * "オペレーションミス時のエラー方針について #321":https://github.com/jubatus/jubatus/issues/321 (@rimms, @y-oda-oni-juba): "進め方を検討中":https://gist.github.com/rimms/5762264379e1beaa29c9 (本日議論)
 
