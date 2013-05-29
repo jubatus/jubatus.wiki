@@ -9,8 +9,8 @@ Jubatus Wiki
 * [[Supported Library Versions|Supported-Library-Versions]]
 * [[Meeting Notes|Meeting Notes]]
 
-For Committers
------------------
+For Developers and Contributors
+-----------------------------------
 
 - Community Operation Policy (Japanese)
     - [[General|Policy:General (ja)]]
@@ -19,4 +19,5 @@ For Committers
     - [[Reviewers|Policy:Reviewers (ja)]]
 - Development Policy
     - [[Logging Policy (Japanese)|Logging-policy-(ja)]]
+    - [[Coding Rules]]
     - [[Continuous Integration]]
