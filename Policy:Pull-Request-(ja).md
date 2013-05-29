@@ -1,6 +1,6 @@
-# Pull-Request のハンドリングポリシー
+Pull-Request の取扱いについて定める。なお、Pull-Request には Issue ハンドリングポリシも適用される (ここでは Pull-Request に特有の事項を述べる)。
 
-Pull-Request には Issue ハンドリングポリシも適用される。ここでは Pull-Request に特有の事項について述べる。
+# Pull-Request のハンドリングポリシー
 
 ## マージの判断
 
