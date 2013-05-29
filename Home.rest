@@ -9,7 +9,14 @@ Jubatus Wiki
 * [[Supported Library Versions|Supported-Library-Versions]]
 * [[Meeting Notes|Meeting Notes]]
 
-Develoment Information
-----------------------
+For Committers
+-----------------
 
-* [[Logging Policy (Japanese)|Logging-policy-(ja)]]
+- Community Operation Policy (Japanese)
+    - [[General|Policy:General (ja)]]
+    - [[Issue|Policy:Issue (ja)]]
+    - [[Pull-Request|Policy:Pull Request (ja)]]
+    - [[Reviewers|Policy:Reviewers (ja)]]
+- Development Policy
+    - [[Logging Policy (Japanese)|Logging-policy-(ja)]]
+    - [[Continuous Integration]]
