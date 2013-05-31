@@ -1,0 +1,42 @@
+h2. Development Team Meeting
+
+* Date & Time: 2013-06-03 13:00-14:00 JST
+* Location: PFI Office
+* Attendees: @unnonouno, @suma, @odasatoshi, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @gwtnb, @murasehiroaki, mizuno
+
+h3. Release Schedule
+
+* Jubatus 0.4.4: 2013-06-21
+
+h3. Status of Action Items from Last Week
+
+* ポリシー関連
+** ラベル作成とリラベル作業の分担決めを行う (@kmaehashi): 完了
+** ポリシーから洗い出した Contribution Guildeline を作成する (@luomin, @kmaehashi)
+** Pull-Request ポリシ: 権利周りについては、確認を行う (@odasatoshi)
+* RPCエラー処理について: "まとめ文書":https://gist.github.com/y-oda-oni-juba/b28674a085340f6eda3e  /  "(コード)":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
+** -> レビューを行い、まとめ文書にコメントする。担当は以下:
+*** まとめ文章/C++/Ruby (@suma)
+*** Python (@kmaehashi): 完了
+* クラスタ管理ツールのまとめレビュー (各自): Issue 化して他の　Issue とフラットに議論できるようにする (@rimms)
+* オペレーションミス時のエラー方針について #321: 他の　Issue とフラットに議論できるレベルで詳細を追記 (@rimms)
+* debian testing の依頼メール対応 (@unnonouno)
+* Publications にテレビ番組 (YouTube) 追加　(@odasatoshi)
+* dumpについて要件を調べる (@kumagi)
+
+h3. Announcements
+
+
+h3. Issues & Pull-Requests ("Open":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open | "Closed":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&page=1&sort=updated&state=closed | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+
+h3. Discussion
+
+* "クラスタ管理ツール の 機能 と 開発優先度 の議論":https://docs.google.com/spreadsheet/ccc?key=0AvVV0QB-p1UodEdvMlVyelM2TGxVZk1oNnU0LURQSFE#gid=1 (@rimms)
+
+* RPCエラー処理について: "まとめ文書":https://gist.github.com/y-oda-oni-juba/b28674a085340f6eda3e  /  "(コード)":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop (@y-oda-oni-juba)
+
+* "オペレーションミス時のエラー方針について #321":https://github.com/jubatus/jubatus/issues/321 (@rimms, @y-oda-oni-juba): "進め方を検討中":https://gist.github.com/rimms/5762264379e1beaa29c9
+
+h3. Action Items
+
