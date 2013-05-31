@@ -14,14 +14,14 @@ jubatus              |core (algorithm)                  |classifier/regression: 
                      |tools/packaging                   |kmaehashi
                      |tools/jenerator                   |unnonouno
                      |others                            |suma
-jubatus-mpio         |Everyhing                         |y-oda-oni-juba
-jubatus-msgpack-rpc  |Everyhing                         |y-oda-oni-juba
-jubatus-installer    |Everyhing                         |rimms
-jubatus-*-client     |Everyhing                         |kmaehashi
+jubatus-mpio         |All                               |y-oda-oni-juba
+jubatus-msgpack-rpc  |All                               |y-oda-oni-juba
+jubatus-installer    |All                               |rimms
+jubatus-*-client     |All                               |kmaehashi
 jubatus-example      |Existing                          |creator of each sample
                      |New                               |suma
-jubatus-tutorial-*   |Everyhing                         |rimms
-jubatus-*-skelton    |Everyhing                         |kmaehashi
-website              |Everyhing                         |kmaehashi
+jubatus-tutorial-*   |All                               |rimms
+jubatus-*-skelton    |All                               |kmaehashi
+website              |All                               |kmaehashi
 
 Sub Reviewers (in case the main reviewer is a reviewee): suma, gwtnb, luomin, rimms, kmaehashi, y-oda-oni-juba
