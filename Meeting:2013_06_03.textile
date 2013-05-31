@@ -29,6 +29,8 @@ h3. Announcements
 
 h3. Issues & Pull-Requests ("Open":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open | "Closed":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&page=1&sort=updated&state=closed | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
+* ラベル付けの結果に基づいた Issue の優先度(マイルストーン)、担当者の設定を行う (@kmaehashi)
+
 h3. Discussion
 
 * "クラスタ管理ツール の 機能 と 開発優先度 の議論":https://docs.google.com/spreadsheet/ccc?key=0AvVV0QB-p1UodEdvMlVyelM2TGxVZk1oNnU0LURQSFE#gid=1 (@rimms)
