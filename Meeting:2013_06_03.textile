@@ -18,8 +18,8 @@ h3. Status of Action Items from Last Week
 ** -> レビューを行い、まとめ文書にコメントする。担当は以下:
 *** まとめ文章/C++/Ruby (@suma): 完了
 *** Python (@kmaehashi): 完了
-* クラスタ管理ツールのまとめレビュー (各自): Issue 化して他の　Issue とフラットに議論できるようにする (@rimms)
-* オペレーションミス時のエラー方針について #321: 他の　Issue とフラットに議論できるレベルで詳細を追記 (@rimms)
+* クラスタ管理ツールのまとめレビュー (各自): Issue 化して他の　Issue とフラットに議論できるようにする (@rimms): 完了
+* オペレーションミス時のエラー方針について #321: 他の　Issue とフラットに議論できるレベルで詳細を追記 (@rimms): 完了
 * debian testing の依頼メール対応 (@unnonouno)
 * Publications にテレビ番組 (YouTube) 追加　(@odasatoshi)
 * dumpについて要件を調べる (@kumagi)
@@ -33,9 +33,6 @@ h3. Issues & Pull-Requests ("Open":https://github.com/organizations/jubatus/dash
 
 h3. Discussion
 
-* "クラスタ管理ツール の 機能 と 開発優先度 の議論":https://docs.google.com/spreadsheet/ccc?key=0AvVV0QB-p1UodEdvMlVyelM2TGxVZk1oNnU0LURQSFE#gid=1 (@rimms)
-
-* "オペレーションミス時のエラー方針について #321":https://github.com/jubatus/jubatus/issues/321 (@rimms, @y-oda-oni-juba): "進め方を検討中":https://gist.github.com/rimms/5762264379e1beaa29c9
 
 h3. Action Items
 
