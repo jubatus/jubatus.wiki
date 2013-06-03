@@ -16,7 +16,7 @@ h3. Status of Action Items from Last Week
 ** Pull-Request ポリシ: 権利周りについては、確認を行う (@odasatoshi)
 * RPCエラー処理について: "まとめ文書":https://gist.github.com/y-oda-oni-juba/b28674a085340f6eda3e  /  "(コード)":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
 ** -> レビューを行い、まとめ文書にコメントする。担当は以下:
-*** まとめ文章/C++/Ruby (@suma)
+*** まとめ文章/C++/Ruby (@suma): 完了
 *** Python (@kmaehashi): 完了
 * クラスタ管理ツールのまとめレビュー (各自): Issue 化して他の　Issue とフラットに議論できるようにする (@rimms)
 * オペレーションミス時のエラー方針について #321: 他の　Issue とフラットに議論できるレベルで詳細を追記 (@rimms)
