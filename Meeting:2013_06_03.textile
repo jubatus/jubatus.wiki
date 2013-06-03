@@ -12,17 +12,17 @@ h3. Status of Action Items from Last Week
 
 * ポリシー関連
 ** ラベル作成とリラベル作業の分担決めを行う (@kmaehashi): 完了
-** ポリシーから洗い出した Contribution Guildeline を作成する (@luomin, @kmaehashi)
-** Pull-Request ポリシ: 権利周りについては、確認を行う (@odasatoshi)
+** ポリシーから洗い出した Contribution Guildeline を作成する (@luomin, @kmaehashi): 完了
+** Pull-Request ポリシ: 権利周りについては、確認を行う (@odasatoshi): 確認中
 * RPCエラー処理について: "まとめ文書":https://gist.github.com/y-oda-oni-juba/b28674a085340f6eda3e  /  "(コード)":https://github.com/y-oda-oni-juba/jubatus-example/tree/develop
 ** -> レビューを行い、まとめ文書にコメントする。担当は以下:
 *** まとめ文章/C++/Ruby (@suma): 完了
 *** Python (@kmaehashi): 完了
 * クラスタ管理ツールのまとめレビュー (各自): Issue 化して他の　Issue とフラットに議論できるようにする (@rimms): 完了
 * オペレーションミス時のエラー方針について #321: 他の　Issue とフラットに議論できるレベルで詳細を追記 (@rimms): 完了
-* debian testing の依頼メール対応 (@unnonouno)
-* Publications にテレビ番組 (YouTube) 追加　(@odasatoshi)
-* dumpについて要件を調べる (@kumagi)
+* debian testing の依頼メール対応 (@unnonouno): 進行中
+* Publications にテレビ番組 (YouTube) 追加　(@odasatoshi): 進行中
+* dumpについて要件を調べる (@kumagi): 一旦 close する方向で確認中
 
 h3. Announcements
 
@@ -30,10 +30,17 @@ h3. Announcements
 h3. Issues & Pull-Requests ("Open":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open | "Closed":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&page=1&sort=updated&state=closed | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
 * ラベル付けの結果に基づいた Issue の優先度(マイルストーン)、担当者の設定を行う (@kmaehashi)
+** まずは、担当を機械的にアサインして、適宜 dispatch する
 
 h3. Discussion
 
+* "オペレーションミス時のエラー方針について #321":https://github.com/jubatus/jubatus/issues/321 (@rimms, @y-oda-oni-juba): 進め方の検討中
 
 h3. Action Items
 
 * RPCエラー処理についてドキュメントとコードを公開 (@y-oda-oni-juba)
+* 振り返り用のフォームを用意する (@kmaehashi)
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* debian testing の依頼メール対応 (@unnonouno)
+* Publications にテレビ番組 (YouTube) 追加　(@odasatoshi)
+* dumpについて要件を調べる (@kumagi, @odasatoshi)
