@@ -1,0 +1,13 @@
+We are using a modified version of Google C++ Style Guide; currently working on to document our modifications. The draft version written in Japanese is discussed in `this issue <https://github.com/jubatus/website/issues/34>`_.
+
+Using Git Pre-Commit Hook
+============================
+
+Use git pre-commit hook to prevent committing code violating cpplint.
+
+Place ``tools/codestyle/pre-commit`` to ``.git/hooks/pre-commit``.
+
+::
+
+  # run this in the source root directory
+  ln -s ../../tools/codestyle/pre-commit .git/hooks/pre-commit
