@@ -13,7 +13,7 @@ h3. Status of Action Items from Last Week
 
 * RPCエラー処理についてドキュメントとコードを公開 (@y-oda-oni-juba)
 * 振り返り用のフォームを用意する (@kmaehashi)
-* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi) 対応中
 * debian testing の依頼メール対応 (@unnonouno)
 * Publications にテレビ番組 (YouTube) 追加　(@odasatoshi)
 * dumpについて要件を調べる (@kumagi, @odasatoshi)
