@@ -22,7 +22,7 @@ h3. Announcements
 *** 案1) branch のマージ、タグ打ちをし、新バージョンとしてリリースする。
 *** 案2) branch のマージ、タグ打ちをするが、新バージョンとしてリリースはしない。
 *** 案3) branch のマージをするが、タグ打ちはしない。新バージョンとしてもリリースはしない。
-*** [結論] バージョンを変えるする必要はないので、タグは打たない。mpidl 依存性を断ち切るために develop -> master へのマージは行う。
+** [結論] (案3) バージョンを変えるする必要はないので、タグは打たない。mpidl 依存性を断ち切るために develop -> master へのマージは行う。
 
 * (予告)次回打合せで振り返りやります。KPT案のある方は記入おねがいします (@kmaehashi)
 
@@ -31,18 +31,18 @@ h3. Issues & Pull-Requests ("Recently Updated":https://github.com/organizations/
 * シグナルデッドロック問題 (#317) (@kmaeahshi)
 ** v0.4.3 master で、./waf --checkall を繰り返したところ、20,000回中3回事象再現
 ** いつマージするか?
-*** [結論] v0.4.3 に @SubaruG さんパッチをバックポートして、20,000回検証して、事象が再現されなければマージする。対応時期は v0.4.5。(@kmaehashi)
+*** [結論] v0.4.3 に SubaruG さんパッチをバックポートして、20,000回検証して、事象が再現されなければマージする。対応時期は v0.4.5。(@kmaehashi)
 
 * "msgpack-rpc#3 セッションタイムアウト無効化":https://github.com/jubatus/jubatus-msgpack-rpc/pull/3 (@y-oda-oni-juba): 完了
 * "#330 keeperタイムアウト指定":https://github.com/jubatus/jubatus/issues/330 (@y-oda-oni-juba): 完了
 * "website#56 RPCエラーハンドリング":https://github.com/jubatus/website/pull/56 (@y-oda-oni-juba): pull-req済
 * "jubatus-plugin-skeleton#1 新しいディレクトリ構造に対応してない":https://github.com/jubatus/jubatus-plugin-skelton/issues/1 (@unnonouno)
-** [結論] 今回のリリースで互換性が崩れるが、リファクタリングの過程で必要なので修正する (@suma)
+** [結論] 今回のリリースで互換性が崩れるが、リファクタリングの過程で必要なので修正する。ブログでアナウンスを行う (@suma)
 
 h3. Discussion
 
 * リリースするバージョン番号の確定 (@kmaehashi)
-** 0.4.4　で確定 (@suma)
+** 0.4.4 で確定 (@suma)
 
 * リリース作業分担 (@kmaehashi)
 ** ChangeLog 作成: @gwtnb
@@ -52,13 +52,13 @@ h3. Discussion
 *** 波及確認の観点一覧を作る
 ** QA実施: @kmaehashi
 
-* 開発者ガイドラインが必要
-** Google Docs 作成: 海野
-** @SubaruG さんに as-is の箇条書きでまとめていただく
+* 開発者ガイドラインが必要 (@suma)
+** Google Docs を作成する
+** @SubaruG さん（その他全員、まずは気づいた人で）: as-is の箇条書きでまとめてみる
 
 * 依存ライブラリが多い問題
 ** まずは pficommon について検討 (別のライブラリと置き換える or 再実装(取り込む) or ...?)
-** @gwtnb, @SubaruG で、各案のメリット/デメリット/コストを検討する
+** @gwtnb さん, @SubaruG さんで、各案のメリット/デメリット/コストを検討する
 
 h3. Action Items
 
