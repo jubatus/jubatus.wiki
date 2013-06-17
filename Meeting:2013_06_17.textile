@@ -31,6 +31,9 @@ h3. Issues & Pull-Requests ("Recently Updated":https://github.com/organizations/
 ** v0.4.3 master で、./waf --checkall を繰り返したところ、20,000回中3回事象再現
 ** いつマージするか?
 
+* "msgpack-rpc#3 セッションタイムアウト無効化":https://github.com/jubatus/jubatus-msgpack-rpc/pull/3 (@y-oda-oni-juba): 完了
+* "#330 keeperタイムアウト指定":https://github.com/jubatus/jubatus/issues/330 (@y-oda-oni-juba): 完了
+
 h3. Discussion
 
 * リリースするバージョン番号の確定 (@kmaehashi)
