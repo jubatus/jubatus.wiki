@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-06-17 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @odasatoshi, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @murasehiroaki, mizuno, @SubaruG, @gwtnb
+* Attendees: @unnonouno, @suma, sawada, @kumagi, @luomin, @y-oda-oni-juba, @kmaehashi, @rimms, @murasehiroaki, @SubaruG
 
 h3. Release Schedule
 
@@ -12,16 +12,17 @@ h3. Status of Action Items from Last Week
 
 * RPCエラー処理についてドキュメントとコードを公開 (@y-oda-oni-juba): pull-request済
 * 振り返り用のフォームを用意する (@kmaehashi): 完了
-* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
 * debian testing の依頼メール対応 (@unnonouno): 継続
 
 h3. Announcements
 
 * 0.4.4 でのクライアントリリースについて (@rimms)
-** "リリース方針":https://github.com/jubatus/jubatus/wiki/Policy%3AGeneral-%28ja%29#-4 に当てはまらないケースであるが、前回から コード生成手段 を変更している。生成されるソースコードの変更はなく、ユーザーへの影響はないため 案2 とする。
+** "リリース方針":https://github.com/jubatus/jubatus/wiki/Policy%3AGeneral-%28ja%29#-4 に当てはまらないケースであるが、前回から コード生成手段 を変更している。生成されるソースコードの変更はなく、ユーザーへの影響はないため 案2 としたい
 *** 案1) branch のマージ、タグ打ちをし、新バージョンとしてリリースする。
 *** 案2) branch のマージ、タグ打ちをするが、新バージョンとしてリリースはしない。
 *** 案3) branch のマージをするが、タグ打ちはしない。新バージョンとしてもリリースはしない。
+*** [結論] バージョンを変えるする必要はないので、タグは打たない。mpidl 依存性を断ち切るために develop -> master へのマージは行う。
 
 * (予告)次回打合せで振り返りやります。KPT案のある方は記入おねがいします (@kmaehashi)
 
@@ -30,22 +31,41 @@ h3. Issues & Pull-Requests ("Recently Updated":https://github.com/organizations/
 * シグナルデッドロック問題 (#317) (@kmaeahshi)
 ** v0.4.3 master で、./waf --checkall を繰り返したところ、20,000回中3回事象再現
 ** いつマージするか?
+*** [結論] v0.4.3 に @SubaruG さんパッチをバックポートして、20,000回検証して、事象が再現されなければマージする。対応時期は v0.4.5。(@kmaehashi)
 
 * "msgpack-rpc#3 セッションタイムアウト無効化":https://github.com/jubatus/jubatus-msgpack-rpc/pull/3 (@y-oda-oni-juba): 完了
 * "#330 keeperタイムアウト指定":https://github.com/jubatus/jubatus/issues/330 (@y-oda-oni-juba): 完了
 * "website#56 RPCエラーハンドリング":https://github.com/jubatus/website/pull/56 (@y-oda-oni-juba): pull-req済
 * "jubatus-plugin-skeleton#1 新しいディレクトリ構造に対応してない":https://github.com/jubatus/jubatus-plugin-skelton/issues/1 (@unnonouno)
+** [結論] 今回のリリースで互換性が崩れるが、リファクタリングの過程で必要なので修正する (@suma)
 
 h3. Discussion
 
 * リリースするバージョン番号の確定 (@kmaehashi)
-** 0.4.4
+** 0.4.4　で確定 (@suma)
 
 * リリース作業分担 (@kmaehashi)
-** ChangeLog 作成: 
-** リリースアナウンス作成 (ML): 
-** リリースアナウンス作成 (ブログ): 
-** 他リポジトリへの波及確認: 
-** QA実施: 
+** ChangeLog 作成: @gwtnb
+** リリースアナウンス作成 (ML): @kmaehashi
+** リリースアナウンス作成 (ブログ): @suma
+** 他リポジトリへの波及確認: @kmaehashi
+*** 波及確認の観点一覧を作る
+** QA実施: @kmaehashi
+
+* 開発者ガイドラインが必要
+** Google Docs 作成: 海野
+** @SubaruG さんに as-is の箇条書きでまとめていただく
+
+* 依存ライブラリが多い問題
+** まずは pficommon について検討 (別のライブラリと置き換える or 再実装(取り込む) or ...?)
+** @gwtnb, @SubaruG で、各案のメリット/デメリット/コストを検討する
 
 h3. Action Items
+
+* RPCエラー処理についてドキュメントとコードを公開 -> レビュー (@kmaehashi)
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* debian testing の依頼メール対応 (@unnonouno)
+* 開発者ガイドラインの Google Docs 作成 & 共有 (@unnnonouno)
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+* 他リポジトリへの波及確認の観点一覧 (@kmaehashi)
+
