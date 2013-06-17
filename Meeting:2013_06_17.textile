@@ -10,7 +10,7 @@ h3. Release Schedule
 
 h3. Status of Action Items from Last Week
 
-* RPCエラー処理についてドキュメントとコードを公開 (@y-oda-oni-juba): websiteへpull-req済 
+* RPCエラー処理についてドキュメントとコードを公開 (@y-oda-oni-juba): 
 * 振り返り用のフォームを用意する (@kmaehashi): 完了
 * Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 
 * debian testing の依頼メール対応 (@unnonouno): 
@@ -23,11 +23,24 @@ h3. Announcements
 *** 案2) branch のマージ、タグ打ちをするが、新バージョンとしてリリースはしない。
 *** 案3) branch のマージをするが、タグ打ちはしない。新バージョンとしてもリリースはしない。
 
+* (予告)次回打合せで振り返りやります。KPT案のある方は記入おねがいします (@kmaehashi)
+
 h3. Issues & Pull-Requests ("Recently Updated":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=both | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
+* シグナルデッドロック問題 (#317) (@kmaeahshi)
+** v0.4.3 master で、./waf --checkall を繰り返したところ、20,000回中3回事象再現
+** いつマージするか?
 
 h3. Discussion
 
+* リリースするバージョン番号の確定 (@kmaehashi)
+** 0.4.4
 
+* リリース作業分担 (@kmaehashi)
+** ChangeLog 作成: 
+** リリースアナウンス作成 (ML): 
+** リリースアナウンス作成 (ブログ): 
+** 他リポジトリへの波及確認: 
+** QA実施: 
 
 h3. Action Items
