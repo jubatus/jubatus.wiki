@@ -23,7 +23,7 @@ h3. Announcements
 *** 案2) branch のマージ、タグ打ちをするが、新バージョンとしてリリースはしない。
 *** 案3) branch のマージをするが、タグ打ちはしない。新バージョンとしてもリリースはしない。
 
-h3. Issues & Pull-Requests ("Open":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=open | "Closed":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&page=1&sort=updated&state=closed | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+h3. Issues & Pull-Requests ("Recently Updated":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=both | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
 
 h3. Discussion
