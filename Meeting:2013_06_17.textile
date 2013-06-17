@@ -10,7 +10,7 @@ h3. Release Schedule
 
 h3. Status of Action Items from Last Week
 
-* RPCエラー処理についてドキュメントとコードを公開 (@y-oda-oni-juba): 
+* RPCエラー処理についてドキュメントとコードを公開 (@y-oda-oni-juba): pull-request済
 * 振り返り用のフォームを用意する (@kmaehashi): 完了
 * Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 
 * debian testing の依頼メール対応 (@unnonouno): 
