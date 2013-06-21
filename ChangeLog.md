@@ -1,4 +1,21 @@
 
+Release 0.4.4 - 2013/06/21
+--------------------------
+
+* Improvements
+    * Refactor ([#323](https://github.com/jubatus/jubatus/issues/323), [#332](https://github.com/jubatus/jubatus/issues/332), [#367](https://github.com/jubatus/jubatus/issues/367))
+    * Make juba.*keeper to allow 30 seconds or over as timeout time ([#330](https://github.com/jubatus/jubatus/issues/330))
+    * New jenerator ([#373](https://github.com/jubatus/jubatus/issues/373))
+    * Add CONTRIBUTING.md ([#376](https://github.com/jubatus/jubatus/issues/376), [#387](https://github.com/jubatus/jubatus/issues/387))
+    * [#188](https://github.com/jubatus/jubatus/issues/188), [#322](https://github.com/jubatus/jubatus/issues/322), [#333](https://github.com/jubatus/jubatus/issues/333), [#354](https://github.com/jubatus/jubatus/issues/354), [#390](https://github.com/jubatus/jubatus/issues/390)
+
+* Bugfix
+    * Fix jubavisor to detect child process' exec failure ([#215](https://github.com/jubatus/jubatus/issues/215), [#362](https://github.com/jubatus/jubatus/issues/362))
+    * Eliminate deadlock ([#329](https://github.com/jubatus/jubatus/issues/329), [#331](https://github.com/jubatus/jubatus/issues/331), [#375](https://github.com/jubatus/jubatus/issues/375))
+    * Fix jubactl's save and load ([#342](https://github.com/jubatus/jubatus/issues/342), [#383](https://github.com/jubatus/jubatus/issues/383), [#384](https://github.com/jubatus/jubatus/issues/384))
+    * Fix jubactl's segfault when using -N option ([#363](https://github.com/jubatus/jubatus/issues/363), [#388](https://github.com/jubatus/jubatus/issues/388))
+    * [#315](https://github.com/jubatus/jubatus/issues/315), [#319](https://github.com/jubatus/jubatus/issues/319), [#320](https://github.com/jubatus/jubatus/issues/320), [#327](https://github.com/jubatus/jubatus/issues/327), [#348](https://github.com/jubatus/jubatus/issues/348), [#358](https://github.com/jubatus/jubatus/issues/358), [#381](https://github.com/jubatus/jubatus/issues/381), [#385](https://github.com/jubatus/jubatus/issues/385), [#386](https://github.com/jubatus/jubatus/issues/386)
+
 Release 0.4.3 - 2013/04/19
 --------------------------
 
