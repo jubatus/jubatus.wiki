@@ -23,17 +23,17 @@ h3. Issues & Pull-Requests
 
 * Nearest Neighbor のマージ計画
 
-* "毎月のイテレーション":https://github.com/jubatus/jubatus/wiki/Policy:General-%28ja%29#1-
+* "毎月のイテレーション":https://github.com/jubatus/jubatus/wiki/Policy:General-%28ja%29
 
 * 毎週の棚卸し
-** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=both
-** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?labels=&milestone=none&state=open
-** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?labels=&milestone=&state=open
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
 * リリース後の棚卸し
-** "ラベル: bug":https://github.com/jubatus/jubatus/issues?labels=bug&milestone=&state=open
-** "マイルストーン: Far Future":https://github.com/jubatus/jubatus/issues?labels=&milestone=15&state=open
-** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?labels=&milestone=14&page=2&state=open
+** "ラベル: bug":https://github.com/jubatus/jubatus/issues?labels=bug&state=open&sort=updated&direction=asc
+** "マイルストーン: Far Future":https://github.com/jubatus/jubatus/issues?milestone=15&state=open&sort=updated&direction=asc
+** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?milestone=14&state=open&sort=updated&direction=asc
 
 h3. Discussion
 
