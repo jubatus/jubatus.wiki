@@ -4,7 +4,7 @@ h2. Development Team Meeting
 * Location: PFI Office
 * Attendees: @unnonouno, @suma, sawada, @odasatoshi, @kumagi, @luomin, @SubaruG, @y-oda-oni-juba, @kmaehashi, @rimms, @murasehiroaki
 
-h3. Release Schedule
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
 * Jubatus 0.4.4 (2013-06-21): リリース完了
 
@@ -19,14 +19,26 @@ h3. Status of Action Items from Last Week
 
 h3. Announcements
 
-h3. Issues & Pull-Requests ("Recently Updated":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=both | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+h3. Issues & Pull-Requests
+
+* Nearest Neighbor のマージ計画
 
 * "毎月のイテレーション":https://github.com/jubatus/jubatus/wiki/Policy:General-%28ja%29#1-
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=both
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?labels=&milestone=none&state=open
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?labels=&milestone=&state=open
+
+* リリース後の棚卸し
+** "ラベル: bug":https://github.com/jubatus/jubatus/issues?labels=bug&milestone=&state=open
+** "マイルストーン: Far Future":https://github.com/jubatus/jubatus/issues?labels=&milestone=15&state=open
+** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?labels=&milestone=14&page=2&state=open
 
 h3. Discussion
 
 * 開発者ガイドラインの進捗状況 (@kmaehashi)
-** 目標として、（例えば）次回リリースまでに wiki 化、など決めておきたい
+** まずは目標として、（例えば）次回リリースまでに wiki 化、など決めておきたい
 
 h3. Action Items
 
