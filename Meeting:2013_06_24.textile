@@ -1,0 +1,32 @@
+h2. Development Team Meeting
+
+* Date & Time: 2013-06-24 13:00-14:00 JST
+* Location: PFI Office
+* Attendees: @unnonouno, @suma, sawada, @odasatoshi, @kumagi, @luomin, @SubaruG, @y-oda-oni-juba, @kmaehashi, @rimms, @murasehiroaki
+
+h3. Release Schedule
+
+* Jubatus 0.4.4 (2013-06-21): リリース完了
+
+h3. Status of Action Items from Last Week
+
+* RPCエラー処理についてドキュメントとコードを公開 -> レビュー (@kmaehashi): 完了(公開済)
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* debian testing の依頼メール対応 (@unnonouno)
+* 開発者ガイドラインの Google Docs 作成 & 共有 (@unnnonouno)
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+* 他リポジトリへの波及確認の観点一覧 (@kmaehashi): 作業中
+
+h3. Announcements
+
+h3. Issues & Pull-Requests ("Recently Updated":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=both | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+* "毎月のイテレーション (イテレーションの振り返り ~)":https://github.com/jubatus/jubatus/wiki/Policy:General-%28ja%29#1-
+
+h3. Discussion
+
+* 開発者ガイドラインの進捗状況 (@kmaehashi)
+** 目標として、（例えば）次回リリースまでに wiki 化、など決めておきたい
+
+h3. Action Items
+
