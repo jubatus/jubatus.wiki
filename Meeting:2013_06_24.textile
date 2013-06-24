@@ -21,7 +21,7 @@ h3. Announcements
 
 h3. Issues & Pull-Requests ("Recently Updated":https://github.com/organizations/jubatus/dashboard/issues/repos?direction=desc&sort=updated&state=both | "Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
-* "毎月のイテレーション (イテレーションの振り返り ~)":https://github.com/jubatus/jubatus/wiki/Policy:General-%28ja%29#1-
+* "毎月のイテレーション":https://github.com/jubatus/jubatus/wiki/Policy:General-%28ja%29#1-
 
 h3. Discussion
 
