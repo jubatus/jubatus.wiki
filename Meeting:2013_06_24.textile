@@ -2,11 +2,11 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-06-24 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, sawada, @odasatoshi, @kumagi, @luomin, @SubaruG, @y-oda-oni-juba, @kmaehashi, @rimms, @murasehiroaki
+* Attendees: @unnonouno, @suma, @SubaruG, @y-oda-oni-juba, mizuno, @murasehiroaki, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
-* Jubatus 0.4.4 (2013-06-21): リリース完了
+* Jubatus 0.4.4 (2013-06-21): リリース完
 
 h3. Status of Action Items from Last Week
 
@@ -21,16 +21,30 @@ h3. Announcements
 
 h3. Issues & Pull-Requests
 
-* Nearest Neighbor のマージ計画
+* Nearest Neighbor のマージ計画 (@kmaehashi)
+** 次回関係者がいるときに議論する
 
 * "毎月のイテレーション":https://github.com/jubatus/jubatus/wiki/Policy:General-%28ja%29
+** KPT No.16: jubatus-service-skelton テスト用スクリプトを共有する (unno)
+** KPT No.18: まとめ用のスプレッドシートを作成して URL を必ず貼るようにする (kmaehashi)
+** KPT No.27: 今回同様、リリース時に進捗を見える化 (@kmaehashi)
+** KPT No.29
+*** パッケージング、リリース周りのノウハウ共有のため、次回は月曜日に共同作業でリリースする (kmaehashi)
+*** CI環境でパッケージングできるとよいのでは (@y-oda-oni-juba) -> 確認する (@kmaehashi)
+** KPT その他ポリシー系はポリシーに反映した案を作成する (@kmaehashi)
 
-* 毎週の棚卸し
+* 残課題
+** 次のバージョンをどうするか
+** 次のバージョンで使用するライブラリのバージョン
+** これまでに積み重なってきた Issue の確認をどうするか (@kmaehashi)
+** Issue とは別に、テストカバレッジを挙げるための取り組みが必要
+
+* 毎週の棚卸し: 完了
 ** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
-* リリース後の棚卸し
+* リリース後の棚卸し: 次回関係者がいるときに実施
 ** "ラベル: bug":https://github.com/jubatus/jubatus/issues?labels=bug&state=open&sort=updated&direction=asc
 ** "マイルストーン: Far Future":https://github.com/jubatus/jubatus/issues?milestone=15&state=open&sort=updated&direction=asc
 ** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?milestone=14&state=open&sort=updated&direction=asc
@@ -40,5 +54,15 @@ h3. Discussion
 * 開発者ガイドラインの進捗状況 (@kmaehashi)
 ** まずは目標として、（例えば）次回リリースまでに wiki 化、など決めておきたい
 
+* 次回リリース: 7/22(月) 定例後
+** 完了しきれなかった場合は、7/23(火)に跨ってリリースする案もあり (@kmaehashi, @suma)
+
+* Pull-Request #328: 状況確認 (@unnonouno)
+
 h3. Action Items
 
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* debian testing の依頼メール対応 (@unnonouno)
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+* 他リポジトリへの波及確認の観点一覧 (@kmaehashi)
+* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG)
