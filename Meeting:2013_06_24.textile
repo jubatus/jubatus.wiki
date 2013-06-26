@@ -25,13 +25,15 @@ h3. Issues & Pull-Requests
 ** 次回関係者がいるときに議論する
 
 * "毎月のイテレーション":https://github.com/jubatus/jubatus/wiki/Policy:General-%28ja%29
-** KPT No.16: jubatus-service-skelton テスト用スクリプトを共有する (unno)
-** KPT No.18: まとめ用のスプレッドシートを作成して URL を必ず貼るようにする (kmaehashi)
-** KPT No.27: 今回同様、リリース時に進捗を見える化 (@kmaehashi)
-** KPT No.29
-*** パッケージング、リリース周りのノウハウ共有のため、次回は月曜日に共同作業でリリースする (kmaehashi)
-*** CI環境でパッケージングできるとよいのでは (@y-oda-oni-juba) -> 確認する (@kmaehashi)
-** KPT その他ポリシー系はポリシーに反映した案を作成する (@kmaehashi)
+** 振り返り
+*** P1: jubatus-service-skelton テスト用スクリプトを共有する (unno)
+*** P3: まとめ用のスプレッドシートを作成して URL を必ず貼るようにする (kmaehashi)
+*** P10: 今後資料を作成するときに留意する (rimms)
+*** P12: 今回同様、リリース時に進捗を見える化 (@kmaehashi)
+*** P14:
+**** パッケージング、リリース周りのノウハウ共有のため、次回は月曜日に共同作業でリリースする (kmaehashi)
+**** CI環境でパッケージングできるとよいのでは (y-oda) -> 確認する (kmaehashi)
+*** その他: ポリシー修正系は反映案を作成する (@kmaehashi)
 
 * 残課題
 ** 次のバージョンをどうするか
@@ -66,3 +68,7 @@ h3. Action Items
 * 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
 * 他リポジトリへの波及確認の観点一覧 (@kmaehashi)
 * 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG)
+
+* jubatus-service-skelton テスト用スクリプトを共有する (@unnonouno)
+* CI環境でのパッケージング可否検討 (@kmaehashi)
+* ポリシー修正案作成 (@kmaehashi)
