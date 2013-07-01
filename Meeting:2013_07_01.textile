@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-07-01 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @SubaruG, @y-oda-oni-juba, mizuno, @murasehiroaki, @rimms, @kmaehashi
+* Attendees: @unnonouno, @suma, @gwtnb, @odasatoshi, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @murasehiroaki, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -11,28 +11,32 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 h3. Status of Action Items from Last Week
 
 * Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
-* debian testing の依頼メール対応 (@unnonouno)
-* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
-* 他リポジトリへの波及確認の観点一覧 (@kmaehashi)
-* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG)
+* debian testing の依頼メール対応 (@unnonouno): 作業中 (ドキュメントの読み込む作業中)
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG): 作業中
+* 他リポジトリへの波及確認の観点一覧 (@kmaehashi): 作業中
+* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG): 作業中 (来週までに一旦整理 by @suma)
 
-* jubatus-service-skelton テスト用スクリプトを共有する (@unnonouno)
-* CI環境でのパッケージング可否検討 (@kmaehashi)
-* ポリシー修正案作成 (@kmaehashi)
+* jubatus-service-skelton テスト用スクリプトを共有する (@unnonouno): 完了
+* CI環境でのパッケージング可否検討 (@kmaehashi): 用意する (@odasatoshi)
+* ポリシー修正案作成 (@kmaehashi): 作業中
 
 h3. Announcements
 
 h3. Issues & Pull-Requests
 
 * Nearest Neighbor のマージ計画 (@kmaehashi)
+** 本日全体ミーティングで議論
+** 次のバージョンをどうするか
 
 * 先週の残課題
-** 次のバージョンをどうするか
-** 次のバージョンで使用するライブラリのバージョン
-** これまでに積み重なってきた Issue の確認をどうするか (@kmaehashi)
-** Issue とは別に、テストカバレッジを挙げるための取り組みが必要
+** 次のバージョンで使用するライブラリのバージョンを確認する
+*** pficommon: 柏原さん
+*** mecab: 渡部さん
+*** re2 : 齋藤さん
+** これまでに積み重なってきた Issue の確認をどうするか (@kmaehashi): 完了
+** Issue とは別に、テストカバレッジを挙げるための取り組みが必要: 検討 (@kmaehashi)
 
-* 毎週の棚卸し
+* 毎週の棚卸し: 完了
 ** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
@@ -41,7 +45,27 @@ h3. Issues & Pull-Requests
 ** "ラベル: bug":https://github.com/jubatus/jubatus/issues?labels=bug&state=open&sort=updated&direction=asc
 ** "マイルストーン: Far Future":https://github.com/jubatus/jubatus/issues?milestone=15&state=open&sort=updated&direction=asc
 ** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?milestone=14&state=open&sort=updated&direction=asc
+** Far Future -> Near Future については来週見る
 
 h3. Discussion
 
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+** Boost は使用せず、pficommon の一部を Jubatus 内部に移植する予定 (jubatus/{core,server,util} という構成)
+** pficommon の JSON が辛い問題
+** re2 はこれから検討予定
+
 h3. Action Items
+
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* debian testing の依頼メール対応 (@unnonouno): 作業中 (ドキュメントの読み込む作業中)
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG): 作業中
+* 他リポジトリへの波及確認の観点一覧 (@kmaehashi): 作業中
+* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG): 作業中 (来週までに一旦整理 by @suma)
+* CI環境でのパッケージング可否検討 (@kmaehashi): 用意する (@odasatoshi)
+* ポリシー修正案作成 (@kmaehashi): 作業中
+
+* jubatus-service-skelton を CI 化 (@kmaehashi)
+* 依存ライブラリの調査 (@suma, @gwtnb, @gintenlabo)
+* Issue とは別枠での、品質向上の方法 (テストカバレッジを挙げるための取り組みなど): 検討 (@kmaehashi)
+
+* 次回: Far Future -> Near Future の Issue 棚卸し
