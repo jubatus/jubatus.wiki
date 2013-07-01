@@ -6,7 +6,7 @@ h2. Development Team Meeting
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
-* Jubatus 0.4.5? (2013-07-22(月))
+* Jubatus 0.4.5 (2013-07-22(月))
 
 h3. Status of Action Items from Last Week
 
