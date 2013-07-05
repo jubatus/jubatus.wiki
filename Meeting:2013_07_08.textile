@@ -40,7 +40,7 @@ h3. Discussion
 * 新機能の取り込みプロセス、NNマージ計画 (@suma, @kmaehashi)
 
 * 次のバージョンで使用するライブラリのバージョン確認
-*** pficommon: 柏原さん
+*** pficommon: d44b82d315ecde6a713b801e81b1d7ad603539ec で (@suma)
 *** mecab: 渡部さん
 *** re2 : 齋藤さん
 
