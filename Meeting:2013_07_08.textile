@@ -25,13 +25,6 @@ h3. Announcements
 
 h3. Issues & Pull-Requests
 
-* 新機能の取り込みプロセス、NNマージ計画 (@suma, @kmaehashi)
-
-* 次のバージョンで使用するライブラリのバージョン確認
-*** pficommon: 柏原さん
-*** mecab: 渡部さん
-*** re2 : 齋藤さん
-
 * 毎週の棚卸し
 ** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
@@ -43,5 +36,12 @@ h3. Issues & Pull-Requests
 ** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?milestone=14&state=open&sort=updated&direction=asc
 
 h3. Discussion
+
+* 新機能の取り込みプロセス、NNマージ計画 (@suma, @kmaehashi)
+
+* 次のバージョンで使用するライブラリのバージョン確認
+*** pficommon: 柏原さん
+*** mecab: 渡部さん
+*** re2 : 齋藤さん
 
 h3. Action Items
