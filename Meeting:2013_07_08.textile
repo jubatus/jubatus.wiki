@@ -38,10 +38,14 @@ h3. Issues & Pull-Requests
 h3. Discussion
 
 * 新機能の取り込みプロセス、NNマージ計画 (@suma, @kmaehashi)
+** NNマージ後のバージョンは、 0.5.0 リリースとするか? (@suma)
 
 * 次のバージョンで使用するライブラリのバージョン確認
 *** pficommon: d44b82d315ecde6a713b801e81b1d7ad603539ec で (@suma)
 *** mecab: 渡部さん
 *** re2 : 齋藤さん
+
+* 0.4.5の次のリリースを8月を飛ばすか (@suma)
+** 昨年は8月をスキップして、9月リリースにしました（お盆・休暇による開発時間の短さを想定）
 
 h3. Action Items
