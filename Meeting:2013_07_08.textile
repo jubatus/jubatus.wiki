@@ -1,3 +1,4 @@
+
 h2. Development Team Meeting
 
 * Date & Time: 2013-07-08 13:00-14:00 JST
@@ -10,18 +11,19 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 
 h3. Status of Action Items from Last Week
 
-* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 作業中
 * debian testing の依頼メール対応 (@unnonouno): 作業中
 * 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+** pficommon: ひとまず方針は決定(先週議論の通り)
+** re2: POSIX regex で置き換えられるかどうか確認する
 * 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG): 一端整理 "suma/efb29da8efed85775395":https://gist.github.com/suma/efb29da8efed85775395
+** NDEBUG, assert について後で議論
 * 他リポジトリへの波及確認の観点一覧 (@kmaehashi): 作業中
 * ポリシー修正案作成 (@kmaehashi): 作業中
 * jubatus-service-skelton を CI 化 (@kmaehashi): 作業中
 * 依存ライブラリの調査 (@suma, @gwtnb, @gintenlabo)
-*** pficommon: d44b82d315ecde6a713b801e81b1d7ad603539ec 最新版で動作確認 (@suma)
-*** mecab: 渡部さん アップデートなし
-*** re2 : 齋藤さん
-* Issue とは別枠での、品質向上の方法 (テストカバレッジを挙げるための取り組みなど)(@kmaehashi): 作業中
+* Issue とは別枠での、品質向上の方法 (テストカバレッジを挙げるための取り組みなど)(@kmaehashi)
+** ポリシーと合せて修正する
 * Far Future -> Near Future の Issue 棚卸し (@kmaehashi): 本日実施
 
 h3. Announcements
@@ -33,22 +35,45 @@ h3. Issues & Pull-Requests
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
-* リリース後の棚卸し (Far Future -> Near Future について)
+* リリース後の棚卸し
 ** "ラベル: bug":https://github.com/jubatus/jubatus/issues?labels=bug&state=open&sort=updated&direction=asc
 ** "マイルストーン: Far Future":https://github.com/jubatus/jubatus/issues?milestone=15&state=open&sort=updated&direction=asc
 ** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?milestone=14&state=open&sort=updated&direction=asc
+
+* [結論] 下記について、各自レビューしてコメント
+** #412, #413, #222
+
+* Far Future -> Near Future の棚卸しは次回
 
 h3. Discussion
 
 * 新機能の取り込みプロセス、NNマージ計画 (@suma, @kmaehashi)
 ** NNマージ後のバージョンは、 0.5.0 リリースとするか? (@suma)
+** [結論] Gistを確認して、各自コメント
 
 * 次のバージョンで使用するライブラリのバージョン確認
-*** pficommon: d44b82d315ecde6a713b801e81b1d7ad603539ec (@suma)
-*** mecab: 渡部さん
-*** re2 : 齋藤さん
+*** pficommon: d44b82d315ecde6a713b801e81b1d7ad603539ec 最新版で動作確認 (@suma)
+**** JSONパーザのバグ修正があるので採用
+*** mecab: アップデートなし 渡部さん
+*** re2 : 齋藤さん: 継続
 
 * 0.4.5の次のリリースを8月を飛ばすか (@suma)
 ** 昨年は8月をスキップして、9月リリースにしました（お盆・休暇による開発時間の短さを想定）
+** [結論] 0.5.0 を 9 月にリリース
 
 h3. Action Items
+
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 作業中
+* debian testing の依頼メール対応 (@unnonouno): 作業中
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+** pficommon: ひとまず方針は決定(jubatus内に取り込み)
+** re2: POSIX regex で置き換えられるかどうか確認する
+* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG): 一端整理 "suma/efb29da8efed85775395":https://gist.github.com/suma/efb29da8efed85775395
+** NDEBUG, assert について議論結果を反映
+* 他リポジトリへの波及確認の観点一覧 (@kmaehashi): 作業中
+* ポリシー修正案作成 (@kmaehashi): 作業中
+* jubatus-service-skelton を CI 化 (@kmaehashi): 作業中
+* 依存ライブラリの調査: re2 (@gintenlabo)
+* Far Future -> Near Future の Issue 棚卸し (@kmaehashi)
+
+* 各自、下記をレビューしてコメント: #412, #413, #222, NNマージの課題・懸念(Gist)
