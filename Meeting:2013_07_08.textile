@@ -13,7 +13,7 @@ h3. Status of Action Items from Last Week
 * Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
 * debian testing の依頼メール対応 (@unnonouno)
 * 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
-* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG) : 一端整理(@suma) "suma/efb29da8efed85775395":https://gist.github.com/suma/efb29da8efed85775395
+* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG): 一端整理 "suma/efb29da8efed85775395":https://gist.github.com/suma/efb29da8efed85775395
 * 他リポジトリへの波及確認の観点一覧 (@kmaehashi): 作業中
 * ポリシー修正案作成 (@kmaehashi): 作業中
 * jubatus-service-skelton を CI 化 (@kmaehashi): 作業中
