@@ -19,7 +19,7 @@ h3. Status of Action Items from Last Week
 * jubatus-service-skelton を CI 化 (@kmaehashi): 作業中
 * 依存ライブラリの調査 (@suma, @gwtnb, @gintenlabo)
 *** pficommon: d44b82d315ecde6a713b801e81b1d7ad603539ec 最新版で動作確認 (@suma)
-*** mecab: 渡部さん
+*** mecab: 渡部さん アップデートなし
 *** re2 : 齋藤さん
 * Issue とは別枠での、品質向上の方法 (テストカバレッジを挙げるための取り組みなど)(@kmaehashi): 作業中
 * Far Future -> Near Future の Issue 棚卸し (@kmaehashi): 本日実施
