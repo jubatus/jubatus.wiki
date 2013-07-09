@@ -3,8 +3,6 @@ We use both Travis CI and Jenkins to continuously test the code stability.
 [Travis CI](https://travis-ci.org/jubatus/jubatus) Coverage
 ------------------------------------------------------------------
 
-***Note: Travis CI is currently disabled.***
-
 Travis CI runs against every commits in master/develop branches and pull-requests.
 
 We test the following:
