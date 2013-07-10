@@ -1,0 +1,166 @@
+# Jubatus開発ガイド
+
+### Jubatus本体を開発するには
+
+- コントリビュータ
+ - 開発環境の作成
+ - githubのPull-Request手順を知る → [ポリシー](https://github.com/jubatus/jubatus/wiki/Policy%3APull-Request-%28ja%29) に沿ってPull Requestを送る
+
+- Jubatusチーム向け
+ - github Jubatus organizationへ追加、リポジトリなどへのアクセス権限を付与
+ - 開発ポリシー（Jubatusチーム向け）
+ - リリース手順 (まだgithub wikiに掲載されていない）
+ - 開発環境の作成
+
+
+## 開発環境の作り方
+
+- 公式サポート環境・GCC(g++)など開発ツールを準備する
+ - 案1. 依存ライブラリが混在しない環境を用意し、パスの通った場所（例: prefix=/usr/local) 以下へ依存ライブラリを含めてインストールする
+ - 案2. jubatus_insterller を用いて任意のディレクトリへJubatusを含んだ依存のライブラリをインストールし、Jubatusだけアンインストールする（ `./waf uninstall` )。jubatus_installerの場合は、 $PREFIX/share/jubatus/jubatus.profile に環境変数を設定したファイルが用意されるため、それをシェルのprofileからロードするように設定しておく。
+ - 案3. ソースコードから依存ライブラリを任意のディレクトリへインストールし、LD_LIBRARY_PATHやPATH等の環境変数を設定する。
+ - http://jubat.us/ja/build.html
+
+- クローン・ビルド・configure・単体テスト
+ - gitリポジトリをclone
+ - ./waf configure --enable-zookeeper --enable-mecab --enable-ux
+ - ./waf --checkall
+ - wafのオプションは waf --helpで見ることができる
+
+- 注意事項
+ - 異なる位置にあるライブラリを混在させないよう徹底すること。
+ - 例：バイナリパッケージと（パッケージ管理ツールによるもの）、jubatus_installer（やソースから手動）で同じライブラリがインストールされないようにすること。インストールしたときは、意図しないライブラリを参照しないようにすること。
+
+- Mac OS X でのビルド(experimental, 10.8を想定)
+ - clangの利用を推奨する。特にJubatusのビルドで--enable-zookeeperオプション有効時はllvm-gccでビルドできない。
+ - export CXX=clang++ して waf configure, jubatus_installerの実行を推奨する
+ - XcodeのpreferencesからCommand Line Toolsを最新版に保つ
+ - Jubatus公式では、OS Xでの動作は実験的に対応しているため未実装の機能が存在したり、CIテスト環境を用意していない。機能修正等あればPull Requestを受け付けることになっている
+ -  standaloneでビルドするときはllvm-gccも可能かもしれない。llvm-gccは古いバージョンのGCCフロントエンドを使っている。
+
+
+- waf tips
+ - 環境変数：コンパイラ(CXX)、コンパイルフラグ(CXXFLAGS)、リンクフラグ(LINKFLAGS), pkg-config(PKG_CONFIG_PATH)
+ - waf configure:  - --prefix=$JUBATUS_HOME オプションでインストール先を変更可
+
+jubatus_installerを使わず、prefix=$JUBATUS_HOMEとしたときに1コマンドで./waf configureを実行するコマンド例を以下に示す。
+
+```
+PKG_CONFIG_PAHT=$JUBATUS_HOME/lib/pkgconfig CXXFLAGS="-I$JUBATUS_HOME/include" LINKFLAGS="-L$JUBATUS_HOME/lib" ./waf configure --prefix=$JUBATUS_HOME --enable-zookeeper --enable-debug --enable-ux
+```
+
+
+## C++標準化動向、C++11、Boostの扱いについて
+
+- TBD
+
+## Jubatus コードツリーに手を入れるために
+
+### Jubatus概念・フレームワークとしてのポリシー
+
+- TBD
+
+### client, core, server の使い分け基準
+
+- server, client
+ - サーバプログラムとクライアントライブラリ
+ - サーバアプリ, 通信レイヤ(RPC), 分散システムに関する処理はこちら
+ - クライアントのC++コードは、IDLから自動生成される。2013/07/10時点でC++クライアントライブラリが依存しているのは、クライアントヘッダ + msgpack-rpc + mpioのみであり、サーバのモジュールには依存しない形で配布が可能である。いまのところ、Jubatusのサーバと同梱してインストールする形態である。
+- core
+ - Jubatus 0.4.4 からRPCサーバとして必要なコードを取り除き、特徴抽出や解析アルゴリズムを実装・利用するためのコードで構成した共有オブジェクトとなった。
+ - coreのみ抽出してプログラムを作成することも可能ではあるが、core単体で配布・APIを利用することを想定していない
+
+- core/serverの目指す先
+ - coreをライブラリとして利用可能にできることを目指している
+ - server, coreのリポジトリを分離することも将来的には考えたいが、現在はAPI・フレームワーク設計の途中である
+
+### waf configureのチェック項目
+
+waf configureではJubatusが依存しているライブラリ、ツールの情報をチェックしている。以下に記述する。
+ライブラリ・ヘッダ・コンパイラの条件の確認に利用している。
+
+- プラグイン
+ - pkg-configもしくはcheck_cxx
+- pkg-config
+ - glog
+ - pficommon
+- check_cxx 依存ライブラリ(Linux含む)
+- check_cxx 依存ヘッダ(システムヘッダ含む)
+- コンパイラ拡張のチェック
+ - __thread キーワード(TLS拡張)。--enable-zookeeper時にはこの拡張が利異様できる必要がある（keeperで使用している）。
+ - __sync_fetch_and_add (64ビット) アトミック拡張
+
+
+### wafで定義されるマクロ
+
+wafはconfigure時に依存ライブラリ等のチェックを行い、以下に説明するマクロがビルド時に定義される。
+
+- check_cxxによって確認したヘッダ、ライブラリがマクロとして定義される
+- wscriptでcheck_cxxしたものや、自動的に定義されるものは以下のような名前となる
+ - headerだと HAVE_UNISTD_H=1
+ - pkgconfigだと HAVE_PFICOMMON=1
+- HAVE_ZOOKEEPER_H
+ - ZOOKEEPER_HEADER: ZKヘッダのファイル名(パス)
+
+- その他、定義するもの
+ - BUILD_DIR： wafのビルド作業ディレクトリ。jubatus/build のフルパスとなる
+ - NDEBUG：標準で定義する。--enable-debugオプションがついたときは定義しない。
+ -  ATOMIC_I8_SUPPORT：アトミック拡張が利用できるか
+- Jubatusビルド情報
+ - JUBATUS_VERSION： バージョン番号（文字列）
+ - JUBATUS_APPNAME： プログラム名 "jubatus"（文字列）
+ - JUBATUS_PLUGIN_DIR：プラグインのインストール先ディレクトリ(LIBDIR/jubatus/plugin)。LIBDIRは、公式環境ではLIBDIR=$prefix/libとなる（環境依存）。
+
+
+configure実行時に、BUILD_DIR/jubatus/config.hppが生成される。このヘッダファイルはインストール対象でもある。config.hppに定義されるのは JUBATUS_VERSION, JUBATUS_APPNAME, JUBATUS_PLUGIN_DIRの3つである。以下は例。
+
+```c++
+#define JUBATUS_VERSION "0.4.4"
+#define JUBATUS_APPNAME "jubatus"
+#define JUBATUS_PLUGIN_DIR "/usr/local/lib/jubatus/plugin"
+```
+
+## server, core以下のインクルードヘッダのパスのポリシー
+
+### 基本的なこと
+
+- 基本的には相対パス、ダブルクオートでインクルードを行う
+- インクルードの順序は、コーディング規約で規定されている
+ - TODO: LINK
+
+- 追加情報
+ - インストール専用のplugin.hppはserver, core内から参照しない
+ - jubatus/server/framework.hppはserver/???_impl.cppがインクルードしているが、現状では許す
+
+### serverからcoreへの参照は絶対パスとする
+
+coreはserverから片方（一方向）に参照されており、coreからserverを参照することはない。
+
+- server(及びclientからは)coreのヘッダのインクルードには、絶対パスで指定し、ダブルクオートを使う
+- serverなどからは、coreのヘッダを使うときはwscriptのshlibなどの引数にuse = ‘core_headers’ を指定する必要がある。
+
+これらの目的は、
+
+- coreの独立性を保つ
+- 将来的なリポジトリ変更（分離）を視野に入れる(TBD)
+
+## 利用（依存）ライブラリの追加・変更・削除
+
+- 利用しているものはWikiに記載
+ - https://github.com/jubatus/jubatus/wiki/Supported-Library-Versions
+
+- 追加・変更・削除については、定例ミーティングで議論し、その決定をもとに実行する
+
+## ソフトウェアテスト
+
+- 機能テスト
+ - 単体テスト：gtestを単体テストに使用し、waf --check (--checkone=classifier_test)などで実行できる
+ - **(TBD)** 結合テスト：一部gtestの単体テストと同梱されている。サーバとクライアント間の存在しない。
+- 非機能テスト
+ - TBD
+
+## コード内でのassert使用の有無
+
+- TBD
+ - configureではassertは無効化(NDEBUG)した状態でビルドされる
+ - assertの利用を推奨していないが、禁止もしていない
