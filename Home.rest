@@ -18,6 +18,7 @@ For Developers and Contributors
     - [[Pull-Request|Policy:Pull Request (ja)]]
     - [[Reviewers|Policy:Reviewers (ja)]]
 - Development Policy
+    - [[Jubatus Developer's Guide (Japanese)|Jubatus-Developer's-Guide-(ja)]]
     - [[Logging Policy (Japanese)|Logging-policy-(ja)]]
     - [[Coding Rules]]
     - [[Continuous Integration]]
