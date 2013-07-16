@@ -47,8 +47,8 @@ h3. Discussion
 *** re2 : 齋藤さん: 継続
 
 * ポリシーの見直し (KPTからのフィードバック) (@kmaehashi)
-** 一般ポリシー https://gist.github.com/kmaehashi/5947889
-** Issue ポリシー https://gist.github.com/kmaehashi/5947673
-** Pull-Request ポリシー https://gist.github.com/kmaehashi/5947820
+** "一般ポリシー":https://gist.github.com/kmaehashi/5947889
+** "Issue ポリシー":https://gist.github.com/kmaehashi/5947673
+** "Pull-Request ポリシー":https://gist.github.com/kmaehashi/5947820
 
 h3. Action Items
