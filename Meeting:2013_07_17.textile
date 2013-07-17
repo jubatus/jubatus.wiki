@@ -14,7 +14,7 @@ h3. Status of Action Items from Last Week
 * Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 作業中
 * debian testing の依頼メール対応 (@unnonouno): 作業中
 * 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG): 継続
-** POSIX は UTF-8 対応のためにハックが必要かつユーザ環境依存のため、他ライブラリを探す (PCRE など)
+** re2: POSIX regex は UTF-8 対応のためにハックが必要かつユーザ環境依存のため、他ライブラリを探す (PCRE など)
 * 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG): "suma/efb29da8efed85775395":https://gist.github.com/suma/efb29da8efed85775395 : Wikiページ作成 [[Jubatus Developer's Guide (Japanese)|Jubatus-Developer's-Guide-(ja)]]
 ** NDEBUG, assert について議論結果を反映
 ** "assert: ポリシー:https://gist.github.com/gintenlabo/5949639 をまとめて、assert 関連コードを pull-req してもらう (@gintenlabo)
@@ -23,7 +23,7 @@ h3. Status of Action Items from Last Week
 * ポリシー修正案作成 (@kmaehashi): 本日議論
 * jubatus-service-skelton を CI 化 (@kmaehashi): 完了
 * 依存ライブラリの調査: re2 (@gintenlabo): 本日議論
-* Far Future -> Near Future の Issue 棚卸し (@kmaehashi): 次回確認
+* Far Future -> Near Future の Issue 棚卸し (@kmaehashi): リリース後に確認
 * レビューしてコメント(各自): #412, #413, #222, NNマージの課題・懸念(Gist): 次回確認
 
 h3. Announcements
@@ -71,10 +71,11 @@ h3. Action Items
 * Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
 * debian testing の依頼メール対応 (@unnonouno)
 * 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
-** POSIX は UTF-8 対応のためにハックが必要かつユーザ環境依存のため、他ライブラリを探す (PCRE など)
+** re2: POSIX regex は UTF-8 対応のためにハックが必要かつユーザ環境依存のため、他ライブラリを探す (PCRE など)
 * 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG)
-* Far Future -> Near Future の Issue 棚卸し (@kmaehashi)
-* レビューしてコメント(各自): #412, #413, #222, NNマージの課題・懸念(Gist)
+** "assert: ポリシー:https://gist.github.com/gintenlabo/5949639 をまとめて Wiki 化、assert 関連コードを pull-req (@gintenlabo)
+** NDEBUG を残す旨を追記 (@suma)
+* レビューしてコメント(各自): #412, #413, #222
 * Perlクライアントマージ対応 (@unnonouno)
 
 * TBD
