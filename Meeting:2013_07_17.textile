@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-07-17 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @gwtnb, @odasatoshi, @luomin, @gintenlabo, @y-oda-oni-juba, @kmaehashi
+* Attendees: @unnonouno, @suma, @gwtnb, @luomin, @gintenlabo, @y-oda-oni-juba, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -11,31 +11,37 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 
 h3. Status of Action Items from Last Week
 
-* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
-* debian testing の依頼メール対応 (@unnonouno)
-* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
-** re2: POSIX regex で置き換えられるかどうか確認する
-* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG): 一端整理 "suma/efb29da8efed85775395":https://gist.github.com/suma/efb29da8efed85775395
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 作業中
+* debian testing の依頼メール対応 (@unnonouno): 作業中
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG): 継続
+** POSIX は UTF-8 対応のためにハックが必要かつユーザ環境依存のため、他ライブラリを探す (PCRE など)
+* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG): "suma/efb29da8efed85775395":https://gist.github.com/suma/efb29da8efed85775395 : Wikiページ作成 [[Jubatus Developer's Guide (Japanese)|Jubatus-Developer's-Guide-(ja)]]
 ** NDEBUG, assert について議論結果を反映
-** Wikiページ作成 [[Jubatus Developer's Guide (Japanese)|Jubatus-Developer's-Guide-(ja)]]
+** "assert: ポリシー:https://gist.github.com/gintenlabo/5949639 をまとめて、assert 関連コードを pull-req してもらう (@gintenlabo)
+** NDEBUG はそのまま (付ける)
 * 他リポジトリへの波及確認の観点一覧 (@kmaehashi): 本日議論
 * ポリシー修正案作成 (@kmaehashi): 本日議論
 * jubatus-service-skelton を CI 化 (@kmaehashi): 完了
-* 依存ライブラリの調査: re2 (@gintenlabo)
-* Far Future -> Near Future の Issue 棚卸し (@kmaehashi)
-
-* 各自、下記をレビューしてコメント: #412, #413, #222, NNマージの課題・懸念(Gist): 本日確認
+* 依存ライブラリの調査: re2 (@gintenlabo): 本日議論
+* Far Future -> Near Future の Issue 棚卸し (@kmaehashi): 次回確認
+* レビューしてコメント(各自): #412, #413, #222, NNマージの課題・懸念(Gist): 次回確認
 
 h3. Announcements
 
 h3. Issues & Pull-Requests
 
-* 毎週の棚卸し
+* 今回のリリースに含めない Issue
+** #395: fv_converter 以外は完了。大きい変更なので、タイミング的に今回は含めない
+** #382: 0.5.0 に向けて行う
+** #222: 未実装
+** #178: unnonouno/jubadump をオフィシャル化 (Jubatus 本体とは別扱い)
+
+* 毎週の棚卸し: 次回
 ** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc (jubatus#416 から)
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
-* リリース後の棚卸し
+* リリース後の棚卸し: 次回
 ** "ラベル: bug":https://github.com/jubatus/jubatus/issues?labels=bug&state=open&sort=updated&direction=asc
 ** "マイルストーン: Far Future":https://github.com/jubatus/jubatus/issues?milestone=15&state=open&sort=updated&direction=asc
 ** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?milestone=14&state=open&sort=updated&direction=asc
@@ -43,17 +49,34 @@ h3. Issues & Pull-Requests
 h3. Discussion
 
 * 新機能の取り込みプロセス、NNマージ計画 (@suma, @kmaehashi)
+** [結論] まずはリリース後に NN マージ。8 月から、リファクタリング + mixer の制約を取り除く作業を行う
 
-* 次のバージョンで使用するライブラリのバージョン確認
-*** re2 : 齋藤さん: 継続
+* 次のバージョンで使用するライブラリの re2 バージョン確認 (@gintenlabo)
+** [結論] C++11 向けの修正、かつリリース間近なので、今回はバージョンアップしない
 
 * ポリシーの見直し (KPTからのフィードバック) (@kmaehashi)
 ** "一般ポリシー":https://gist.github.com/kmaehashi/5947889
 ** "Issue ポリシー":https://gist.github.com/kmaehashi/5947673
 ** "Pull-Request ポリシー":https://gist.github.com/kmaehashi/5947820
+** [結論] 次回までに確認して LGTM を付ける (各自)
 
-* perlクライアントマージ方針（@unnonouno）
+* perlクライアントマージ方針　(@unnonouno)
+** Pull-Req 予定
+** [結論] Jubatus 側でリポジトリ作成する、位置づけは experimental、共同管理者という位置づけ
 
-* リリース担当者決め (@kmaehashi)
+* リリース担当者決め (@kmaehashi): 完了
 
 h3. Action Items
+
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* debian testing の依頼メール対応 (@unnonouno)
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+** POSIX は UTF-8 対応のためにハックが必要かつユーザ環境依存のため、他ライブラリを探す (PCRE など)
+* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG)
+* Far Future -> Near Future の Issue 棚卸し (@kmaehashi)
+* レビューしてコメント(各自): #412, #413, #222, NNマージの課題・懸念(Gist)
+* Perlクライアントマージ対応 (@unnonouno)
+
+* TBD
+** リリース/リリースQA手順の改善 (Vagrant 使いたい)
+** git-flow 使わなくてもよいのでは
