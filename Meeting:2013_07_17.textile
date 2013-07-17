@@ -51,4 +51,6 @@ h3. Discussion
 ** "Issue ポリシー":https://gist.github.com/kmaehashi/5947673
 ** "Pull-Request ポリシー":https://gist.github.com/kmaehashi/5947820
 
+* perlクライアントマージ方針（@unnonouno）
+
 h3. Action Items
