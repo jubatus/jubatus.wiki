@@ -17,6 +17,7 @@ h3. Status of Action Items from Last Week
 ** re2: POSIX regex で置き換えられるかどうか確認する
 * 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG): 一端整理 "suma/efb29da8efed85775395":https://gist.github.com/suma/efb29da8efed85775395
 ** NDEBUG, assert について議論結果を反映
+** Wikiページ作成 [[Jubatus Developer's Guide (Japanese)|Jubatus-Developer's-Guide-(ja)]]
 * 他リポジトリへの波及確認の観点一覧 (@kmaehashi): 本日議論
 * ポリシー修正案作成 (@kmaehashi): 本日議論
 * jubatus-service-skelton を CI 化 (@kmaehashi): 完了
