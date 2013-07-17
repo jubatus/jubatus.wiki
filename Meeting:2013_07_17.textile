@@ -54,4 +54,6 @@ h3. Discussion
 
 * perlクライアントマージ方針（@unnonouno）
 
+* リリース担当者決め (@kmaehashi)
+
 h3. Action Items
