@@ -20,6 +20,7 @@ h3. Status of Action Items from Last Week
 ** NDEBUG を残す旨を追記 (@suma) ←　先週定例/Wiki掲載時に記述済み
 * レビューしてコメント(各自): #412, #413, #222
 * Perlクライアントマージ対応 (@unnonouno)
+** 先方確認、概ね合意。来週あたり一度打合せ予定
 * ポリシーの内容を確認して、問題がなければ LGTM コメント (各自)
 ** "一般ポリシー":https://gist.github.com/kmaehashi/5947889
 ** "Issue ポリシー":https://gist.github.com/kmaehashi/5947673
