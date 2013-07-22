@@ -17,7 +17,7 @@ h3. Status of Action Items from Last Week
 ** re2: POSIX regex は UTF-8 対応のためにハックが必要かつユーザ環境依存のため、他ライブラリを探す (PCRE など)
 * 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG)
 ** "assert: ポリシー":https://gist.github.com/gintenlabo/5949639 をまとめて Wiki 化、assert 関連コードを pull-req (@gintenlabo)
-** NDEBUG を残す旨を追記 (@suma)
+** NDEBUG を残す旨を追記 (@suma) ←　先週定例/Wiki掲載時に記述済み
 * レビューしてコメント(各自): #412, #413, #222
 * Perlクライアントマージ対応 (@unnonouno)
 * ポリシーの内容を確認して、問題がなければ LGTM コメント (各自)
