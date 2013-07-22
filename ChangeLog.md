@@ -1,3 +1,22 @@
+Release 0.4.5 - 2013/07/22
+--------------------------
+
+* Improvements
+    * Add options to specify ZooKeeper/Interconnect timeout to server/keeper ([#344](https://githu                    b.com/jubatus/jubatus/issues/344))
+    * Test failure on 32bit ubuntu ([#349](https://github.com/jubatus/jubatus/issues/349), [#396](                    https://github.com/jubatus/jubatus/issues/396))
+    * Fix jenerate install path ([#355](https://github.com/jubatus/jubatus/issues/355), [#404](htt                    ps://github.com/jubatus/jubatus/issues/404))
+    * Change error message when mecab.h is not found ([#408](https://github.com/jubatus/jubatus/is                    sues/408))
+    * Fix include file ([#169](https://github.com/jubatus/jubatus/issues/169), [#410](https://gith                    ub.com/jubatus/jubatus/issues/410))
+    * [#416](https://github.com/jubatus/jubatus/issues/416)
+
+* Bugfix
+    * Implement graceful exit  ([#317](https://github.com/jubatus/jubatus/issues/317), [#411](http                    s://github.com/jubatus/jubatus/issues/411), [#419](https://github.com/jubatus/jubatus/issues/419))
+    * Fix mix interval_{sec,count} added by 1 ([#340](https://github.com/jubatus/jubatus/issues/34                    0))
+    * Fix get_status returns uninitialized values issue ([#377](https://github.com/jubatus/jubatus                    /issues/377), [#406](https://github.com/jubatus/jubatus/issues/406))
+    * Generate random vectors in make_random. fixes ([#398](https://github.com/jubatus/jubatus/iss                    ues/398), [#401](https://github.com/jubatus/jubatus/issues/401))
+    * Fix insufficient -l flags in jubatus.pc ([#403](https://github.com/jubatus/jubatus/issues/40                    3))
+    * Fix linear_mixer.ticktime returns not integer  ([#418](https://github.com/jubatus/jubatus/is                    sues/418))
+    * [#394](https://github.com/jubatus/jubatus/issues/394)
 
 Release 0.4.4 - 2013/06/21
 --------------------------
