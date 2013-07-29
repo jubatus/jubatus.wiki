@@ -48,5 +48,7 @@ h3. Discussion
 ** マイルストーン決め
 ** Clustering マージの懸念点調査
 
-h3. Action Items
+* coreのAPI定義、サーバとの分離作業(@suma)
+** まずは以下の案で作業していきたい "suma/6102076":https://gist.github.com/suma/6102076
 
+h3. Action Items
