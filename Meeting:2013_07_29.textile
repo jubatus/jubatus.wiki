@@ -39,8 +39,13 @@ h3. Discussion
 
 * "ドキュメントの保守ポリシー":https://gist.github.com/kmaehashi/3e013b3aab03d17232e9 (@kmaehashi)
 
-* Website の publish を Jenkins から行えるようにする (@kmaehashi)
-** "Sphinx 警告の集計":http://ci.jubat.us/job/website/Branch=develop/6/warnings3Result/? 、 "developのビルド結果確認":http://ci.jubat.us/job/website/ws/Branch/develop/nightly/ja/index.html
+* Website の CI 関連 (@kmaehashi)
+** "Sphinx 警告の集計":http://ci.jubat.us/job/website/Branch=develop/6/warnings3Result/ 、 "developのビルド結果確認":http://ci.jubat.us/job/website/ws/Branch/develop/nightly/ja/index.html ができるようになった
+** publish を Jenkins から行えるようにしたい
+
+* NN, Clustering のマージ (@kmaehashi)
+** マイルストーン決め
+** Clustering マージの懸念点調査
 
 h3. Action Items
 
