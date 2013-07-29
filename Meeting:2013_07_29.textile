@@ -26,7 +26,7 @@ h3. Announcements
 h3. Issues & Pull-Requests
 
 * 毎週の棚卸し
-** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc (jubatus-example #6 から)
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc (jubatus #222 から)
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
@@ -36,6 +36,11 @@ h3. Issues & Pull-Requests
 ** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?milestone=14&state=open&sort=updated&direction=asc
 
 h3. Discussion
+
+* "ドキュメントの保守ポリシー":https://gist.github.com/kmaehashi/3e013b3aab03d17232e9 (@kmaehashi)
+
+* Website の publish を Jenkins から行えるようにする (@kmaehashi)
+** "Sphinx 警告の集計":http://ci.jubat.us/job/website/Branch=develop/6/warnings3Result/? 、 "developのビルド結果確認":http://ci.jubat.us/job/website/ws/Branch/develop/nightly/ja/index.html
 
 h3. Action Items
 
