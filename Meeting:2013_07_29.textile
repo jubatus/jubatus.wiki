@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-07-29 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @gwtnb, @odasatoshi, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @murasehiroaki, @rimms, @kmaehashi
+* Attendees: @unnonouno, @suma, @gwtnb, @odasatoshi, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -10,14 +10,14 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 
 h3. Status of Action Items from Last Week
 
-* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 継続
 * debian testing の依頼メール対応 (@unnonouno): 継続
-* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG): 継続
 * 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG)
-** "assert: ポリシー":https://gist.github.com/gintenlabo/5949639 をまとめて Wiki 化、assert 関連コードを pull-req (@gintenlabo): 継続
-* Perlクライアントマージ対応 (@unnonouno)
-** 今日ヒアリング
-* ポリシーの内容を確認して、問題がなければ LGTM コメント (各自)
+** "assert: ポリシー":https://gist.github.com/gintenlabo/5949639 をまとめて Wiki 化、assert 関連コードを pull-req (@gintenlabo): 完了
+* Perl クライアントマージ対応 (@unnonouno)
+** 本日ヒヤリング
+* ポリシーの内容を確認して、問題がなければ LGTM コメント (各自): 本日確認
 ** "一般ポリシー":https://gist.github.com/kmaehashi/5947889
 ** "Issue ポリシー":https://gist.github.com/kmaehashi/5947673
 ** "Pull-Request ポリシー":https://gist.github.com/kmaehashi/5947820
@@ -26,29 +26,60 @@ h3. Announcements
 
 h3. Issues & Pull-Requests
 
-* 毎週の棚卸し
+* 毎週の棚卸し: 完了
 ** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc (jubatus #222 から)
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
-* リリース後の棚卸し
+* リリース後の棚卸し: 次回実施
 ** "ラベル: bug":https://github.com/jubatus/jubatus/issues?labels=bug&state=open&sort=updated&direction=asc
 ** "マイルストーン: Far Future":https://github.com/jubatus/jubatus/issues?milestone=15&state=open&sort=updated&direction=asc
 ** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?milestone=14&state=open&sort=updated&direction=asc
 
+* 分散構成で起動時のモデルロードをサポートするか: "#222":https://github.com/jubatus/jubatus/issues/222 (各自コメントする)
+
+* Assert 関連
+** "ポリシー文書":https://gist.github.com/gintenlabo/effa71baf26cb6114e0c (各自レビュー/コメントする)
+** "コード":https://github.com/jubatus/jubatus/pull/425 (レビュー: @gwtnb)
+
 h3. Discussion
 
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+** re2 代替: PCRE は入力によってはスタックオーバフローを起こす可能性があるため、oniguruma を調査中 (@gwtnb)
+
 * "ドキュメントの保守ポリシー":https://gist.github.com/kmaehashi/3e013b3aab03d17232e9 (@kmaehashi)
+** レビュー (各自)
 
 * Website の CI 関連 (@kmaehashi)
 ** "Sphinx 警告の集計":http://ci.jubat.us/job/website/Branch=develop/6/warnings3Result/ 、 "developのビルド結果確認":http://ci.jubat.us/job/website/ws/Branch/develop/nightly/ja/index.html ができるようになった
-** publish を Jenkins から行えるようにしたい
+** publish を Jenkins から行えるようにする (@kmaehashi)
 
-* NN, Clustering のマージ (@kmaehashi)
-** マイルストーン決め
+* Perl クライアントマージ (@unnonouno)
+** [結論] オフィシャルサポートに必要な要件 (ドキュメント、テスト、サンプル、継続的なサポート(最新版追従、リリース時の作業)) を策定、連絡
+
+* NN/Clustering のマージとリリース計画 (@kmaehashi)
+** NN: 単体テストを足す必要がありそう
+*** カバレッジを測定してからマージ
+*** NDEBUGでテストが通らない問題: @kumagiさんと一緒に直す
+** 0.5.0: 9/20(金)
 ** Clustering マージの懸念点調査
 
 * coreのAPI定義、サーバとの分離作業(@suma)
 ** まずは以下の案で作業していきたい "suma/6102076":https://gist.github.com/suma/6102076
 
 h3. Action Items
+
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* debian testing の依頼メール対応 (@unnonouno)
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG)
+* "assert ポリシーのレビュー":https://gist.github.com/gintenlabo/effa71baf26cb6114e0c (各自)
+* "assert コードのレビュー":https://github.com/jubatus/jubatus/pull/425 (@gwtnb)
+* クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno)
+* ポリシーの内容を確認して、問題がなければ LGTM コメント (各自)
+** "一般ポリシー":https://gist.github.com/kmaehashi/5947889
+** "Issue ポリシー":https://gist.github.com/kmaehashi/5947673
+** "Pull-Request ポリシー":https://gist.github.com/kmaehashi/5947820
+** "ドキュメントの保守ポリシー":https://gist.github.com/kmaehashi/3e013b3aab03d17232e9
+* 「分散構成で起動時のモデルロードをサポートするか」にコメント: "#222":https://github.com/jubatus/jubatus/issues/222 (各自)
+* website の publish を Jenkins から行えるようにする (@kmaehashi)
