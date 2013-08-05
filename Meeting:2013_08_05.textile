@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-08-05 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @gwtnb, @odasatoshi, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms, @kmaehashi
+* Attendees: @unnonouno, @suma, @gwtnb, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -11,20 +11,21 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 
 h3. Status of Action Items from Last Week
 
-* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 継続
 * debian testing の依頼メール対応 (@unnonouno): 継続
-* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG): 継続
 * 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG)
-* "assert ポリシーのレビュー":https://gist.github.com/gintenlabo/effa71baf26cb6114e0c (各自)
-* "assert コードのレビュー":https://github.com/jubatus/jubatus/pull/425 (@gwtnb)
+** "assert ポリシーのレビュー":https://gist.github.com/gintenlabo/effa71baf26cb6114e0c (各自): 完了
+** "assert コードのレビュー":https://github.com/jubatus/jubatus/pull/425 (@gwtnb): 完了
 * クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno)
-** https://gist.github.com/unnonouno/1d1fbda8dd7d26ea9147
+** ポリシー確認してコメント (各自)
 * ポリシーの内容を確認して、問題がなければ LGTM コメント (各自)
 ** "一般ポリシー":https://gist.github.com/kmaehashi/5947889
 ** "Issue ポリシー":https://gist.github.com/kmaehashi/5947673
 ** "Pull-Request ポリシー":https://gist.github.com/kmaehashi/5947820
 ** "ドキュメントの保守ポリシー":https://gist.github.com/kmaehashi/3e013b3aab03d17232e9
 * 「分散構成で起動時のモデルロードをサポートするか」にコメント: "#222":https://github.com/jubatus/jubatus/issues/222 (各自)
+** Website にドキュメントを書いて close
 * website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
 
 h3. Announcements
@@ -44,7 +45,24 @@ h3. Issues & Pull-Requests
 h3. Discussion
 
 * イテレーションの振り返り (@kmaehashi)
+** P16: get_status の戻り値リストを Wiki に入れる (@suma)
+** P17: タイトルに develop 内のバグであることを明示する
 
 * NN/Clustering の作業進め方 (@kmaehashi)
+** 全体で議論
 
 h3. Action Items
+
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 継続
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG): 継続
+* "assert ポリシー":https://gist.github.com/gintenlabo/effa71baf26cb6114e0c を Wiki に掲載 (@gintenlabo)
+* クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno)
+** ポリシー確認してコメント (各自)
+* ポリシーの内容を確認して、問題がなければ LGTM コメント (各自)
+** "一般ポリシー":https://gist.github.com/kmaehashi/5947889 (過半数 LGTM 済み)
+** "Issue ポリシー":https://gist.github.com/kmaehashi/5947673 (過半数 LGTM 済み)
+** "Pull-Request ポリシー":https://gist.github.com/kmaehashi/5947820
+** "ドキュメントの保守ポリシー":https://gist.github.com/kmaehashi/3e013b3aab03d17232e9
+* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
+* get_status の戻り値リストを Wiki 化 (@suma)
