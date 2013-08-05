@@ -42,6 +42,8 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* イテレーションの振り返り (@kmaehashi)
+
 * NN/Clustering の作業進め方 (@kmaehashi)
 
 h3. Action Items
