@@ -1,0 +1,47 @@
+h2. Development Team Meeting
+
+* Date & Time: 2013-08-05 13:00-14:00 JST
+* Location: PFI Office
+* Attendees: @unnonouno, @suma, @gwtnb, @odasatoshi, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+* Jubatus 0.5.0: 2013-09-20(Fri)
+** Code Freeze: 2013-09-18(Wed)
+
+h3. Status of Action Items from Last Week
+
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi)
+* debian testing の依頼メール対応 (@unnonouno)
+* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG)
+* 開発者ガイドラインの作成 (@suma, @gwtnb, @SubaruG)
+* "assert ポリシーのレビュー":https://gist.github.com/gintenlabo/effa71baf26cb6114e0c (各自)
+* "assert コードのレビュー":https://github.com/jubatus/jubatus/pull/425 (@gwtnb)
+* クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno)
+* ポリシーの内容を確認して、問題がなければ LGTM コメント (各自)
+** "一般ポリシー":https://gist.github.com/kmaehashi/5947889
+** "Issue ポリシー":https://gist.github.com/kmaehashi/5947673
+** "Pull-Request ポリシー":https://gist.github.com/kmaehashi/5947820
+** "ドキュメントの保守ポリシー":https://gist.github.com/kmaehashi/3e013b3aab03d17232e9
+* 「分散構成で起動時のモデルロードをサポートするか」にコメント: "#222":https://github.com/jubatus/jubatus/issues/222 (各自)
+* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
+
+* リリース後の棚卸し
+** "ラベル: bug":https://github.com/jubatus/jubatus/issues?labels=bug&state=open&sort=updated&direction=asc
+** "マイルストーン: Far Future":https://github.com/jubatus/jubatus/issues?milestone=15&state=open&sort=updated&direction=asc
+** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?milestone=14&state=open&sort=updated&direction=asc
+
+h3. Discussion
+
+* NN/Clustering の作業進め方 (@kmaehashi)
+
+h3. Action Items
