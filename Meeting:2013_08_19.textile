@@ -13,10 +13,14 @@ h3. Status of Action Items from Last Week
 
 * Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 継続
 * debian testing の依頼メール対応 (@unnonouno): 継続
-* 依存ライブラリが多い問題の対処検討 (@gwtnb, @SubaruG): 継続
-* "assert ポリシー":https://gist.github.com/gintenlabo/effa71baf26cb6114e0c を Wiki に掲載 (@gintenlabo)
+* 依存ライブラリが多い問題の対処検討 (oniguruma調査) (@gwtnb, @SubaruG): 継続
+* "assert ポリシー":https://gist.github.com/gintenlabo/effa71baf26cb6114e0c を Wiki に掲載 (@gintenlabo): 継続
 * クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno)
-** ポリシー確認してコメント (各自)
+** ポリシー確認してコメント (各自): 完了
+** ポリシーは連絡済み、Perl クライアントは CPAN 公開済み
+** jubatus-perl-client にコミット権追加 (README, パッケージツール, テストコードなどをメンテしてもらう)
+** ライセンスをどうするのか確認する (@unnonouno)
+** ポリシーは Wiki に掲載する (@unnonouno)
 * ポリシーの内容を確認して、問題がなければ LGTM コメント (各自)
 ** "一般ポリシー":https://gist.github.com/kmaehashi/5947889 (過半数 LGTM 済み)
 ** "Issue ポリシー":https://gist.github.com/kmaehashi/5947673 (過半数 LGTM 済み)
@@ -34,6 +38,7 @@ h3. Announcements
 ** "#222":https://github.com/jubatus/jubatus/issues/222 websiteへpull req済み、マージ次第クローズしてOK。
 ** "#143":https://github.com/jubatus/jubatus/issues/143 進捗なし。リファクタリングはともかくMIXだけのテストを書くことになっていたと記憶です。mixable, mixable0等のネーミングは別issueにしたほうがよいかも（と前のMTGでも話した記憶）。
 ** NNマージ作業に関して: kumagiさんに、いつを目処にcolumn/tableのリファクタリングが完了するか確認してください。
+*** [結論] 外部 I/F への影響はない見込みなので、リリースまでに完了で良いか? (要確認: @suma)
 
 h3. Issues & Pull-Requests
 
@@ -42,12 +47,57 @@ h3. Issues & Pull-Requests
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
-* リリース後の棚卸し
+* リリース後の棚卸し: 次回
 ** "ラベル: bug":https://github.com/jubatus/jubatus/issues?labels=bug&state=open&sort=updated&direction=asc
 ** "マイルストーン: Far Future":https://github.com/jubatus/jubatus/issues?milestone=15&state=open&sort=updated&direction=asc
 ** "マイルストーン: Near Future":https://github.com/jubatus/jubatus/issues?milestone=14&state=open&sort=updated&direction=asc
 
+* 使用するライブラリの差分確認 (@kmaehashi)
+** pficommon (@gwtnb): 更新なし
+** glog (@gintenlabo): 更新なし
+** re2 (@gintenlabo)
+
 h3. Discussion
 
+* homebrew　でインストールした Jubatus とチュートリアルの関係
+** homebrew:re2 をデフォルトでインストールするように変更 (デフォルトの ./waf configure と一致させる)
+** homebrew: インストール時のオプションを README にドキュメント化する
+** Jubatus 側で configure オプションに関わらず同じオプションを表示するようにする
+*** --name 以外は確認する (@unnonouno)
+
+* NN のリリース前にやるべきこと (@kmaehashi)
+** API リファレンス作成 (@hido, @beam2d)
+** 各言語クライアントのテスト作成 (@unnonouno)
+** テストの密度確認 (@suma)
+*** 必要であればテストの追加
+** column/table のリファクタリング (@kumagi)
+
+* ML問合せの返信 (@hido)
 
 h3. Action Items
+
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 継続
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* 依存ライブラリが多い問題の対処検討 (oniguruma調査) (@gwtnb, @SubaruG): 継続
+* "assert ポリシー":https://gist.github.com/gintenlabo/effa71baf26cb6114e0c を Wiki に掲載 (@gintenlabo): 継続
+* クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno)
+** jubatus-perl-client にコミット権追加 (README, パッケージツール, テストコードなどをメンテしてもらう) (@unnonouno)
+** ライセンスをどうするのか確認する (@unnonouno)
+** ポリシーは Wiki に掲載する (@unnonouno)
+* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
+
+* ライブラリの差分確認: re2 (@gintenlabo)
+* homebrew　でインストールした Jubatus とチュートリアルの関係
+** homebrew:re2 をデフォルトでインストールするように変更 (デフォルトの ./waf configure と一致させる)
+** homebrew: インストール時のオプションを README にドキュメント化する
+** Jubatus 側で configure オプションに関わらず同じオプションを表示するようにする
+*** --name 以外は確認する (@unnonouno)
+
+* NN のリリース前にやるべきこと (@kmaehashi)
+** API リファレンス作成 (@hido, @beam2d)
+** 各言語クライアントのテスト作成 (@unnonouno)
+** テストの密度確認 (@suma)
+*** 必要であればテストの追加
+** column/table のリファクタリング (@kumagi)
+
+* ML問合せの返信 (@hido)
