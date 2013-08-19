@@ -33,7 +33,7 @@ Pull-Request の取扱いについて定める。なお、Pull-Request には Is
   - データ構造を追加する場合は、シリアライザ宣言に漏れがない
   - clear 系のメソッドは必要なインスタンスフィールドを全て消去している
   - driver 内で weight_manager の設定漏れがない
-  - ./waf install でインストールされるヘッダに Jubatus 独自のマクロが含まれていない
+  - ./waf install でインストールされるヘッダに wscript で定義されるマクロが含まれていない
 
 - Travis CI
   - フルセットの configure オプションで、ビルドと単体テストに成功する
