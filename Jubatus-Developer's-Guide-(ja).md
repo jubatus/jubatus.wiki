@@ -105,6 +105,7 @@ wafはconfigure時に依存ライブラリ等のチェックを行い、以下�
 - その他、定義するもの
  - BUILD_DIR： wafのビルド作業ディレクトリ。jubatus/build のフルパスとなる
  - NDEBUG：標準で定義する。--enable-debugオプションがついたときは定義しない。
+ - JUBATUS_DISABLE_ASSERTIONS：JUBATUS_ASSERT系列のマクロを無効化する。--enable-debugオプションが指定されなかった場合に定義される。
  -  ATOMIC_I8_SUPPORT：アトミック拡張が利用できるか
 - Jubatusビルド情報
  - JUBATUS_VERSION： バージョン番号（文字列）
@@ -161,6 +162,6 @@ coreはserverから片方（一方向）に参照されており、coreからser
 
 ## コード内でのassert使用の有無
 
-- TBD
- - configureではassertは無効化(NDEBUG)した状態でビルドされる
- - assertの利用を推奨していないが、禁止もしていない
+- [Jubatus Assert Policy](https://github.com/jubatus/jubatus/wiki/Jubatus-Assert-Policy-%28ja%29) に従う
+ - 原則として標準ライブラリの`assert`ではなく`jubatus/core/common/assert.hpp`で定義された`JUBATUS_ASSERT`系列のマクロを使う
+ - デフォルト設定では`assert`および`JUBATUS_ASSERT`は無効化(`NDEBUG`,`JUBATUS_DISABLE_ASSERTIONS`)した状態でビルドされる
