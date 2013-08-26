@@ -23,19 +23,19 @@ h3. Status of Action Items from Last Week
 
 * ライブラリの差分確認: re2 (@gintenlabo)
 * homebrew　でインストールした Jubatus とチュートリアルの関係
-** homebrew:re2 をデフォルトでインストールするように変更 (デフォルトの ./waf configure と一致させる): issue 化済み (@kmaehashi) `homebrew-jubatus#2 <https://github.com/jubatus/homebrew-jubatus/issues/3>`_
-** homebrew: インストール時のオプションを README にドキュメント化する: issue 化済み (@kmaehashi) `homebrew-jubatus#2 <https://github.com/jubatus/homebrew-jubatus/issues/2>`_
-** Jubatus 側で configure オプションに関わらず同じオプションを表示するようにする: 海野さん pull-req `jubatus#445 <https://github.com/jubatus/jubatus/pull/445>`_, 
+** homebrew:re2 をデフォルトでインストールするように変更 (デフォルトの ./waf configure と一致させる): issue 化済み (@kmaehashi) "homebrew-jubatus#2":https://github.com/jubatus/homebrew-jubatus/issues/3
+** homebrew: インストール時のオプションを README にドキュメント化する: issue 化済み (@kmaehashi) "homebrew-jubatus#2":https://github.com/jubatus/homebrew-jubatus/issues/2
+** Jubatus 側で configure オプションに関わらず同じオプションを表示するようにする: 海野さん pull-req "jubatus#445":https://github.com/jubatus/jubatus/pull/445
 
-* NN のリリース前にやるべきこと (@kmaehashi)
-** API リファレンス作成 (@hido, @beam2d): issue 化済み (@kmaehashi) `website#66 <https://github.com/jubatus/website/issues/66>`_
-** 各言語クライアントのテスト作成 (@unnonouno): 各言語リポジトリで issue 化済み (@kmaehashi)
-** テストの密度確認 (@suma)
+* NN のリリース前にやるべきこと (kmaehashi)
+** API リファレンス作成 (hido beam2d) : issue 化済み (kmaehashi) "website#66":https://github.com/jubatus/website/issues/66
+** 各言語クライアントのテスト作成 (unnonouno) : 各言語リポジトリで issue 化済み (kmaehashi)
+** テストの密度確認 (suma)
 *** 必要であればテストの追加
-** column/table のリファクタリング (@kumagi): issue 化済み (@kmaehashi) `jubatus#439 <https://github.com/jubatus/jubatus/issues/439>`_
-*** 外部 I/F への影響はない見込みなので、リリースまでに完了で良いか? (要確認: @suma)
+** column/table のリファクタリング (kumagi) : issue 化済み (kmaehashi) "jubatus#439":https://github.com/jubatus/jubatus/issues/439
+*** 外部 I/F への影響はない見込みなので、リリースまでに完了で良いか? (要確認: suma)
 
-* ML問合せの返信 (@hido)
+* ML問合せの返信 (hido)
 
 h3. Announcements
 
