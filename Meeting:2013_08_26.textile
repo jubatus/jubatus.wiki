@@ -1,0 +1,59 @@
+h2. Development Team Meeting
+
+* Date & Time: 2013-08-26 13:00-14:00 JST
+* Location: PFI Office
+* Attendees: @unnonouno, @hido, @gwtnb, @t-abe, @luomin, @kumagi, @gintenlabo, @y-oda-oni-juba, mizuno, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+* Jubatus 0.5.0: 2013-09-20(Fri)
+** Code Freeze: 2013-09-18(Wed)
+
+h3. Status of Action Items from Last Week
+
+* Pull-Request ポリシ: 権利周りについて確認 (@odasatoshi): 継続
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* 依存ライブラリが多い問題の対処検討 (oniguruma調査) (@gwtnb, @SubaruG): 継続
+* "assert ポリシー":https://gist.github.com/gintenlabo/effa71baf26cb6114e0c を Wiki に掲載 (@gintenlabo): 継続
+* クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno)
+** jubatus-perl-client にコミット権追加 (README, パッケージツール, テストコードなどをメンテしてもらう) (@unnonouno)
+** ライセンスをどうするのか確認する (@unnonouno)
+** ポリシーは Wiki に掲載する (@unnonouno)
+* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
+
+* ライブラリの差分確認: re2 (@gintenlabo)
+* homebrew　でインストールした Jubatus とチュートリアルの関係
+** homebrew:re2 をデフォルトでインストールするように変更 (デフォルトの ./waf configure と一致させる): issue 化済み (@kmaehashi) `homebrew-jubatus#2 <https://github.com/jubatus/homebrew-jubatus/issues/3>`_
+** homebrew: インストール時のオプションを README にドキュメント化する: issue 化済み (@kmaehashi) `homebrew-jubatus#2 <https://github.com/jubatus/homebrew-jubatus/issues/2>`_
+** Jubatus 側で configure オプションに関わらず同じオプションを表示するようにする: 海野さん pull-req `jubatus#445 <https://github.com/jubatus/jubatus/pull/445>`_, 
+
+* NN のリリース前にやるべきこと (@kmaehashi)
+** API リファレンス作成 (@hido, @beam2d): issue 化済み (@kmaehashi) `website#66 <https://github.com/jubatus/website/issues/66>`_
+** 各言語クライアントのテスト作成 (@unnonouno): 各言語リポジトリで issue 化済み (@kmaehashi)
+** テストの密度確認 (@suma)
+*** 必要であればテストの追加
+** column/table のリファクタリング (@kumagi): issue 化済み (@kmaehashi) `jubatus#439 <https://github.com/jubatus/jubatus/issues/439>`_
+*** 外部 I/F への影響はない見込みなので、リリースまでに完了で良いか? (要確認: @suma)
+
+* ML問合せの返信 (@hido)
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc (website #66 から)
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
+
+* 使用するライブラリの差分確認 (@kmaehashi)
+** pficommon (@gwtnb): 更新なし
+** glog (@gintenlabo): 更新なし
+** re2 (@gintenlabo)
+
+h3. Discussion
+
+* ML問合せの確認
+
+h3. Action Items
+
