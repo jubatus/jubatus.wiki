@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-08-19 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @gwtnb, @odasatoshi, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms, @kmaehashi
+* Attendees: @unnonouno, @hido, @gwtnb, @t-abe, @luomin, @kumagi, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
