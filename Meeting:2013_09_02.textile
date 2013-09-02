@@ -1,0 +1,35 @@
+h2. Development Team Meeting
+
+* Date & Time: 2013-09-02 13:00-14:00 JST
+* Location: PFI Office
+* Attendees: @unnonouno, @hido, @beam2d, @suma, @gwtnb, @t-abe, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+* Jubatus 0.5.0: 2013-09-20(Fri)
+** Code Freeze: 2013-09-18(Wed)
+
+h3. Status of Action Items from Last Week
+
+* Pull-Request ポリシ: ポリシー文書を展開する (@odasatoshi)
+* debian testing の依頼メール対応 (@unnonouno)
+* 依存ライブラリが多い問題の対処検討 (oniguruma調査) (gwtnb, SubaruG)
+* クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno)
+** jubatus-perl-client にコミット権追加 (README, パッケージツール, テストコードなどをメンテしてもらう) (@unnonouno)
+** ライセンスをどうするのか確認する (@unnonouno)
+** ポリシーは Wiki に掲載する (@unnonouno)
+* website の publish を Jenkins から行えるようにする (@kmaehashi)
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc (jubatus #378 から)
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
+
+h3. Discussion
+
+h3. Action Items
+
