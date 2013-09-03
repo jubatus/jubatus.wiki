@@ -23,3 +23,4 @@ For Developers and Contributors
     - [[Logging Policy (Japanese)|Logging-policy-(ja)]]
     - [[Coding Rules]]
     - [[Continuous Integration]]
+    - [[Jubatus Client Developer's Guide (Japanese)|Jubatus-Client-Developer's-Guide-(ja)]]
