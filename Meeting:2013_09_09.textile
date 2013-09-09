@@ -6,8 +6,8 @@ h2. Development Team Meeting
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
-* Jubatus 0.5.0: 2013-09-20(Fri)
-** Code Freeze: 2013-09-25(Wed)
+* Jubatus 0.5.0: 2013-09-25(Wed)
+** Code Freeze: 2013-09-20(Fri)
 
 h3. Status of Action Items from Last Week
 
