@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-09-09 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @hido, @beam2d, @suma, @gwtnb, @t-abe, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms, @kmaehashi
+* Attendees: @unnonouno, @hido, @beam2d, @suma, @gwtnb, @t-abe, @sawada3535, @odasatoshi,@luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -11,14 +11,14 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 
 h3. Status of Action Items from Last Week
 
-* Pull-Request ポリシ: ポリシー文書を展開する (@odasatoshi): 継続
+* Pull-Request ポリシ: ポリシー文書を展開する (@odasatoshi): "wiki":https://github.com/jubatus/jubatus/wiki/Policy%3APull-Request-%28ja%29#%E8%84%9A%E6%B3%A8
 * debian testing の依頼メール対応 (@unnonouno): 継続
 * 依存ライブラリが多い問題の対処検討 (oniguruma調査) (gwtnb, SubaruG): 継続
 * クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno): 継続
 ** jubatus-perl-client にコミット権追加 (README, パッケージツール, テストコードなどをメンテしてもらう) (@unnonouno)
 ** ライセンスをどうするのか確認する (@unnonouno)
 ** ポリシーは Wiki に掲載する (@unnonouno)
-* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
+* website の publish を Jenkins から行えるようにする (@rimms): 継続
 
 h3. Announcements
 
