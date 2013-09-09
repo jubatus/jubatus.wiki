@@ -20,7 +20,7 @@ Pull-Request の取扱いについて定める。なお、Pull-Request には Is
   - 全体の戦略/方針に照らして、必要な機能であるか
   - コミットログが適切か (issueの場合は番号が #NN 形式で入っていること) 
   - pull-request 先のブランチは適切か
-  - 第三者権利の侵害はないか
+  - 第三者権利の侵害はないか (注1)
 
 - 品質
   - ミニマムの configure オプションで、ビルドと単体テストに成功する
@@ -29,7 +29,7 @@ Pull-Request の取扱いについて定める。なお、Pull-Request には Is
   - 単体テストが含まれている (変更内容に追従している) かつ、カバレッジが十分 (試験の条件設定が妥当) であるか
   - 機械学習アルゴリズムへの修正については、一般的にベンチマークに用いられるデータセット(少なくとも1例)を用いて分散環境に適用した場合に、性能(精度)が同等または向上していることが、実験的に示されていること。
 
-- 個別観点 (注1)
+- 個別観点 (注2)
   - データ構造を追加する場合は、シリアライザ宣言に漏れがない
   - clear 系のメソッドは必要なインスタンスフィールドを全て消去している
   - driver 内で weight_manager の設定漏れがない
@@ -45,4 +45,5 @@ Pull-Request の取扱いについて定める。なお、Pull-Request には Is
 
 ## 脚注
 
-(注1) 個別観点は、各リリースで行う振り返りのプロセスから適宜抽出して追加することで、発生しがちな問題を共有して再発を防止する。cf.  [Scalaのレビュー観点](https://github.com/scala/scala/wiki/Pull-Request-Policy), [Hadoopのレビュー観点](http://wiki.apache.org/hadoop/CodeReviewChecklist)
+(注1) 第三者権利の侵害が疑われる場合、例えマージ後であっても予告なく該当部分の除外を行う可能性がある。 
+(注2) 個別観点は、各リリースで行う振り返りのプロセスから適宜抽出して追加することで、発生しがちな問題を共有して再発を防止する。cf.  [Scalaのレビュー観点](https://github.com/scala/scala/wiki/Pull-Request-Policy), [Hadoopのレビュー観点](http://wiki.apache.org/hadoop/CodeReviewChecklist)
