@@ -18,7 +18,7 @@ h3. Status of Action Items from Last Week
 ** jubatus-perl-client にコミット権追加 (README, パッケージツール, テストコードなどをメンテしてもらう) (@unnonouno)
 ** ライセンスをどうするのか確認する (@unnonouno)
 ** ポリシーは Wiki に掲載する (@unnonouno): "wiki":https://github.com/jubatus/jubatus/wiki/Jubatus-Client-Developer%27s-Guide-%28ja%29 へ掲載
-* website の publish を Jenkins から行えるようにする (@kmaehashi → @rimms): 継続
+* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
 * Website の日英翻訳漏れの棚卸 スプレッドシートを作る (@kmaehashi → @rimms): 継続
 
 h3. Announcements
@@ -42,5 +42,5 @@ h3. Action Items
 * クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno): 継続
 ** jubatus-perl-client にコミット権追加 (README, パッケージツール, テストコードなどをメンテしてもらう) (@unnonouno)
 ** ライセンスをどうするのか確認する (@unnonouno)
-* website の publish を Jenkins から行えるようにする (@rimms): 継続
+* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
 * Website の日英翻訳漏れの棚卸 スプレッドシートを作る (@rimms): 継続
