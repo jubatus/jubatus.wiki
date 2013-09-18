@@ -17,7 +17,7 @@ h3. Status of Action Items from Last Week
 ** jubatus-perl-client にコミット権追加 (README, パッケージツール, テストコードなどをメンテしてもらう) (@unnonouno): 本日議論
 ** ライセンスをどうするのか確認する (@unnonouno): 継続
 * website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
-* Website の日英翻訳漏れの棚卸 スプレッドシートを作る (@rimms): 継続
+* Website の日英翻訳漏れの棚卸 スプレッドシートを作る (@rimms): 本日議論
 
 h3. Announcements
 
@@ -38,10 +38,13 @@ h3. Discussion
 * Perl クライアント関連
 ** jenerator に commit 権が欲しい -> 当面は、jubatus/jubatus リポジトリにアクセス権を与える
 
+* Website 0.5.0 対応 + 翻訳
+** 影響調査 (各自アサインに従って実施。本日中)
+** 修正実施 (別途アサイン)
+
 h3. Action Items
 
 * debian testing の依頼メール対応 (@unnonouno): 継続
 * クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno): 継続
 ** ライセンスをどうするのか確認する (@unnonouno): 継続
 * website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
-* Website の日英翻訳漏れの棚卸 スプレッドシートを作る (@rimms): 継続
