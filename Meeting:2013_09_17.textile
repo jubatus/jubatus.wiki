@@ -31,5 +31,7 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* 新クライアントの動作検証（@unnonouno)
+** https://docs.google.com/a/preferred.jp/document/d/1Kz_qW6Lw0obJA0dK_CYjYDeJTrKG8u27MboMq8swpL0/edit
 
 h3. Action Items
