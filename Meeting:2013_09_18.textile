@@ -1,6 +1,6 @@
 h2. Development Team Meeting
 
-* Date & Time: 2013-09-17 13:00-14:00 JST
+* Date & Time: 2013-09-18 13:00-14:00 JST
 * Location: PFI Office
 * Attendees: @unnonouno, @hido, @beam2d, @suma, @gwtnb, @t-abe, @sawada3535, @odasatoshi, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms
 
@@ -31,7 +31,5 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
-* 新クライアントの動作検証（@unnonouno)
-** https://docs.google.com/a/preferred.jp/document/d/1Kz_qW6Lw0obJA0dK_CYjYDeJTrKG8u27MboMq8swpL0/edit
 
 h3. Action Items
