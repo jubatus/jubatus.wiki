@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-09-18 13:00-14:00 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @hido, @beam2d, @suma, @gwtnb, @t-abe, @sawada3535, @odasatoshi, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms
+* Attendees: @unnonouno, @beam2d, @suma, @gwtnb, @t-abe, @odasatoshi, @luomin, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -11,12 +11,11 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 
 h3. Status of Action Items from Last Week
 
-
 * debian testing の依頼メール対応 (@unnonouno): 継続
-* 依存ライブラリが多い問題の対処検討 (oniguruma調査) (gwtnb, SubaruG): 継続
+* 依存ライブラリが多い問題の対処検討 (oniguruma調査) (gwtnb, SubaruG): 本日議論
 * クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno): 継続
-** jubatus-perl-client にコミット権追加 (README, パッケージツール, テストコードなどをメンテしてもらう) (@unnonouno)
-** ライセンスをどうするのか確認する (@unnonouno)
+** jubatus-perl-client にコミット権追加 (README, パッケージツール, テストコードなどをメンテしてもらう) (@unnonouno): 本日議論
+** ライセンスをどうするのか確認する (@unnonouno): 継続
 * website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
 * Website の日英翻訳漏れの棚卸 スプレッドシートを作る (@rimms): 継続
 
@@ -31,5 +30,18 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* re2　置き換えの件
+** ライセンス(2条項BSD)　OK, Ubuntu/RHEL でバイナリパッケージあり
+** デフォルトは oniguruma に移行し、計算量上限の制約が欲しい場合は --enable-re2 を付けて利用できるようにする
+** Issue #361 で継続議論
+
+* Perl クライアント関連
+** jenerator に commit 権が欲しい -> 当面は、jubatus/jubatus リポジトリにアクセス権を与える
 
 h3. Action Items
+
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* クライアント言語追加に必要な要件整理、Perl クライアントマージ対応 (@unnonouno): 継続
+** ライセンスをどうするのか確認する (@unnonouno): 継続
+* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
+* Website の日英翻訳漏れの棚卸 スプレッドシートを作る (@rimms): 継続
