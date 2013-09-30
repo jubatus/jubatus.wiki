@@ -1,6 +1,6 @@
 h2. Development Team Meeting
 
-* Date & Time: 2013-09-30 13:00-15:00 JST
+* Date & Time: 2013-09-30 13:00-14:30 JST
 * Location: PFI Office
 * Attendees: @unnonouno, @beam2d, @suma, @gwtnb, @t-abe, @odasatoshi, @luomin, @kumagi, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms
 
@@ -23,7 +23,11 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
-* 0.5.0 に向けた進捗確認
+* 0.5.0 に向けた進捗確認(kmaehashi)
 * クライアントの例外クラスの構造をどうするか(unno)
+** [結論] InterfaceMismatch 例外をベースクラスとして用意する
 
 h3. Action Items
+
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
