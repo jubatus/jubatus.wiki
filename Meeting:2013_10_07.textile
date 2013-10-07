@@ -1,9 +1,8 @@
-
 h2. Development Team Meeting
 
 * Date & Time: 2013-10-07 13:00-14:30 JST
 * Location: PFI Office
-* Attendees: @unnonouno, @beam2d, @suma, @gwtnb, @t-abe, @odasatoshi, @luomin, @kumagi, @gintenlabo, @y-oda-oni-juba, mizuno, @rimms
+* Attendees: @unnonouno, @beam2d, @suma, @gwtnb, @t-abe, @odasatoshi, @luomin, @kumagi, udagawa, toura, @gintenlabo, mizuno, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -25,8 +24,10 @@ h3. Discussion
 
 * 0.5.0 に向けた進捗確認(kmaehashi)
 * jubatusへ移行したpficommonの移植をいつ実行するか (suma)
+** [結論] pficommon 自体のマージはすぐに実施する。既存コード内の移行は、全ブランチのマージ後に、別途スケジュール。
 * 鬼車移行にあたって、re2_splitter(プラグイン)使用有無の確認がしたい (suma)
 ** exampleとtutorialではre2_splitterの利用はなかった。websiteには説明の記載あり。鬼車版のsplitterプラグインを実装する必要があるか確認したい。
+** [結論] 鬼車版のsplitterプラグインも実装する。
 
 h3. Action Items
 
