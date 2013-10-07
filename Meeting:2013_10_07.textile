@@ -29,6 +29,12 @@ h3. Discussion
 ** exampleとtutorialではre2_splitterの利用はなかった。websiteには説明の記載あり。鬼車版のsplitterプラグインを実装する必要があるか確認したい。
 ** [結論] 鬼車版のsplitterプラグインも実装する。
 
+* 0.5.0 に向けたブランチ方針 (kmaehashi)
+** 案1) 現在の develop を基点に、0.5.0-alpha branch を作る
+*** 懸念: developブランチに破壊的変更(keeper -> proxy など)が既に取り込まれている
+** 案2) 0.5.0 までは develop で開発を進める
+** [結論] 案2) とする。Jenkins の通知(Twitter)は落ち着くまで、一旦停止
+
 h3. Action Items
 
 * debian testing の依頼メール対応 (@unnonouno): 継続
