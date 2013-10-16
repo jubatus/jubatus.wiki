@@ -1,0 +1,27 @@
+h2. Development Team Meeting
+
+* Date & Time: 2013-10-16 10:15-
+* Location: Online
+* Attendees: @unnonouno, @beam2d, @suma, @gwtnb, @t-abe, @odasatoshi, @luomin, @kumagi, udagawa, toura, @gintenlabo, mizuno, @rimms, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+h3. Status of Action Items from Last Week
+
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
+
+h3. Discussion
+
+
+h3. Action Items
+
