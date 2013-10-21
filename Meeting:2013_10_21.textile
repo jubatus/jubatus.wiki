@@ -24,6 +24,8 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* #494 (onigurumaベースのプラグイン): プラグインにするか、内蔵にするかの基準を決める必要がある
+** 来週議論できるように、利点/欠点をまとめる (@suma)
 
 h3. Action Items
 
