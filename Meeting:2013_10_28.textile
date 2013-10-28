@@ -8,6 +8,10 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 
 * 0.5.0 に向けた各自タスクの進捗確認
 
+* スケジュール
+** 11/11(月) 終業時点: コードフリーズ
+** 11/15(金) 0.5.0 リリース
+
 h3. Status of Action Items from Last Week
 
 * debian testing の依頼メール対応 (@unnonouno): 継続
@@ -24,8 +28,22 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* プラグインに関する議論 (#471)
+** [結論] できる限りビルトインで提供するが、以下の場合はプラグイン化する
+*** プラグインのためだけに依存関係が発生する場合 (mecab 等)
+*** Experimental な実装の場合
+*** ライセンスの制約上、ビルトインにできない場合
+** 上記を Wiki にまとめる (@suma)
+
+* CI環境整備
+** jubatus-python-skeleton: @kmaehashi
+** jubatus-ruby-skeleton: udagawa or tora
+
+* 次回ミーティング
+** 11/6(水) 10:00-
 
 h3. Action Items
 
+* プラグインのポリシーを Wiki にまとめる (@suma)
 * debian testing の依頼メール対応 (@unnonouno): 継続
 * website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
