@@ -14,7 +14,7 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 
 h3. Status of Action Items from Last Week
 
-* プラグインのポリシーを Wiki にまとめる (@suma)
+* プラグインのポリシーを Wiki にまとめる (@suma): 完了 "Developer's Guide":https://github.com/jubatus/jubatus/wiki/Jubatus-Developer%27s-Guide-%28ja%29
 * debian testing の依頼メール対応 (@unnonouno): 継続
 * website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
 
