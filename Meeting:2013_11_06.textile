@@ -29,6 +29,16 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* Eigen の取扱い (https://gist.github.com/beam2d/7227556)
+** ライセンス上、3.1.1 以降を使用する。EIGEN_MPL2_ONLY して LGPLv3 コードはビルド対象外とする。MPL のライセンス文などは要追加
+** 組み込み方法
+*** jubatus/core/third_party ディレクトリを作成してその下に埋め込む
+*** インターネット接続できない環境でもビルドしたいため、自動ダウンロードは行わない
+** Jubatus(Core) の利用者が、独自にインストールした Eigen を同時に併用(リンク)できない制約が発生する
+*** 現時点でこのような使い方をするユーザは限定的のため、注意書きに留める
+
+* Clustering 内の型の名前付け、インクルードガードの名前付け
+** TODO リストを作成する
 
 h3. Action Items
 
