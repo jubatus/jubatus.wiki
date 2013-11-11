@@ -1,5 +1,7 @@
 # 学習モデルの Save と Load について
 
+このページでは、 Jubatus 0.5 以降における学習モデルの Save および Load に関して記述します。
+
 ## SaveData Format
 
 Save により出力される情報は、大きく `header` と `system_data_container` と `user_data_container` の 3のブロックに分けられています。
