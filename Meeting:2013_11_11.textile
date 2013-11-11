@@ -22,12 +22,21 @@ h3. Announcements
 h3. Issues & Pull-Requests
 
 * 毎週の棚卸し
-** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc (jubatus #389~)
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
 h3. Discussion
 
-* Clustering 内の型の名前付け、インクルードガードの名前付け (@kumagi)
+* インクルードガードの名前付けルール (@kumagi)
+** [結論] 現行の Google コード規約通りとする
+*** 自動的に全部リネームするスクリプトを tools/ 以下に追加 (@kumagi)
+*** "/" と "_" の違いが失われる問題は、衝突を CI で自動的に検出する (@kmaehashi)
+
+* jubatus-service-skeleton の IDL にバージョンを振るか? (@unnonouno)
+** [結論] バージョンは降らない (サンプルのため、シンプルに保つことを優先する)
 
 h3. Action Items
+
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* website の publish を Jenkins から行えるようにする (@kmaehashi): 継続
