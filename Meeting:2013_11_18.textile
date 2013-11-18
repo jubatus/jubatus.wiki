@@ -26,6 +26,12 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* pficommon と Jubatus を同時に include するとマクロ名が重複する問題
+** [結論] Jubatus側のマクロ名の prefix を JUBA_ に変更する (@unnonouno)
+
+* Jubatus と、Jubatus 内蔵 Eigen と異なるバージョンの Eigen を同時にリンクすると問題になる(可能性がある)
+** [結論] Eigen を無効にしてビルドするオプションを有効にする。Jubatus から Eigen ヘッダの公開は行わない (@beam2d)
+
 h3. Action Items
 
 * debian testing の依頼メール対応 (@unnonouno): 継続
