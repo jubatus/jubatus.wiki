@@ -1,22 +1,66 @@
+Release 0.5.0 - 2013/11/22
+--------------------------
+
+* New machine learning service
+    * Distributed Nearest Neighbor (jubanearest_neighbor)
+    * Distributed Clustering (jubaclustering)
+
+* New Features
+    * Load model data on server startup ([#222](https://github.com/jubatus/jubatus/issues/222), [#65](https://github.com/jubatus/jubatus/issues/65))
+    * Binary feature in datum ([#137](https://github.com/jubatus/jubatus/issues/137), [#473](https://github.com/jubatus/jubatus/issues/473))
+    * Provide jubadump command ([#178](https://github.com/jubatus/jubatus/issues/178))
+
+      * https://github.com/jubatus/jubadump
+
+* Backward Incompatible Changes
+    * New model data format ([#400](https://github.com/jubatus/jubatus/issues/400), [#475](https://github.com/jubatus/jubatus/issues/475))
+    * Rename jubakeeper to jubaproxy ([#260](https://github.com/jubatus/jubatus/issues/260), [#451](https://github.com/jubatus/jubatus/issues/451))
+    * Unify config parameter name to "hash_num", old names were bit_num, bitnum and lsh_num ([#446](https://github.com/jubatus/jubatus/issues/446), [#454](https://github.com/jubatus/jubatus/issues/454))
+    * New client interface
+
+* Improvements
+    * Replace re2 with oniguruma regular expression library ([#361](https://github.com/jubatus/jubatus/issues/361), [#465](https://github.com/jubatus/jubatus/issues/465), [#471](https://github.com/jubatus/jubatus/issues/471), [#494](https://github.com/jubatus/jubatus/issues/494))
+    * Remove pficommon dependency ([#467](https://github.com/jubatus/jubatus/issues/467))
+    * Activate options for distributed mode in standalone mode ([#445](https://github.com/jubatus/jubatus/issues/445))
+    * Report redundant configuration as error ([#484](https://github.com/jubatus/jubatus/issues/484), [#489](https://github.com/jubatus/jubatus/issues/489))
+    * Optional configuration ([#134](https://github.com/jubatus/jubatus/issues/134), [#491](https://github.com/jubatus/jubatus/issues/491))
+    * Action that actor node is deleted from zookeeper should means server shutdown ([#492](https://github.com/jubatus/jubatus/issues/492), [#499](https://github.com/jubatus/jubatus/issues/499))
+    * Show cause of error when MIX is failed ([#478](https://github.com/jubatus/jubatus/issues/478))
+    * Stop loading invalid model file ([#468](https://github.com/jubatus/jubatus/issues/468))
+    * Output logs that server was stopped by signal ([#505](https://github.com/jubatus/jubatus/issues/505), [#515](https://github.com/jubatus/jubatus/issues/515))
+    * Jubatus servers should be terminated gracefully when ZK session expired ([#504](https://github.com/jubatus/jubatus/issues/504), [#519](https://github.com/jubatus/jubatus/issues/519))
+    * Do not install proxy related headers when disabled zookeeper built ([#517](https://github.com/jubatus/jubatus/issues/517), [#526](https://github.com/jubatus/jubatus/issues/526))
+    * jenerator ([#174](https://github.com/jubatus/jubatus/issues/174), [#205](https://github.com/jubatus/jubatus/issues/205), [#306](https://github.com/jubatus/jubatus/issues/306), [#357](https://github.com/jubatus/jubatus/issues/357), [#359](https://github.com/jubatus/jubatus/issues/359), [#378](https://github.com/jubatus/jubatus/issues/378), [#399](https://github.com/jubatus/jubatus/issues/399), [#402](https://github.com/jubatus/jubatus/issues/402), [#431](https://github.com/jubatus/jubatus/issues/431), [#432](https://github.com/jubatus/jubatus/issues/432), [#434](https://github.com/jubatus/jubatus/issues/434), [#453](https://github.com/jubatus/jubatus/issues/453), [#456](https://github.com/jubatus/jubatus/issues/456), [#466](https://github.com/jubatus/jubatus/issues/466), [#501](https://github.com/jubatus/jubatus/issues/501))
+    * [#412](https://github.com/jubatus/jubatus/issues/412), [#450](https://github.com/jubatus/jubatus/issues/450), [#447](https://github.com/jubatus/jubatus/issues/447), [#438](https://github.com/jubatus/jubatus/issues/438), [#426](https://github.com/jubatus/jubatus/issues/426)
+
+* Bugfix
+    * Make complete_row not weight similarities ([#413](https://github.com/jubatus/jubatus/issues/413), [#452](https://github.com/jubatus/jubatus/issues/452))
+    * Fix corrupted DLOG output in zk::remove ([#423](https://github.com/jubatus/jubatus/issues/423), [#424](https://github.com/jubatus/jubatus/issues/424))
+    * C++ client round down the timeout ([#269](https://github.com/jubatus/jubatus/issues/269))
+    * Fix invalid use of iterator in inverted_index_storage ([#498](https://github.com/jubatus/jubatus/issues/498))
+    * Check if a plugin dose not return null ([#44](https://github.com/jubatus/jubatus/issues/44)
+
+
 Release 0.4.5 - 2013/07/22
 --------------------------
 
 * Improvements
-    * Add options to specify ZooKeeper/Interconnect timeout to server/keeper ([#344](https://githu                    b.com/jubatus/jubatus/issues/344))
-    * Test failure on 32bit ubuntu ([#349](https://github.com/jubatus/jubatus/issues/349), [#396](                    https://github.com/jubatus/jubatus/issues/396))
-    * Fix jenerate install path ([#355](https://github.com/jubatus/jubatus/issues/355), [#404](htt                    ps://github.com/jubatus/jubatus/issues/404))
-    * Change error message when mecab.h is not found ([#408](https://github.com/jubatus/jubatus/is                    sues/408))
-    * Fix include file ([#169](https://github.com/jubatus/jubatus/issues/169), [#410](https://gith                    ub.com/jubatus/jubatus/issues/410))
+    * Add options to specify ZooKeeper/Interconnect timeout to server/keeper ([#344](https://github.com/jubatus/jubatus/issues/344))
+    * Test failure on 32bit ubuntu ([#349](https://github.com/jubatus/jubatus/issues/349), [#396](https://github.com/jubatus/jubatus/issues/396))
+    * Fix jenerate install path ([#355](https://github.com/jubatus/jubatus/issues/355), [#404](https://github.com/jubatus/jubatus/issues/404))
+    * Change error message when mecab.h is not found ([#408](https://github.com/jubatus/jubatus/issues/408))
+    * Fix include file ([#169](https://github.com/jubatus/jubatus/issues/169), [#410](https://github.com/jubatus/jubatus/issues/410))
     * [#416](https://github.com/jubatus/jubatus/issues/416)
 
 * Bugfix
-    * Implement graceful exit  ([#317](https://github.com/jubatus/jubatus/issues/317), [#411](http                    s://github.com/jubatus/jubatus/issues/411), [#419](https://github.com/jubatus/jubatus/issues/419))
-    * Fix mix interval_{sec,count} added by 1 ([#340](https://github.com/jubatus/jubatus/issues/34                    0))
-    * Fix get_status returns uninitialized values issue ([#377](https://github.com/jubatus/jubatus                    /issues/377), [#406](https://github.com/jubatus/jubatus/issues/406))
-    * Generate random vectors in make_random. fixes ([#398](https://github.com/jubatus/jubatus/iss                    ues/398), [#401](https://github.com/jubatus/jubatus/issues/401))
-    * Fix insufficient -l flags in jubatus.pc ([#403](https://github.com/jubatus/jubatus/issues/40                    3))
-    * Fix linear_mixer.ticktime returns not integer  ([#418](https://github.com/jubatus/jubatus/is                    sues/418))
+    * Implement graceful exit  ([#317](https://github.com/jubatus/jubatus/issues/317), [#411](https://github.com/jubatus/jubatus/issues/411), [#419](https://github.com/jubatus/jubatus/issues/419))
+    * Fix mix interval_{sec,count} added by 1 ([#340](https://github.com/jubatus/jubatus/issues/340))
+    * Fix get_status returns uninitialized values issue ([#377](https://github.com/jubatus/jubatus/issues/377), [#406](https://github.com/jubatus/jubatus/issues/406))
+    * Generate random vectors in make_random. fixes ([#398](https://github.com/jubatus/jubatus/issues/398), [#401](https://github.com/jubatus/jubatus/issues/401))
+    * Fix insufficient -l flags in jubatus.pc ([#403](https://github.com/jubatus/jubatus/issues/403))
+    * Fix linear_mixer.ticktime returns not integer  ([#418](https://github.com/jubatus/jubatus/issues/418))
     * [#394](https://github.com/jubatus/jubatus/issues/394)
+
 
 Release 0.4.4 - 2013/06/21
 --------------------------
