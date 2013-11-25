@@ -6,7 +6,6 @@ h2. Development Team Meeting
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
-
 h3. Status of Action Items from Last Week
 
 * debian testing の依頼メール対応 (@unnonouno): 継続
@@ -23,7 +22,28 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* リリース後の振り返り
+** P21: yum リポジトリのキャッシュクリアをしておらずインストールの確認ができなかった
+*** yum clean をリリース手順に追加する (@suma)
+** P22: Java クライアントのリリースが煩雑
+*** 方式を検討 (@rimms)
+** P23, P26: CI のないリポジトリの 0.5.0 対応漏れに気付かなかった
+*** CI に登録する (@kmaehashi)
+** P24: モデルフォーマットの実装不備に気付かなかった
+*** モデルフォーマットに対する退行試験を用意
+** P25: メジャーリリース直前のマージのコストが大きい
+*** ブランチ戦略を見直し (以下で議論)
+
+* ブランチ戦略の見直し
+** 問題
+*** メジャーリリースとマイナーリリースを同じブランチ(develop)で開発しているため、メジャーリリース向けの変更の着手開始が最後のマイナーリリース完了後になってしまう。
+** 見直し結果
+*** master, develop (次期マイナーリリース開発), 0.6.0 (次期メジャーリリース開発) の 3 ブランチを使用
+*** バグ修正等、現行版/次メジャー版の双方に影響のある修正は、develop に Pull-Req する (0.6.0 内でバグの修正は行わない)
+*** develop から 0.6.0 ブランチへのマージは定期的に(0.5.x リリースよりも短い間隔で)行う
+** 上記でポリシードキュメントをアップデート (@TkrUdagawa, @torash)
 
 h3. Action Items
 
 * debian testing の依頼メール対応 (@unnonouno): 継続
+* ブランチ戦略の見直しをポリシードキュメントに反映 (@TkrUdagawa, @torash)
