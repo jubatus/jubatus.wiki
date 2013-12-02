@@ -2,14 +2,14 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-12-02 13:00-15:00
 * Location: PFI Office
-* Attendees: @unnonouno, @hido, @suma, @gwtnb, @odasatoshi, @kumagi, @TkrUdagawa, @torash, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
+* Attendees: @unnonouno, @suma, @gwtnb, @odasatoshi, @kumagi, @TkrUdagawa, @torash, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
 h3. Status of Action Items from Last Week
 
 * debian testing の依頼メール対応 (@unnonouno): 継続
-* ブランチ戦略の見直しをポリシードキュメントに反映 (@TkrUdagawa, @torash)
+* ブランチ戦略の見直しをポリシードキュメントに反映 (@torash): 
 
 h3. Announcements
 
@@ -25,6 +25,10 @@ h3. Discussion
 * ブランチ戦略見直し
 ** 運用方針文書の確認
 ** 運用フロー (誰が、どの間隔で、マージを行うか。コンフリクトがあった場合のレビュー要否)
+** [結論] まずは試験的に以下のルールで進める:
+*** develop へのマージと同時に(同じ人が)次メジャーブランチにもマージする (レビュー不要)
+*** 1 週間以内に追いつけなかった場合は、次メジャー版の開発リソースをマージに回す (レビュー要)
+
 * 0.5.1, 0.6.0 に向けた課題設定
 
 * 運用性改善: エラー処理の整理 (@kmaehashi)
@@ -34,4 +38,4 @@ h3. Discussion
 h3. Action Items
 
 * debian testing の依頼メール対応 (@unnonouno): 継続
-* ブランチ戦略の見直しをポリシードキュメントに反映 (@TkrUdagawa, @torash)
+* ブランチ戦略の見直しをポリシードキュメントに反映 (@TkrUdagawa, @torash): 継続
