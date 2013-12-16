@@ -1,0 +1,33 @@
+h2. Development Team Meeting
+
+* Date & Time: 2013-12-16 13:00-15:00
+* Location: PFI Office
+* Attendees: @unnonouno, @suma, @beam2d, @t-abe, @gwtnb, @odasatoshi, @kumagi, @torash, @TkrUdagawa, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+h3. Status of Action Items from Last Week
+
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* ブランチ戦略の見直しをポリシードキュメントに反映 (@torash): 継続
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
+
+h3. Discussion
+
+* 0.6.0 に向けた課題
+* 0.5.1 リリース時期
+
+* 運用性改善: エラー処理の整理 (@kmaehashi, @rimms)
+
+h3. Action Items
+
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* ブランチ戦略の見直しをポリシードキュメントに反映 (@torash): 継続
