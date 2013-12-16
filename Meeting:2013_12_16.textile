@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2013-12-16 13:00-15:00
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @beam2d, @t-abe, @gwtnb, @odasatoshi, @kumagi, @torash, @TkrUdagawa, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
+* Attendees: @unnonouno, @sla, @suma, @beam2d, @t-abe, @gwtnb, @odasatoshi, @torash, @TkrUdagawa, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -22,10 +22,16 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
-* 0.6.0 に向けた課題
+* 0.6.0 に向けた課題整理
+** メリット/デメリットを整理する
+
 * 0.5.1 リリース時期
+** 1/23(木) 0.5.1 コードフリーズ
+** 1/27(月) 0.5.1 リリース
 
 * 運用性改善: エラー処理の整理 (@kmaehashi, @rimms)
+** RPC 引数について、仕様整理完了
+** エラーの返却方法 ("#570":https://github.com/jubatus/jubatus/issues/570) が決着次第、実装への反映を進める
 
 h3. Action Items
 
