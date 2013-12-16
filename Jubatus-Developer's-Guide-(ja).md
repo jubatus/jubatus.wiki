@@ -165,7 +165,7 @@ coreはserverから片方（一方向）に参照されており、coreからser
 
 - 機能テスト
  - 単体テスト：gtestを単体テストに使用し、waf --check (--checkone=classifier_test)などで実行できる
- - **(TBD)** 結合テスト：一部gtestの単体テストと同梱されている。サーバとクライアント間の存在しない。
+ - **(TBD)** 結合テスト：C++クライアントのテストは[gtest](https://github.com/jubatus/jubatus/blob/1faa55502fffabd6897ec38bf7917038b7ae93ad/client_test/README.md)で書かれている。テスト全般は[jubatest](https://github.com/kmaehashi/jubatest)の利用推進を予定(2013-12-16)。
 - 非機能テスト
  - TBD
 
