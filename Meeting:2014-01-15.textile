@@ -1,0 +1,43 @@
+h2. Development Team Meeting
+
+* Date & Time: 2014-01-06 13:00-15:00
+* Location: PFI Office
+* Attendees: @unnonouno, @sla, @suma, @beam2d, @t-abe, @gwtnb, @odasatoshi, @torash, @TkrUdagawa, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+* 0.5.1
+** 1/23(木) 0.5.1 コードフリーズ
+** 1/27(月) 0.5.1 リリース
+
+h3. Status of Action Items from Last Week
+
+* debian testing の依頼メール対応 (@unnonouno): 継続
+* ブランチ戦略の見直しをポリシードキュメントに反映 (@torash): 継続
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
+
+h3. Discussion
+
+* 0.6.0 に向けた課題整理
+
+* 運用性改善: エラー処理の整理 (@kmaehashi, @rimms)
+
+* Jubatusモデル更新(MIX)のドキュメント化 "#590":https://github.com/jubatus/jubatus/pull/590 , "kumagi/8000306":https://gist.github.com/kumagi/8000306 (@suma)
+** 課題：実装（振る舞い）レベルでMIXが何を実現でき、何を保証しているのか・していないのか文書化・定義できていない。上のgistを元に、振る舞いや定義できていることできていないことを文書化したい。また、今後の開発のためにも何が未定義・未実装なのかも洗い出しておきたい。（いずれもユーザ/開発者向けの情報となる）
+*** 書く場所（案）： website, wiki, その他(下書き段階ならgist, google docsなど)
+*** 文書の作り方（案）：1,2名専任を決める。うち1名はMIXに詳しい者が1名いたほうが良い。
+*** スケジュール（案）：0.5.xリリース時期もしくは、その中間。進捗報告は0.6の議題といっしょに行う
+** 結論: （議論後に書く）
+
+h3. Action Items
+
+* debian testing の依頼メール対応 (@unnonouno)
+* ブランチ戦略の見直しをポリシードキュメントに反映 (@torash)
