@@ -14,8 +14,8 @@ h3. Status of Action Items from Last Week
 
 * debian testing の依頼メール対応 (@unnonouno): 継続
 * ブランチ戦略の見直しをポリシードキュメントに反映 (@torash): 下記に反映完了。次週までに各自確認
-** https://github.com/jubatus/jubatus/wiki/Policy%3AGeneral-%28ja%29
-** https://github.com/jubatus/jubatus/wiki/Policy%3APull-Request-%28ja%29
+** "一般ポリシー":https://github.com/jubatus/jubatus/wiki/Policy%3AGeneral-%28ja%29
+** "Pull-Requestポリシー":https://github.com/jubatus/jubatus/wiki/Policy%3APull-Request-%28ja%29
 
 h3. Announcements
 
