@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2014-01-20 10:00-12:00
 * Location: PFI Office
-* Attendees: @unnonouno, @sla, @suma, @beam2d, @t-abe, @gwtnb, @odasatoshi, @kumagi, @torash, @TkrUdagawa, @gintenlabo, @rimms
+* Attendees: @unnonouno, @sla, @suma, @beam2d, @t-abe, @gwtnb, @odasatoshi, @kumagi, @TkrUdagawa, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -13,8 +13,10 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 h3. Status of Action Items from Last Week
 
 * debian testing の依頼メール対応 (@unnonouno)
+** 懸念事項であった re2 の排除は 0.5.0 で完了
+** 0.6.0 を完了マイルストンとして、パッケージ作成ドキュメントの読解を進める (@unnonouno)
 * ブランチ戦略の見直しをポリシードキュメントに反映 (@torash) 
-* 0.6.0 に向けたマイルストン確認
+* 0.6.0 に向けたマイルストン確認 (各自)
 
 h3. Announcements
 
@@ -28,7 +30,9 @@ h3. Issues & Pull-Requests
 h3. Discussion
 
 * 0.6.0 に向けた課題整理
-* 運用性改善: エラー処理の整理 (@rimms)
 
 h3. Action Items
 
+* [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
+* [0.6.0] マイルストン確認
+* ブランチ戦略のコメント (ブランチ名) をポリシードキュメントに反映 (@torash) 
