@@ -29,6 +29,14 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* メジャーアップデート向けブランチの運用
+** 運用開始前に、GHE でリハーサル (運用イメージの意識合わせ) を行う
+
+* msgpack-rpc-ruby の Ruby 2.0 対応
+** 対応コスト: 依存ライブラリのバージョンアップをすればよいだけ? (要調査)
+** Jubatus チームでコントリビュートする方向 (fork はしない)
+** コミット権取得など、依頼 (@suma)
+
 * 0.6.0 に向けた課題整理
 
 h3. Action Items
@@ -36,3 +44,4 @@ h3. Action Items
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
 * [0.6.0] マイルストン確認
 * ブランチ戦略のコメント (ブランチ名) をポリシードキュメントに反映 (@torash) 
+* msgpack-rpc-ruby へのコントリビュート調整 (@suma)
