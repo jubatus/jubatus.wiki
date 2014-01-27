@@ -2,11 +2,11 @@ h2. Development Team Meeting
 
 * Date & Time: 2014-01-27 13:00-15:00
 * Location: PFI Office
-* Attendees: @unnonouno, @sla, @suma, @beam2d, @t-abe, @gwtnb, @odasatoshi, @kumagi, @TkrUdagawa, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
+* Attendees: @unnonouno, @sla, @suma, @beam2d, @gwtnb, @odasatoshi, @kumagi, @TkrUdagawa, @torash, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
-* 0.5.1
+* 0.5.1: 本日リリース
 ** 1/23(木) 0.5.1 コードフリーズ
 ** 1/27(月) 0.5.1 リリース
 
@@ -14,7 +14,7 @@ h3. Status of Action Items from Last Week
 
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
 * [0.6.0] マイルストン確認
-* ブランチ戦略のコメント (ブランチ名) をポリシードキュメントに反映 (@torash) 
+* ブランチ戦略のコメント (ブランチ名) をポリシードキュメントに反映 (@torash)
 * msgpack-rpc-ruby へのコントリビュート調整 (@suma)
 
 h3. Announcements
@@ -28,8 +28,20 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* ブランチ戦略のコメント (ブランチ名) をポリシードキュメントに反映 (@torash)
+** ブランチ名に v をプレフィックスする
+
+* msgpack-rpc-ruby へのコントリビュート調整 (@suma)
+** 権限を貰って、Ruby 2.0 対応版 の msgpack-rpc をリリースした
+** Jubatus 本体の Ruby 2.0 対応の進め方は要検討 (CIに追加?)
+
 * 0.6.0 に向けた課題整理
+
 * 異常系処理の改善 (@rimms, @kmaehashi)
+
+* Jubatus Perl クライアントのコントリビュートについて
+** jubatus, jubatus-perl-client のコミット権を付与 -> OK
 
 h3. Action Items
 
+* [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
