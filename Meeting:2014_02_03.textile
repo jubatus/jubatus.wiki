@@ -1,8 +1,9 @@
+
 h2. Development Team Meeting
 
 * Date & Time: 2014-02-03 13:00-15:00
 * Location: PFI Office
-* Attendees: @unnonouno, @sla, @suma, @beam2d, @gwtnb, @odasatoshi, @kumagi, @TkrUdagawa, @torash, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
+* Attendees: @unnonouno, @sla, @suma, @beam2d, @gwtnb, @t-abe, @kumagi, @gintenlabo, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -25,7 +26,9 @@ h3. Discussion
 
 * 0.5.2 リリース計画
 ** リリース後 Issue　棚卸
-** マイルストン
+** リリース時期
+*** コードフリーズ: 2/20(木)
+*** リリース: 2/24(月)
 
 * 0.6.0 に向けた課題整理
 
