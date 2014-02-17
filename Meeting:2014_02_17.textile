@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2014-02-17 13:00-15:00
 * Location: PFI Office
-* Attendees: @unnonouno, @sla, @suma, @beam2d, @gwtnb, @odasatoshi, @kumagi, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
+* Attendees: @unnonouno, @suma, @gwtnb, @odasatoshi, @kumagi, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -25,11 +25,15 @@ h3. Issues & Pull-Requests
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
-
 h3. Discussion
 
 * 0.6.0 に向けた課題整理
 
+* 運用改善 (@rimms)
+** 設定値の与える影響について Docs へ整理する
+** ディスクフル時のチェック漏れを issue 化予定
+
 h3. Action Items
 
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
+* 運用改善: 設定値の与える影響について Docs へ整理 (@unnonouno, @hido, @beam2d, @rimms, @kmaehashi)
