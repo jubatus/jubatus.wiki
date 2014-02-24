@@ -1,0 +1,45 @@
+We are testing Jubatus under the following version of libraries.
+
+.. _msgpack: http://msgpack.org/
+.. _jubatus-mpio: https://github.com/jubatus/jubatus-mpio
+.. _jubatus-msgpack-rpc: https://github.com/jubatus/jubatus-msgpack-rpc
+.. _pficommon: https://github.com/pfi/pficommon
+.. _glog: http://code.google.com/p/google-glog/
+.. _oniguruma: http://www.geocities.jp/kosako3/oniguruma/index.html
+.. _re2: http://code.google.com/p/re2/
+.. _mecab: http://code.google.com/p/mecab/
+.. _ux-trie: http://code.google.com/p/ux-trie/
+.. _ZooKeeper: http://zookeeper.apache.org/
+
+.. _commit-d44b82: https://github.com/pfi/pficommon/commit/d44b82d315ecde6a713b801e81b1d7ad603539ec
+.. _commit-97700c: https://github.com/pfi/pficommon/commit/97700c8a4cbf506398dd9c8e6c270fe4c1055427
+.. _commit-473401: https://github.com/pfi/pficommon/commit/4734013fa1f997a72ff7f4673baf8dcc26f82d83
+.. _commit-4e34ef: https://github.com/pfi/pficommon/commit/4e34ef44b61b40a1eab37879487f9145549b7b10
+.. _commit-8fde51: https://github.com/pfi/pficommon/commit/8fde51454af897cc971bab9033e217ff83b12f78
+
++---------+----------+---------------+----------------------+---------+--------------+----------+----------+----------+------------+--------------------------+
+| Jubatus | msgpack_ | jubatus-mpio_ | jubatus-msgpack-rpc_ |  glog_  |  oniguruma_  |   re2_   |  mecab_  | ux-trie_ | ZooKeeper_ |        pficommon_        |
++=========+==========+===============+======================+=========+==============+==========+==========+==========+============+==========================+
+| develop | 0.5.7    | 0.4.2         | 0.4.2                | 0.3.3   | 5.9.5        | 20130115 | 0.996    | 0.1.9    | 3.4.5      | \-                       |
++---------+          +               +                      +         +              +          +          +          +            +                          +
+| 0.5.2   |          |               |                      |         |              |          |          |          |            |                          |
++---------+          +               +                      +         +              +          +          +          +            +                          +
+| 0.5.1   |          |               |                      |         |              |          |          |          |            |                          |
++---------+          +               +                      +         +              +          +          +          +            +                          +
+| 0.5.0   |          |               |                      |         |              |          |          |          |            |                          |
++---------+          +               +                      +         +--------------+          +          +          +            +--------------------------+
+| 0.4.5   |          |               |                      |         | \-           |          |          |          |            | 1.3.1 (commit-d44b82_)   |
++---------+          +               +                      +         +              +          +          +          +            +--------------------------+
+| 0.4.4   |          |               |                      |         |              |          |          |          |            | 1.3.1 (commit-97700c_)   |
++---------+          +               +----------------------+         +              +          +          +          +            +--------------------------+
+| 0.4.3   |          |               | 0.4.1                |         |              |          |          |          |            | 1.3.1 (commit-473401_)   |
++---------+          +---------------+                      +         +              +          +          +          +            +--------------------------+
+| 0.4.2   |          | 0.4.1         |                      |         |              |          |          |          |            | 1.3.1 (commit-4e34ef_)   |
++---------+          +               +----------------------+---------+              +----------+----------+          +------------+--------------------------+
+| 0.4.1   |          |               | 0.4.0-p1             | 0.3.2   |              | 20121029 | 0.99     |          | 3.4.3      | 1.3.1 (commit-8fde51_)   |
++---------+          +---------------+----------------------+         +              +          +          +          +            +                          +
+| 0.4.0   |          | 0.4.0         | 0.4.0                |         |              |          |          |          |            |                          |
++---------+----------+---------------+----------------------+---------+--------------+----------+----------+----------+------------+--------------------------+
+
+`develop` means the version currently under development.
+Though we are choosing which library versions to use for the next version of Jubatus each time after we release the new version, they are subject to change without prior notice.
