@@ -1,6 +1,6 @@
 h2. Development Team Meeting
 
-* Date & Time: 2014-02-17 13:00-15:00
+* Date & Time: 2014-02-24 13:00-15:00
 * Location: PFI Office
 * Attendees: @unnonouno, @suma, @gwtnb, @odasatoshi, @kumagi, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
 
@@ -13,8 +13,7 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 h3. Status of Action Items from Last Week
 
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
-* クラスタ名のインスタンス生成後の動的変更 (https://github.com/jubatus/jubatus-java-client/issues/20)
-** @y-oda-oni-juba が検証
+* 運用改善: 設定値の与える影響について Docs へ整理 (@unnonouno, @hido, @beam2d, @rimms, @kmaehashi)
 
 h3. Announcements
 
@@ -28,10 +27,6 @@ h3. Issues & Pull-Requests
 h3. Discussion
 
 * 0.6.0 に向けた課題整理
-
-* 運用改善 (@rimms)
-** 設定値の与える影響について Docs へ整理する
-** ディスクフル時のチェック漏れを issue 化予定
 
 h3. Action Items
 
