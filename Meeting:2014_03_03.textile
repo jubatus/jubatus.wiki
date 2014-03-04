@@ -6,8 +6,6 @@ h2. Development Team Meeting
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
-* 0.5.3
-
 
 h3. Status of Action Items from Last Week
 
@@ -24,6 +22,10 @@ h3. Issues & Pull-Requests
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
 * リリース後の棚卸し
+
+* 0.5.3 リリース
+** 3/27(木): コードフリーズ
+** 3/30(月): リリース
 
 h3. Discussion
 
