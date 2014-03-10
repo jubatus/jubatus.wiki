@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2014-03-10 13:00-15:00
 * Location: PFI Office
-* Attendees: @unnonouno, @suma, @gwtnb, @odasatoshi, @kumagi, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
+* Attendees: @unnonouno, @suma, @gwtnb, @torash, @TkrUdagawa, @kumagi, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -28,7 +28,11 @@ h3. Discussion
 
 * 0.6.0 に向けた課題整理
 
+* Clustering の手法の整理
+** website に公開する (@unnonouno)
+
 h3. Action Items
 
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
 * 運用改善: 設定値の与える影響について Docs へ整理 (@unnonouno, @hido, @beam2d, @rimms, @kmaehashi)
+* Clustering の手法を website に公開 (@unnonouno)
