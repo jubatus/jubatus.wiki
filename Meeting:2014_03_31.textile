@@ -1,13 +1,14 @@
 h2. Development Team Meeting
 
-* Date & Time: 2014-04-07 13:00-15:00
+* Date & Time: 2014-03-31 13:00-15:00
 * Location: PFI Office
 * Attendees: @unnonouno, @suma, @hido, @torash, @TkrUdagawa, @kumagi, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
-* 0.5.4
-** 
+* 0.5.3
+** 3/27(木): コードフリーズ
+** 3/31(月): リリース
 
 h3. Status of Action Items from Last Week
 
@@ -25,11 +26,21 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
-* 0.5.4 に向けた issue 棚卸し
+* ChangeLogのフォーマット "suma/9780957":https://gist.github.com/suma/9780957 (@suma)
+** issueが何に分類されるか試しに記述を加えた。このスタイルでリリースしたい。
+** 反対意見はあるか・元のスタイルでいくべきか？ 
+** そもそも：ChangeLog作成のための文書（指針・ガイドライン）がなかった
+** メリット
+*** 対応issueが何に影響しているか見やすい
+** デメリット
+*** issueのラベルと完全に一致するわけではない
+*** 分野横断的なissueは分類しづらい
+*** 今までのChangeLog/リリースノートとスタイルの一貫性が崩れる
 
-* 運用性改善 (@rimms, @kmaehashi)
 
 * 0.6.0 に向けた課題整理
+
+* 次回リリース日
 
 h3. Action Items
 
