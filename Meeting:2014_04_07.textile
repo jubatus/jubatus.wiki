@@ -25,6 +25,8 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* 0.5.4 リリース予定日
+
 * 0.5.4 に向けた issue 棚卸し
 
 * 運用性改善 (@rimms, @kmaehashi)
