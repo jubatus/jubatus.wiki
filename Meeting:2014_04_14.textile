@@ -26,6 +26,8 @@ h3. Discussion
 
 * 0.6.0 に向けた課題整理
 
+* ログライブラリについて (@rimms)
+
 h3. Action Items
 
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
