@@ -2,14 +2,14 @@ Release 0.5.4 - 2014/04/28
 --------------------------
 
 * New Features  
-    * clustering: Add clear RPC method (#579)
+    * clustering: Add clear RPC method ([#579](https://github.com/jubatus/jubatus/issues/579))
 * Improvements  
-    * server: Fix loading order of plugin (#743)
-    * server: Result of get_status RPC now contains absolute path (#749)
-    * clustering: Remove unneeded debug code(#671)
+    * server: Fix loading order of plugin ([#743](https://github.com/jubatus/jubatus/issues/743))
+    * server: Result of get_status RPC now contains absolute path ([#749](https://github.com/jubatus/jubatus/issues/749))
+    * clustering: Remove unneeded debug code([#671](https://github.com/jubatus/jubatus/issues/671))
 * Bug fixes  
-    * server: Linear mixer did not terminated in correct order (#732)
-    * clustering: Fix forgetting factor's behavior (#704)
+    * server: Linear mixer did not terminated in correct order ([#732](https://github.com/jubatus/jubatus/issues/732))
+    * clustering: Fix forgetting factor's behavior ([#704](https://github.com/jubatus/jubatus/issues/655))
 
 
 Release 0.5.3 - 2014/03/31
