@@ -9,7 +9,7 @@ Release 0.5.4 - 2014/04/28
     * clustering: Remove unneeded debug code([#671](https://github.com/jubatus/jubatus/issues/671))
 * Bug fixes  
     * server: Linear mixer did not terminated in correct order ([#732](https://github.com/jubatus/jubatus/issues/732))
-    * clustering: Fix forgetting factor's behavior ([#704](https://github.com/jubatus/jubatus/issues/655))
+    * clustering: Fix forgetting factor's behavior ([#704](https://github.com/jubatus/jubatus/issues/704))
 
 
 Release 0.5.3 - 2014/03/31
