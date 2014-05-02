@@ -1,0 +1,36 @@
+h2. Development Team Meeting
+
+* Date & Time: 2014-05-07 13:00-15:00
+* Location: PFI Office
+* Attendees: @unnonouno, @hido, @suma, @nobu_k, @TkrUdagawa, @kumagi, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+* 0.6.0
+
+h3. Status of Action Items from Last Week
+
+* [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
+
+h3. Discussion
+
+* 0.6.0 に向けた課題整理
+* ミーティングの改善 (@suma, @nobu-k)
+** ミーティング前にissueの棚卸しに必要な情報を整理し、議題を洗い出してミーティングのアジェンダを作成したい
+** 主な作業
+*** 前回のMTGからアップデートがあったIssueをリスト化→スプレッドシートに貼る
+*** 担当者、前回からの差分、課題・議題というカラムを作り、担当者のアサイン・issueの差分を書き込む
+*** MTGで議論や意志決定が必要な点をまとめる（議論が止まっているissue、次のアクションがわかっていないissueの整理）
+
+h3. Action Items
+
+* [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
