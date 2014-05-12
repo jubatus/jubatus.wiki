@@ -11,24 +11,28 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 h3. Status of Action Items from Last Week
 
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
+** パッケージ自体は作成完。Debianの作法的にあっているのか確認、自動化方法など整理中
+** mecab, ux は個別のパッケージにすべきかどうか
 
 h3. Announcements
 
 h3. Issues & Pull-Requests
-
-* 先週から持越し
-** Issue 棚卸: Far Future から Near Future への棚卸
-** 0.6.0 の日付決め
 
 * 毎週の棚卸し
 ** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
+* Issue 棚卸: Far Future から Near Future への棚卸 (先週からの持越し)
+
 h3. Discussion
 
 * core(recommender) Windowsビルド (@kmaehashi)
 ** Jubatusブランチに置いて、今後 @kmeahashi, @rimms でメンテ
+
+* 0.6.0 の日付決め
+*** 6/23(月) リリース目標
+*** 全体のスケジュールを整理 (@kmaehashi)
 
 h3. Action Items
 
