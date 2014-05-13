@@ -38,3 +38,5 @@ ZooKeeper セッション状態
 - ASSOCIATING_STATE
   - ZooKeeper との TCP 接続確立中。
   - Watcher イベントとしては通知されないが、zoo_state() でこの値が返却されることはありうる。
+
+状態遷移図は [ZooKeeper Wiki](https://wiki.apache.org/hadoop/ZooKeeper/FAQ) より引用・加筆。
