@@ -23,8 +23,6 @@ h3. Issues & Pull-Requests
 ** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
 ** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
 
-* Issue 棚卸: Far Future から Near Future への棚卸 (先週からの持越し)
-
 h3. Discussion
 
 * Jubatus coreリポジトリ分離の方針・スケジュール確認(@suma)
