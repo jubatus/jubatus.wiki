@@ -25,3 +25,4 @@ For Developers and Contributors
     - [[Continuous Integration]]
     - [[Jubatus Client Developer's Guide (Japanese)|Jubatus-Client-Developer's-Guide-(ja)]]
     - [[Save and Load Policy (Japanese)|Save-and-Load-Policy-(ja)]]
+    - [[ZooKeeper Connectino Handling (Japanese)|ZooKeeper-Connection-Handling-(ja)]]
