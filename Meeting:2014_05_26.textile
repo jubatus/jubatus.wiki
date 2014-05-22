@@ -26,9 +26,9 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
-* [#746](https://github.com/jubatus/jubatus/issues/746) ログライブラリ変更: パッケージの提供形態について (@kmaehashi)
-* [#791](https://github.com/jubatus/jubatus/issues/791) 運用性改善: ログメッセージの表現について (@kmaehashi)
-* [#259](https://github.com/jubatus/jubatus/issues/259) 運用性改善: 運用ツールの見直しについて (@kmaehashi)
+* "#746":https://github.com/jubatus/jubatus/issues/746 ログライブラリ変更: パッケージの提供形態について (@kmaehashi)
+* "#791":https://github.com/jubatus/jubatus/issues/791 運用性改善: ログメッセージの表現について (@kmaehashi)
+* "#259":https://github.com/jubatus/jubatus/issues/259 運用性改善: 運用ツールの見直しについて (@kmaehashi)
 
 h3. Action Items
 
