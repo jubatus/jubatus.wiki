@@ -29,7 +29,7 @@ h3. Discussion
 * "#746":https://github.com/jubatus/jubatus/issues/746 ログライブラリ変更: パッケージの提供形態について (@kmaehashi)
 * "#791":https://github.com/jubatus/jubatus/issues/791 運用性改善: ログメッセージの表現について (@kmaehashi)
 * "#259":https://github.com/jubatus/jubatus/issues/259 運用性改善: 運用ツールの見直しについて (@kmaehashi)
-* jubatus_coreリポジトリ分離の開始 (@suma)
+* "#250":https://github.com/jubatus/jubatus/issues/250 jubatus_coreリポジトリ分離の開始 (@suma)
 
 h3. Action Items
 
