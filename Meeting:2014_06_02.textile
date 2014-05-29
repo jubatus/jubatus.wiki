@@ -1,0 +1,35 @@
+h2. Development Team Meeting
+
+* Date & Time: 2014-06-02 13:00-15:00
+* Location: PFI Office
+* Attendees: @unnonouno, @hido, @suma, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi, @tgpfeiffer
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+* 0.6.0
+** 6/19(木): コードフリーズ
+** 6/23(月): リリース（仮）
+
+h3. Status of Action Items from Last Week
+
+* [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
+** 一旦ビルド用のファイルを公開して、Debian の流儀にあっているかどうかチェック
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
+
+h3. Discussion
+
+* "#746":https://github.com/jubatus/jubatus/issues/746 ログライブラリ変更 (@kmaehashi)
+** パッケージの提供形態について ※前回議論漏れ
+** ログライブラリの移行に伴う機能差異の吸収方針 ("Gist":https://gist.github.com/kmaehashi/e17222f721b49f7a62ba)
+
+h3. Action Items
+
+* [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
