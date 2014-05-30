@@ -30,6 +30,10 @@ h3. Discussion
 ** パッケージの提供形態について ※前回議論漏れ
 ** ログライブラリの移行に伴う機能差異の吸収方針 ("Gist":https://gist.github.com/kmaehashi/e17222f721b49f7a62ba)
 
+* Discussion ラベルの Issue の作業項目確認 (@kmaehashi)
+
+* Core ラベルの Issue の取り扱い (@kmaehashi)
+
 h3. Action Items
 
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
