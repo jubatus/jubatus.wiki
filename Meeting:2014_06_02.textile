@@ -30,9 +30,12 @@ h3. Discussion
 ** パッケージの提供形態について ※前回議論漏れ
 ** ログライブラリの移行に伴う機能差異の吸収方針 ("Gist":https://gist.github.com/kmaehashi/e17222f721b49f7a62ba)
 
-* Discussion ラベルの Issue の作業項目確認 (@kmaehashi)
+* "#756":https://github.com/jubatus/jubatus/issues/756 忘却対象外 ID (@kmaehashi)
+** 設計/実装についての共有と、コードレビュ担当決め
 
-* Core ラベルの Issue の取り扱い (@kmaehashi)
+* discussion ラベルの Issue の作業項目、マイルストン確認 (@kmaehashi)
+
+* core ラベルの Issue の取り扱い (@kmaehashi)
 
 h3. Action Items
 
