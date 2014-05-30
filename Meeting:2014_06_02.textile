@@ -31,7 +31,8 @@ h3. Discussion
 ** ログライブラリの移行に伴う機能差異の吸収方針 ("Gist":https://gist.github.com/kmaehashi/e17222f721b49f7a62ba)
 
 * "#756":https://github.com/jubatus/jubatus/issues/756 忘却対象外 ID (@kmaehashi)
-** 設計/実装についての共有と、コードレビュ担当決め
+** 設計/実装についての共有 ("Gist":https://gist.github.com/kmaehashi/ff8e0498531698f15119)、コードレビュ担当決め
+** "#799":https://github.com/jubatus/jubatus/issues/799 ... Classifier の set_label 時にラベル数の上限値チェックがされるべきかどうかの議論
 
 * discussion ラベルの Issue の作業項目、マイルストン確認 (@kmaehashi)
 
