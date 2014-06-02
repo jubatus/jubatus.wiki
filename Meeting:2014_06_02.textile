@@ -14,6 +14,7 @@ h3. Status of Action Items from Last Week
 
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
 ** 一旦ビルド用のファイルを公開して、Debian の流儀にあっているかどうかチェック
+*** 現在確認中。core 分離にはこれから対応。
 
 h3. Announcements
 
@@ -27,16 +28,19 @@ h3. Issues & Pull-Requests
 h3. Discussion
 
 * "#746":https://github.com/jubatus/jubatus/issues/746 ログライブラリ変更 (@kmaehashi)
-** パッケージの提供形態について ※前回議論漏れ
-** ログライブラリの移行に伴う機能差異の吸収方針 ("Gist":https://gist.github.com/kmaehashi/e17222f721b49f7a62ba)
+** パッケージの提供形態について ※前回議論漏れ: OK
+** ログライブラリの移行に伴う機能差異の吸収方針 ("Gist":https://gist.github.com/kmaehashi/e17222f721b49f7a62ba): OK
 
 * "#756":https://github.com/jubatus/jubatus/issues/756 忘却対象外 ID (@kmaehashi)
-** 設計/実装についての共有 ( "Gist":https://gist.github.com/kmaehashi/ff8e0498531698f15119 )、コードレビュ担当決め
-** "#799":https://github.com/jubatus/jubatus/issues/799 ... Classifier の set_label 時にラベル数の上限値チェックがされるべきかどうかの議論
+** 設計/実装についての共有 ( "Gist":https://gist.github.com/kmaehashi/ff8e0498531698f15119 ): OK
+** "#799":https://github.com/jubatus/jubatus/issues/799 ... Classifier の set_label 時にラベル数の上限値チェックがされるべきかどうかの議論: OK(修正する方針)
 
 * discussion ラベルの Issue の作業項目、マイルストン確認 (@kmaehashi)
 
 * core ラベルの Issue の取り扱い (@kmaehashi)
+** 0.6.0 リリースまでは、jubatus リポジトリで一元管理する
+** 0.6.0 リリース後は、core 関連の新規 Issue は jubatus_core に立てる
+** jubatus から　jubatus_core への Issue の移植は行わない。jubatus_core に pull-req する段階で、jubatus 側の Issue にリンクを貼る。
 
 h3. Action Items
 
