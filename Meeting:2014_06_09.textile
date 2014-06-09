@@ -29,7 +29,7 @@ h3. Discussion
 
 * discussion ラベルの Issue の作業項目、マイルストン確認 (@kmaehashi)
 
-* "#259":https://github.com/jubatus/jubatus/issues/259 新クラスタ構成管理ツールの仕様案
+* "#259":https://github.com/jubatus/jubatus/issues/259 新クラスタ構成管理ツールの仕様案 ("gist":https://gist.github.com/kmaehashi/c329a61075058917cbd3)
 
 h3. Action Items
 
