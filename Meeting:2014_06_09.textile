@@ -31,6 +31,8 @@ h3. Discussion
 
 * "#259":https://github.com/jubatus/jubatus/issues/259 新クラスタ構成管理ツールの仕様案 ("gist":https://gist.github.com/kmaehashi/c329a61075058917cbd3)
 
+* "#633":https://github.com/jubatus/jubatus/issues/633 モデル内のステータス情報取得検討 (@rimms)
+
 h3. Action Items
 
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
