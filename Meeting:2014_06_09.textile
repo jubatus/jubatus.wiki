@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2014-06-09 13:00-15:00
 * Location: PFI Office
-* Attendees: @unnonouno, @hido, @suma, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi, @tgpfeiffer
+* Attendees: @suma, @nobu-k, @kumagi, @gintenlabo, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -29,9 +29,10 @@ h3. Discussion
 
 * discussion ラベルの Issue の作業項目、マイルストン確認 (@kmaehashi)
 
-* "#259":https://github.com/jubatus/jubatus/issues/259 新クラスタ構成管理ツールの仕様案 ("gist":https://gist.github.com/kmaehashi/c329a61075058917cbd3)
+* "#259":https://github.com/jubatus/jubatus/issues/259 新クラスタ構成管理ツールの仕様案 ("gist":https://gist.github.com/kmaehashi/c329a61075058917cbd3): OK
 
 * "#633":https://github.com/jubatus/jubatus/issues/633 モデル内のステータス情報取得検討 (@rimms)
+** 進め方の整理は完了。マイルストンとしては、0.6.1 を目指す
 
 h3. Action Items
 
