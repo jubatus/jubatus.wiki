@@ -29,7 +29,11 @@ h3. Discussion
 
 * リリースに向けた作業進捗状況確認 (@kmaehashi)
 
-* ログメッセージのポリシー策定提案 (@kmaehashi)
+* ログメッセージの修正結果の共有、ポリシー策定提案 (@kmaehashi)
+
+* MessagePack-RPC / MPIO 関連の Issue の進め方について (@kmaeahshi)
+
+* リリース作業計画 (@kmaehashi)
 
 h3. Action Items
 
