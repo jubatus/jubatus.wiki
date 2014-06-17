@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2014-06-16 13:00-15:00
 * Location: PFI Office
-* Attendees: @suma, @nobu-k, @kumagi, @gintenlabo, @rimms, @kmaehashi
+* Attendees: @hido, @suma, @nobu-k, @kumagi, @gintenlabo, @rimms, @y-oda-oni-juba, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -13,6 +13,8 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 h3. Status of Action Items from Last Week
 
 * [0.6.0] debian testing の依頼メール対応 (パッケージ作成手順) (@unnonouno)
+** メンターのレスポンス待ち状態
+** 0.6.0 のリリース以降での対応となる見込み
 
 h3. Announcements
 
