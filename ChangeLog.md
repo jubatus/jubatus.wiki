@@ -1,3 +1,30 @@
+Release 0.6.0 - 2014/06/23
+--------------------------
+
+* New Features
+    * Add unlearning feature with sticky ID handling ([#741](https://github.com/jubatus/jubatus/issues/741), [#756](https://github.com/jubatus/jubatus/issues/756))
+    * Extend string_rules plug-in interface to support arbitrary values ([#658](https://github.com/jubatus/jubatus/issues/658), [#703](https://github.com/jubatus/jubatus/issues/703))
+    * classifier: Add delete_class RPC method ([#364](https://github.com/jubatus/jubatus/issues/364))
+    * recommender: Support clear_row RPC method when using nearest_neighbor_recommender ([#797](https://github.com/jubatus/jubatus/issues/797))
+* Improvements
+    * Separate algorithm components as jubatus_core repository
+    * Change logging library to log4cxx ([#746](https://github.com/jubatus/jubatus/issues/746), [#807](https://github.com/jubatus/jubatus/issues/807), [#821](https://github.com/jubatus/jubatus/issues/821))
+    * Improve availability when ZooKeeper failover occurs ([#52](https://github.com/jubatus/jubatus/issues/52), [#776](https://github.com/jubatus/jubatus/issues/776))
+    * Strict validation of configuration parameter ([#547](https://github.com/jubatus/jubatus/issues/547), [#627](https://github.com/jubatus/jubatus/issues/627), [#754](https://github.com/jubatus/jubatus/issues/754), [#755](https://github.com/jubatus/jubatus/issues/755))
+    * Improve error handling regarding RPC connection errors ([#734](https://github.com/jubatus/jubatus/issues/734), [#782](https://github.com/jubatus/jubatus/issues/782), [#783](https://github.com/jubatus/jubatus/issues/783))
+    * Default number of threads for proxies changed to 4 ([#753](https://github.com/jubatus/jubatus/issues/753), [#810](https://github.com/jubatus/jubatus/issues/810))
+    * Name of saved model files now contain engine name ([#709](https://github.com/jubatus/jubatus/issues/709), [#765](https://github.com/jubatus/jubatus/issues/765))
+    * Log message improvements ([#791](https://github.com/jubatus/jubatus/issues/791), [#822](https://github.com/jubatus/jubatus/issues/822))
+    * Log path of loaded plugins ([#713](https://github.com/jubatus/jubatus/issues/713), [#771](https://github.com/jubatus/jubatus/issues/771))
+    * More example config files added ([#795](https://github.com/jubatus/jubatus/issues/795), [#818](https://github.com/jubatus/jubatus/issues/818))
+    * nearest_neighbor: method name changed from {similar,neighbor}_row_from_data to {similar,neighbor}_row_from_datum to be consistent with recommender ([#564](https://github.com/jubatus/jubatus/issues/564), [#809](https://github.com/jubatus/jubatus/issues/809))
+    * anomaly: add RPC method now works with both lof and light_lof ([#737](https://github.com/jubatus/jubatus/issues/737))
+    * [#645](https://github.com/jubatus/jubatus/issues/645), [#742](https://github.com/jubatus/jubatus/issues/742), [#767](https://github.com/jubatus/jubatus/issues/767), [#772](https://github.com/jubatus/jubatus/issues/772), [#773](https://github.com/jubatus/jubatus/issues/773), [#774](https://github.com/jubatus/jubatus/issues/774), [#777](https://github.com/jubatus/jubatus/issues/777), [#784](https://github.com/jubatus/jubatus/issues/784), [#789](https://github.com/jubatus/jubatus/issues/789), [#794](https://github.com/jubatus/jubatus/issues/794), [#823](https://github.com/jubatus/jubatus/issues/823), [#830](https://github.com/jubatus/jubatus/issues/830)
+* Bug fixes
+    * binary_rule now accept ``except`` key ([#792](https://github.com/jubatus/jubatus/issues/792))
+    * Calling do_mix RPC method for standalone mode now returns error correctly ([#798](https://github.com/jubatus/jubatus/issues/798), [#808](https://github.com/jubatus/jubatus/issues/808))
+    * Jubatus servers now leave cluster before RPC server shutdown ([#593](https://github.com/jubatus/jubatus/issues/593), [#813](https://github.com/jubatus/jubatus/issues/813))
+
 Release 0.5.4 - 2014/04/28
 --------------------------
 
