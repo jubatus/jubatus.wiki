@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2014-07-07 13:00-15:00
 * Location: PFI Office
-* Attendees: @nobu-k, @gwtnb, @rimms, @y-oda-oni-juba, @kmaehashi
+* Attendees: @hido, @suma, @gwtnb, @torash, @TkrUdagawa, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
 
@@ -13,6 +13,7 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 h3. Status of Action Items from Last Week
 
 * [0.6.1] debian testing の依頼メール対応 (パッケージ作成手順) (@gwtnb)
+** discussion ラベルの Issue と同様に管理
 
 h3. Announcements
 
