@@ -1,3 +1,15 @@
+Release 0.6.1 - 2014/07/22
+--------------------------
+
+* Improvements
+    * Support for OS X Mavericks ([#833](https://github.com/jubatus/jubatus/issues/833))
+    * Add sanity check configure option ([#835](https://github.com/jubatus/jubatus/issues/835))
+    * Fix linear_mixer to use interconnect_timeout ([#720](https://github.com/jubatus/jubatus/issues/720))
+    * Add ABI version number to object file ([#812](https://github.com/jubatus/jubatus/issues/812))
+    * [#825](https://github.com/jubatus/jubatus/issues/825), [#832](https://github.com/jubatus/jubatus/issues/832), [#847](https://github.com/jubatus/jubatus/issues/847)
+* Bug fixes
+    * Fix timed-out connection instances are left in the pool ([#836](https://github.com/jubatus/jubatus/issues/836), [#837](https://github.com/jubatus/jubatus/issues/837))
+
 Release 0.6.0 - 2014/06/23
 --------------------------
 
@@ -37,7 +49,6 @@ Release 0.5.4 - 2014/04/28
 * Bug fixes  
     * server: Linear mixer did not terminated in correct order ([#732](https://github.com/jubatus/jubatus/issues/732))
     * clustering: Fix forgetting factor's behavior ([#704](https://github.com/jubatus/jubatus/issues/704))
-
 
 Release 0.5.3 - 2014/03/31
 --------------------------
