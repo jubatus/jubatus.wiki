@@ -1,0 +1,32 @@
+h2. Development Team Meeting
+
+* Date & Time: 2014-07-28 13:00-15:00
+* Location: PFI Office
+* Attendees: @hido, @suma, @gwtnb, @torash, @TkrUdagawa, @gintenlabo, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+* 0.6.1
+** コードフリーズ: 7/17(木)
+** リリース: 7/22(火)
+
+h3. Status of Action Items from Last Week
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
+
+* Discussion Issue の棚卸し
+
+h3. Discussion
+
+* GitHub Pages の IP アドレス変更について
+** https://github.com/blog/1715-faster-more-awesome-github-pages
+** https://help.github.com/articles/tips-for-configuring-an-a-record-with-your-dns-provider#configuring-an-a-record-with-your-dns-provider
+
+h3. Action Items
