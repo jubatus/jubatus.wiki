@@ -8,7 +8,7 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/mile
 
 * 0.6.2
 ** コードフリーズ: 8/21(木)
-** リリース: 8/25(火)
+** リリース: 8/25(月)
 
 h3. Status of Action Items from Last Week
 
