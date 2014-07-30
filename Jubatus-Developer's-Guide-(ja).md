@@ -38,6 +38,9 @@
  - Jubatus公式では、OS Xでの動作は実験的に対応しているため未実装の機能が存在したり、CIテスト環境を用意していない。機能修正等あればPull Requestを受け付けることになっている
  -  standaloneでビルドするときはllvm-gccも可能かもしれない。llvm-gccは古いバージョンのGCCフロントエンドを使っている。
 
+- Mac OS X 10.9
+ - C++11を有効にすればソースからビルドも可能
+ - [homebrew-jubatus](https://github.com/jubatus/homebrew-jubatus) の利用を推奨
 
 - waf tips
  - 環境変数：コンパイラ(CXX)、コンパイルフラグ(CXXFLAGS)、リンクフラグ(LINKFLAGS), pkg-config(PKG_CONFIG_PATH)
@@ -66,13 +69,13 @@ PKG_CONFIG_PAHT=$JUBATUS_HOME/lib/pkgconfig CXXFLAGS="-I$JUBATUS_HOME/include" L
  - サーバプログラムとクライアントライブラリ
  - サーバアプリ, 通信レイヤ(RPC), 分散システムに関する処理はこちら
  - クライアントのC++コードは、IDLから自動生成される。2013/07/10時点でC++クライアントライブラリが依存しているのは、クライアントヘッダ + msgpack-rpc + mpioのみであり、サーバのモジュールには依存しない形で配布が可能である。いまのところ、Jubatusのサーバと同梱してインストールする形態である。
-- core
- - Jubatus 0.4.4 からRPCサーバとして必要なコードを取り除き、特徴抽出や解析アルゴリズムを実装・利用するためのコードで構成した共有オブジェクトとなった。
- - coreのみ抽出してプログラムを作成することも可能ではあるが、core単体で配布・APIを利用することを想定していない
+- jubatus_core
+ - Jubatus 0.4.4 からRPCサーバとして必要なコードを取り除き、特徴抽出や解析アルゴリズムを実装・利用するためのコードで構成した共有オブジェクトとなった。また、0.6.0からjubatus_coreリポジトリへサーバから分離した。
+ - coreのみを使ってプログラムを作成することも可能ではあるが、バージョンアップに伴うAPIの互換性は保証していない
 
 - core/serverの目指す先
  - coreをライブラリとして利用可能にできることを目指している
- - server, coreのリポジトリを分離することも将来的には考えたいが、現在はAPI・フレームワーク設計の途中である
+ - server, coreのリポジトリは分離できたが、現在もAPI・フレームワーク設計の途中である
 
 ### waf configureのチェック項目
 
@@ -82,8 +85,8 @@ waf configureではJubatusが依存しているライブラリ、ツールの情
 - プラグイン
  - pkg-configもしくはcheck_cxx
 - pkg-config
- - glog
- - pficommon
+ - log4cxx
+ - jubatus_core (jubatusから)
 - check_cxx 依存ライブラリ(Linux含む)
 - check_cxx 依存ヘッダ(システムヘッダ含む)
 - コンパイラ拡張のチェック
