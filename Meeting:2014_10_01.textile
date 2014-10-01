@@ -1,6 +1,6 @@
 h2. Development Team Meeting
 
-* Date & Time: 2014-09-22 13:00-15:00
+* Date & Time: 2014-10-01 13:00-15:00
 * Location: PFI Office
 * Attendees: @gwtnb, @TkrUdagawa, @rimms, @kmaehashi
 
