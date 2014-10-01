@@ -1,0 +1,25 @@
+h2. Development Team Meeting
+
+* Date & Time: 2014-09-22 13:00-15:00
+* Location: PFI Office
+* Attendees: @gwtnb, @TkrUdagawa, @rimms, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/issues/milestones?with_issues=yes)
+
+* 0.6.4
+** リリース日決め
+
+h3. Status of Action Items from Last Week
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し
+** "前回からの差分":https://github.com/organizations/jubatus/dashboard/issues/repos?state=both&sort=updated&direction=desc
+** "マイルストーン: 未設定":https://github.com/jubatus/jubatus/issues?state=open&milestone=none&sort=updated&direction=desc
+** "担当者: 未設定":https://github.com/jubatus/jubatus/issues/assigned/none?state=open&sort=updated&direction=asc
+
+h3. Discussion
+
+h3. Action Items
