@@ -1,3 +1,12 @@
+Release 0.6.4 - 2014/10/20
+--------------------------
+
+* New machine learning service
+    * Distributed Burst Detection (jubaburst)
+
+* Improvements
+    * Compatibility verification when joining to cluster ([#864](https://github.com/jubatus/jubatus/issues/864), [#882](https://github.com/jubatus/jubatus/issues/882))
+
 Release 0.6.3 - 2014/09/29
 --------------------------
 
@@ -65,13 +74,13 @@ Release 0.6.0 - 2014/06/23
 Release 0.5.4 - 2014/04/28
 --------------------------
 
-* New Features
+* New Features  
     * clustering: Add clear RPC method ([#579](https://github.com/jubatus/jubatus/issues/579))
-* Improvements
+* Improvements  
     * server: Fix loading order of plugin ([#743](https://github.com/jubatus/jubatus/issues/743))
     * server: Result of get_status RPC now contains absolute path ([#749](https://github.com/jubatus/jubatus/issues/749))
     * clustering: Remove unneeded debug code([#671](https://github.com/jubatus/jubatus/issues/671))
-* Bug fixes
+* Bug fixes  
     * server: Linear mixer did not terminated in correct order ([#732](https://github.com/jubatus/jubatus/issues/732))
     * clustering: Fix forgetting factor's behavior ([#704](https://github.com/jubatus/jubatus/issues/704))
 
