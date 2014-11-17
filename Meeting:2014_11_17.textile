@@ -19,7 +19,7 @@ h3. Issues & Pull-Requests
 * 毎週の棚卸し (前回打合せからの差分)
 ** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc
 
-* 次回リリースがターゲットとなっている Issue
+* 次回リリースがターゲットとなっている Issue & Pull-Request
 ** "jubatus":https://github.com/jubatus/jubatus/milestones/0.6.5
 ** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.0.6
 
