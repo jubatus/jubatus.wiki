@@ -20,10 +20,8 @@ h3. Issues & Pull-Requests
 ** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc
 
 * 次回リリースがターゲットとなっている Issue
-** "jubatus":https://github.com/jubatus/jubatus/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.6.5
-** "jubatus_core":https://github.com/jubatus/jubatus_core/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.0.6
-
-
+** "jubatus":https://github.com/jubatus/jubatus/milestones/0.6.5
+** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.0.6
 
 h3. Discussion
 
