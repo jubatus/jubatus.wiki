@@ -1,0 +1,25 @@
+h2. Development Team Meeting
+
+* Date & Time: 2014-11-17 13:00-15:00
+* Location: PFI Office
+* Attendees: @hido, @suma, @gwtnb, @kumagi, @gintenlabo, @rimms
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
+
+* 0.6.5
+** コードフリーズ: 2014/11/20(木)
+** リリース: 2014/11/25(火)
+
+h3. Status of Action Items from Last Week
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し (前回打合せからの差分)
+** "Issue":https://github.com/issues?q=user:jubatus+sort:updated-desc+is:issue
+** "Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc+is:pr
+
+h3. Discussion
+
+h3. Action Items
