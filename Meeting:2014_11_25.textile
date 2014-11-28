@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2014-11-25 15:00-17:00
 * Location: PFI Office
-* Attendees: @hido, @suma, @gwtnb, @kumagi, @gintenlabo, @rimms
+* Attendees: @suma, @gwtnb, @kumagi, @gintenlabo, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
 
