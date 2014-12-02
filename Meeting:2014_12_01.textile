@@ -6,7 +6,10 @@ h2. Development Team Meeting
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
 
-* 0.6.6 リリース日決め
+* 0.6.6
+** 2014/12/18(木): コードフリーズ
+** 2014/12/22(月): リリース
+* 2015年1月のリリースは、0.7.0 リリース(2015年2月予定)の準備のためスキップ
 
 h3. Status of Action Items from Last Week
 
@@ -31,3 +34,5 @@ h3. Discussion
 ** zookeeper 3.4.5 -> 3.4.6: http://zookeeper.apache.org/doc/r3.4.6/releasenotes.html
 
 h3. Action Items
+
+* msgpack 0.5.9 検証 (@kmaehashi)
