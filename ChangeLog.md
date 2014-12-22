@@ -1,3 +1,9 @@
+Release 0.6.6 - 2014/12/22
+--------------------------
+
+* Improvements
+    * Detect logger configuration error on startup ([#895](https://github.com/jubatus/jubatus/issues/895), [#902](https://github.com/jubatus/jubatus/issues/902))
+
 Release 0.6.5 - 2014/11/25
 --------------------------
 
