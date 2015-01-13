@@ -6,6 +6,9 @@ h2. Development Team Meeting
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
 
+* 0.7.0
+** 2014/02/19(木): コードフリーズ
+** 2015/02/23(月): リリース
 * 2015年1月のリリースは、0.7.0 リリース(2015年2月予定)の準備のためスキップ
 
 h3. Status of Action Items from Last Week
@@ -26,6 +29,9 @@ h3. Issues & Pull-Requests
 h3. Discussion
 
 * msgpack-rpc-ruby情報共有(@suma)
+** Ruby 2.2 対応版がマージ・リリース
+* msgpack-rpc-python情報共有(@kmaehashi)
+** tornado 4 対応版がマージ・リリース
 
 h3. Action Items
 
