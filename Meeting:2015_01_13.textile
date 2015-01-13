@@ -25,6 +25,8 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* msgpack-rpc-ruby情報共有(@suma)
+
 h3. Action Items
 
 * msgpack 0.5.9 検証 (@kmaehashi)
