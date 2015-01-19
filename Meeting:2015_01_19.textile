@@ -33,3 +33,5 @@ h3. Discussion
 h3. Action Items
 
 * msgpack 0.5.9 検証 (@kmaehashi)
+* 次回、マルチテナント機能のスコープについて議論 (@kmaehashi)
+
