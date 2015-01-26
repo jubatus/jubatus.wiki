@@ -19,8 +19,6 @@ h3. Announcements
 
 h3. Issues & Pull-Requests
 
-* リリース後の棚卸し
-
 * 毎週の棚卸し (前回打合せからの差分)
 ** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc
 
@@ -28,10 +26,13 @@ h3. Issues & Pull-Requests
 ** "jubatus":https://github.com/jubatus/jubatus/milestones/0.7.0
 ** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.0.8
 
+* マルチテナント機能で実現する主な仕様について (@kmaehashi)
+** 1プロセスで複数のエンジンを稼働できるようにする
+** RPC経由でモデルを生成できるようにする
+** 0.7.0 に向けては、仕様検討 + プロトタイプ実装レベルを目指す
+
 h3. Discussion
 
 h3. Action Items
 
 * msgpack 0.5.9 検証 (@kmaehashi)
-* 次回、マルチテナント機能のスコープについて議論 (@kmaehashi)
-
