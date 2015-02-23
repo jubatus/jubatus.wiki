@@ -1,3 +1,21 @@
+Release 0.7.0 - 2015/02/23
+--------------------------
+
+* New machine learning service
+    * Distributed Multi-Armed Bandit (jubabandit) ([#932](https://github.com/jubatus/jubatus/issues/932))
+
+* Improvements
+    * Add golang client (experimental) ([#870](https://github.com/jubatus/jubatus/issues/870), [#907](https://github.com/jubatus/jubatus/issues/907), [#909](https://github.com/jubatus/jubatus/issues/909), [#923](https://github.com/jubatus/jubatus/issues/923), )
+    * Add support for combination feature ([#925](https://github.com/jubatus/jubatus/issues/925))
+    * nearest_neighbor: Implement get_all_rows API ([#918](https://github.com/jubatus/jubatus/issues/918))
+    * classifier: Add example file for NN-based classifier ([#921](https://github.com/jubatus/jubatus/issues/921))
+    * Upgrade to MessagePack 0.5.9 ([#926](https://github.com/jubatus/jubatus/issues/926))
+    * Update copyright ([#906](https://github.com/jubatus/jubatus/issues/906), [#920](https://github.com/jubatus/jubatus/issues/920), [#927](https://github.com/jubatus/jubatus/issues/927))
+
+* Bug fixes
+    * Fix memory leak when doing MIX ([#914](https://github.com/jubatus/jubatus/issues/914))
+    * Fix RPC tests occasionally fails ([#905](https://github.com/jubatus/jubatus/issues/905))
+
 Release 0.6.6 - 2014/12/22
 --------------------------
 
@@ -90,13 +108,13 @@ Release 0.6.0 - 2014/06/23
 Release 0.5.4 - 2014/04/28
 --------------------------
 
-* New Features  
+* New Features
     * clustering: Add clear RPC method ([#579](https://github.com/jubatus/jubatus/issues/579))
-* Improvements  
+* Improvements
     * server: Fix loading order of plugin ([#743](https://github.com/jubatus/jubatus/issues/743))
     * server: Result of get_status RPC now contains absolute path ([#749](https://github.com/jubatus/jubatus/issues/749))
     * clustering: Remove unneeded debug code([#671](https://github.com/jubatus/jubatus/issues/671))
-* Bug fixes  
+* Bug fixes
     * server: Linear mixer did not terminated in correct order ([#732](https://github.com/jubatus/jubatus/issues/732))
     * clustering: Fix forgetting factor's behavior ([#704](https://github.com/jubatus/jubatus/issues/704))
 
