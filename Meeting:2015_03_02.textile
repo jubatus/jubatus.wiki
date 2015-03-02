@@ -20,8 +20,8 @@ h3. Issues & Pull-Requests
 * リリース後の棚卸
 
 * 次回リリースがターゲットとなっている Issue & Pull-Request
-** "jubatus":https://github.com/jubatus/jubatus/milestones/0.7.0
-** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.0.8
+** "jubatus":https://github.com/jubatus/jubatus/milestones/0.7.1
+** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.1.1
 
 h3. Discussion
 
