@@ -1,3 +1,24 @@
+Release 0.7.1 - 2015/03/30
+--------------------------
+
+* Improvements
+    * burst: Add clear API ([#919](https://github.com/jubatus/jubatus/issues/919), [#946](https://github.com/jubatus/jubatus/issues/946))
+    * ZooKeeper logs can be rotated on SIGHUP ([#876](https://github.com/jubatus/jubatus/issues/876), [#896](https://github.com/jubatus/jubatus/issues/896))
+    * get_status and get_diff can work in parallel ([#912](https://github.com/jubatus/jubatus/issues/912), [#941](https://github.com/jubatus/jubatus/issues/941))
+    * jenerator refactoring ([#929](https://github.com/jubatus/jubatus/issues/929))
+    * Change default ports used for RPC tests ([#934](https://github.com/jubatus/jubatus/issues/934))
+    * Codes cleanup ([#917](https://github.com/jubatus/jubatus/issues/917), [#922](https://github.com/jubatus/jubatus/issues/922), [#938](https://github.com/jubatus/jubatus/issues/938), [#942](https://github.com/jubatus/jubatus/issues/942), [#965](https://github.com/jubatus/jubatus/issues/965))
+    * Add language declarations to wscript ([#925](https://github.com/jubatus/jubatus/issues/925), [#930](https://github.com/jubatus/jubatus/issues/930))
+    * Update to the latest waf-unittest ([#952](https://github.com/jubatus/jubatus/issues/952))
+
+* Bug fixes
+    * Fix segmentation fault on MIX failure ([#949](https://github.com/jubatus/jubatus/issues/949))
+    * Fix RPC server to shutdown gracefully when ZK session expired ([#954](https://github.com/jubatus/jubatus/issues/954), [#960](https://github.com/jubatus/jubatus/issues/960))
+    * Fix signal handling to always accept SIGTERM / SIGINT ([#956](https://github.com/jubatus/jubatus/issues/956), [#966](https://github.com/jubatus/jubatus/issues/966))
+    * Fix proxies to exit with correct status ([#928](https://github.com/jubatus/jubatus/issues/928), [#936](https://github.com/jubatus/jubatus/issues/936))
+    * Fix "stopping mixer thread" log displayed in standalone mode ([#916](https://github.com/jubatus/jubatus/issues/916), [#935](https://github.com/jubatus/jubatus/issues/935))
+    * Fix jenerator test to work ([#937](https://github.com/jubatus/jubatus/issues/937))
+
 Release 0.7.0 - 2015/02/23
 --------------------------
 
