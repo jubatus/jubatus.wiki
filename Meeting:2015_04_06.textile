@@ -30,4 +30,4 @@ h3. Discussion
 
 h3. Action Items
 
-* 旧環境からのデータ移行
+* 旧環境からのデータ移行 (Redmine Wiki など)
