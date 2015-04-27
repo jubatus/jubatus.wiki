@@ -1,3 +1,18 @@
+Release 0.7.2 - 2015/04/27
+--------------------------
+
+* Improvements
+    * Improve jubaconv to accept configurations using plug-ins ([#963](https://github.com/jubatus/jubatus/issues/963))
+    * Add example configuration files for combination feature ([#953](https://github.com/jubatus/jubatus/issues/953), [#983](https://github.com/jubatus/jubatus/issues/983))
+    * bandit: update example configuration files to use assume_unrewarded option ([#972](https://github.com/jubatus/jubatus/issues/972))
+    * classifier: fix set_label to use broadcast distribution ([#850](https://github.com/jubatus/jubatus/issues/850), [#979](https://github.com/jubatus/jubatus/issues/979))
+    * Improve ZooKeeper connection log on reconnection ([#913](https://github.com/jubatus/jubatus/issues/913), [#977](https://github.com/jubatus/jubatus/issues/977))
+
+* Bug fixes
+    * nearest_neighbor: fix uninitialized status values ([#883](https://github.com/jubatus/jubatus/issues/883), [#978](https://github.com/jubatus/jubatus/issues/978))
+    * anomaly: fix get_all_rows API returning duplicated rows ([#974](https://github.com/jubatus/jubatus/issues/974), [#975](https://github.com/jubatus/jubatus/issues/975))
+    * Fix server does not stop when MIX protocol version mismatch was detected ([#955](https://github.com/jubatus/jubatus/issues/955), [#961](https://github.com/jubatus/jubatus/issues/961))
+
 Release 0.7.1 - 2015/03/30
 --------------------------
 
@@ -129,13 +144,13 @@ Release 0.6.0 - 2014/06/23
 Release 0.5.4 - 2014/04/28
 --------------------------
 
-* New Features
+* New Features  
     * clustering: Add clear RPC method ([#579](https://github.com/jubatus/jubatus/issues/579))
-* Improvements
+* Improvements  
     * server: Fix loading order of plugin ([#743](https://github.com/jubatus/jubatus/issues/743))
     * server: Result of get_status RPC now contains absolute path ([#749](https://github.com/jubatus/jubatus/issues/749))
     * clustering: Remove unneeded debug code([#671](https://github.com/jubatus/jubatus/issues/671))
-* Bug fixes
+* Bug fixes  
     * server: Linear mixer did not terminated in correct order ([#732](https://github.com/jubatus/jubatus/issues/732))
     * clustering: Fix forgetting factor's behavior ([#704](https://github.com/jubatus/jubatus/issues/704))
 
