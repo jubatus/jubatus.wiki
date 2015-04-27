@@ -1,6 +1,6 @@
 h2. Development Team Meeting
 
-* Date & Time: 2015-04-27 14:00-16:00
+* Date & Time: 2015-04-27 14:00-15:00
 * Location: NTT Software Office
 * Attendees: @torash, @TkrUdagawa, @gintenlabo, @rimms, @kmaehashi
 
