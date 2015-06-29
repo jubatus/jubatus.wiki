@@ -1,3 +1,34 @@
+Release 0.8.0 - 2015/06/29
+--------------------------
+
+* Changes to Supported Systems
+    * Red Hat Enterprise Linux (RHEL) 7 is now officially supported ([#940](https://github.com/jubatus/jubatus/issues/940), [#1004](https://github.com/jubatus/jubatus/issues/1004))
+
+* Improvements
+    * save RPC now returns the path to the saved model file ([#562](https://github.com/jubatus/jubatus/issues/562), [#971](https://github.com/jubatus/jubatus/issues/971), [#1015](https://github.com/jubatus/jubatus/issues/1015), [#1020](https://github.com/jubatus/jubatus/issues/1020))
+    * Support non-commutative functions in combination feature plug-in ([#999](https://github.com/jubatus/jubatus/issues/999))
+    * classifier: improve performance by removing giant lock ([#968](https://github.com/jubatus/jubatus/issues/968), [#976](https://github.com/jubatus/jubatus/issues/976))
+    * Improve push mixer performance ([#989](https://github.com/jubatus/jubatus/issues/989), [#1008](https://github.com/jubatus/jubatus/issues/1008))
+    * Improve error handling of proxies ([#985](https://github.com/jubatus/jubatus/issues/985), [#993](https://github.com/jubatus/jubatus/issues/993))
+    * Add man pages for commands ([#1005](https://github.com/jubatus/jubatus/issues/1005), [#1011](https://github.com/jubatus/jubatus/issues/1011))
+    * Code cleanup ([#1003](https://github.com/jubatus/jubatus/issues/1003))
+
+* Bug fixes
+    * bandit: fix reset API returns false when called before MIX ([#994](https://github.com/jubatus/jubatus/issues/994), [#1007](https://github.com/jubatus/jubatus/issues/1007))
+    * bandit: CHT replication level changed to 1 to avoid double counting ([#1017](https://github.com/jubatus/jubatus/issues/1017))
+    * classifier: set_label is now merged using all_and in distributed environment ([#1002](https://github.com/jubatus/jubatus/issues/1002), [#1006](https://github.com/jubatus/jubatus/issues/1006))
+    * nearest_neighbor: fix to print config on startup ([#984](https://github.com/jubatus/jubatus/issues/984), [#986](https://github.com/jubatus/jubatus/issues/986))
+    * bandit: fix bandit client is not included in client.hpp ([#996](https://github.com/jubatus/jubatus/issues/996))
+    * Fix push mixer not mixing rows correctly ([#990](https://github.com/jubatus/jubatus/issues/990), [#991](https://github.com/jubatus/jubatus/issues/991))
+    * Fix skip mixer not choosing peers correctly ([#915](https://github.com/jubatus/jubatus/issues/915), [#995](https://github.com/jubatus/jubatus/issues/995), [#997](https://github.com/jubatus/jubatus/issues/997))
+    * Fix error reporting of failures occured before initializing logger ([#982](https://github.com/jubatus/jubatus/issues/982), [#987](https://github.com/jubatus/jubatus/issues/987))
+    * Fix sigwait thread race condition ([#988](https://github.com/jubatus/jubatus/issues/988), [#992](https://github.com/jubatus/jubatus/issues/992))
+    * Fix cleanup race condition when ZooKeeper session expiry ([#967](https://github.com/jubatus/jubatus/issues/967), [#998](https://github.com/jubatus/jubatus/issues/998))
+    * Fix IDL files missing from installation ([#1009](https://github.com/jubatus/jubatus/issues/1009), [#1010](https://github.com/jubatus/jubatus/issues/1010))
+    * Fix C++ client tests not working ([#959](https://github.com/jubatus/jubatus/issues/959), [#1018](https://github.com/jubatus/jubatus/issues/1018))
+    * Fix RPM packages does not declare clear version dependency ([#933](https://github.com/jubatus/jubatus/issues/933), [#1001](https://github.com/jubatus/jubatus/issues/1001))
+    * Fix RPM packages to correctly generate debuginfo packages ([#970](https://github.com/jubatus/jubatus/issues/970), [#1000](https://github.com/jubatus/jubatus/issues/1000))
+
 Release 0.7.2 - 2015/04/27
 --------------------------
 
