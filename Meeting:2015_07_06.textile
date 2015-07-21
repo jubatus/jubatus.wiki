@@ -1,7 +1,7 @@
 h2. Development Team Meeting
 
 * Date & Time: 2015-07-06 14:00-15:00
-* Location: Online
+* Location: NTT Software Office
 * Attendees: @torash, @TkrUdagawa, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
@@ -29,3 +29,4 @@ h3. Discussion
 
 h3. Action Items
 
+* 次回: 7/21(火)
