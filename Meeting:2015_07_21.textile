@@ -27,5 +27,7 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
+* 次回: 7/27(月)
+
 h3. Action Items
 
