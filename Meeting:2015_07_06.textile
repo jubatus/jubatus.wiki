@@ -1,6 +1,6 @@
 h2. Development Team Meeting
 
-* Date & Time: 2015-07-０６ 14:00-15:00
+* Date & Time: 2015-07-06 14:00-15:00
 * Location: Online
 * Attendees: @torash, @TkrUdagawa, @rimms, @kmaehashi
 
