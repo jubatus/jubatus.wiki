@@ -25,6 +25,7 @@ h3. Issues & Pull-Requests
 
 h3. Discussion
 
-* 次回: 
+* 次回: 2015/08/17(月) 14:00-
+** 8/10(月) はスキップ
 
 h3. Action Items
