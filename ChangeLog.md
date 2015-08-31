@@ -1,3 +1,17 @@
+Release 0.8.2 - 2015/08/31
+--------------------------
+
+* Improvements
+    * Add Dockerfile ([#904](https://github.com/jubatus/jubatus/issues/904))
+    * Support add aggregator in jenerator ([#1022](https://github.com/jubatus/jubatus/issues/1022), [#1040](https://github.com/jubatus/jubatus/issues/1040))
+    * Migrate ux-trie packaging from Google Code to GitHub ([#1037](https://github.com/jubatus/jubatus/issues/1037))
+
+* Bug fixes
+    * Fix proxies incorrectly create negative cache ([#1035](https://github.com/jubatus/jubatus/issues/1035), [#1036](https://github.com/jubatus/jubatus/issues/1036))
+    * Fix save RPC creating empty file when empty ID is given ([#1038](https://github.com/jubatus/jubatus/issues/1038), [#1039](https://github.com/jubatus/jubatus/issues/1039))
+    * clustering: fix ID conflict in distributed mode ([#1041](https://github.com/jubatus/jubatus/issues/1041))
+    * Fix C++ client test conditions ([#1019](https://github.com/jubatus/jubatus/issues/1019), [#1034](https://github.com/jubatus/jubatus/issues/1034))
+
 Release 0.8.1 - 2015/07/27
 --------------------------
 
@@ -187,13 +201,13 @@ Release 0.6.0 - 2014/06/23
 Release 0.5.4 - 2014/04/28
 --------------------------
 
-* New Features  
+* New Features
     * clustering: Add clear RPC method ([#579](https://github.com/jubatus/jubatus/issues/579))
-* Improvements  
+* Improvements
     * server: Fix loading order of plugin ([#743](https://github.com/jubatus/jubatus/issues/743))
     * server: Result of get_status RPC now contains absolute path ([#749](https://github.com/jubatus/jubatus/issues/749))
     * clustering: Remove unneeded debug code([#671](https://github.com/jubatus/jubatus/issues/671))
-* Bug fixes  
+* Bug fixes
     * server: Linear mixer did not terminated in correct order ([#732](https://github.com/jubatus/jubatus/issues/732))
     * clustering: Fix forgetting factor's behavior ([#704](https://github.com/jubatus/jubatus/issues/704))
 
@@ -281,43 +295,44 @@ Release 0.5.0 - 2013/11/22
 --------------------------
 
 * New machine learning service
-    * Distributed Nearest Neighbor (jubanearest_neighbor)
-    * Distributed Clustering (jubaclustering)
-
-* New Features
-    * Load model data on server startup ([#222](https://github.com/jubatus/jubatus/issues/222), [#65](https://github.com/jubatus/jubatus/issues/65))
-    * Binary feature in datum ([#137](https://github.com/jubatus/jubatus/issues/137), [#473](https://github.com/jubatus/jubatus/issues/473))
-    * Provide jubadump command ([#178](https://github.com/jubatus/jubatus/issues/178))
+100 2    * Distributed Nearest Neighbor (jubanearest_neighbor)
+38    * Distributed Clustering (jubaclustering)
+94
+  * New Features
+100     * Load model data on server startup ([#222](https://github.com/jubatus/jubatus/issues/222), [#65](https://github.com/jubatus/jubatus/issues/65))
+23    * Binary feature in datum ([#137](https://github.com/jubatus/jubatus/issues/137), [#473](https://github.com/jubatus/jubatus/issues/473))
+894    * Provide jubadump command ([#178](https://github.com/jubatus/jubatus/issues/178))
 
       * https://github.com/jubatus/jubadump
 
 * Backward Incompatible Changes
-    * New model data format ([#400](https://github.com/jubatus/jubatus/issues/400), [#475](https://github.com/jubatus/jubatus/issues/475))
-    * Rename jubakeeper to jubaproxy ([#260](https://github.com/jubatus/jubatus/issues/260), [#451](https://github.com/jubatus/jubatus/issues/451))
-    * Unify config parameter name to "hash_num", old names were bit_num, bitnum and lsh_num ([#446](https://github.com/jubatus/jubatus/issues/446), [#454](https://github.com/jubatus/jubatus/issues/454))
-    * New client interface
+     * New model data format ([#400](https://github.com/jubatus/jubatus/issues/400), [#475](https://github.com/jubatus/jubatus/issues/475))
+ 0    * Rename jubakeeper to jubaproxy ([#260](https://github.com/jubatus/jubatus/issues/260), [#451](https://github.com/jubatus/jubatus/issues/451))
+      * Unify config parameter name to "hash_num", old names were bit_num, bitnum and lsh_num ([#446](https://github.com/jubatus/jubatus/issues/446), [#454](https://github.com/jubatus/jubatus/issues/454))
+     * New client interface
 
-* Improvements
-    * Replace re2 with oniguruma regular expression library ([#361](https://github.com/jubatus/jubatus/issues/361), [#465](https://github.com/jubatus/jubatus/issues/465), [#471](https://github.com/jubatus/jubatus/issues/471), [#494](https://github.com/jubatus/jubatus/issues/494))
-    * Remove pficommon dependency ([#467](https://github.com/jubatus/jubatus/issues/467))
-    * Activate options for distributed mode in standalone mode ([#445](https://github.com/jubatus/jubatus/issues/445))
-    * Report redundant configuration as error ([#484](https://github.com/jubatus/jubatus/issues/484), [#489](https://github.com/jubatus/jubatus/issues/489))
-    * Optional configuration ([#134](https://github.com/jubatus/jubatus/issues/134), [#491](https://github.com/jubatus/jubatus/issues/491))
-    * Action that actor node is deleted from zookeeper should means server shutdown ([#492](https://github.com/jubatus/jubatus/issues/492), [#499](https://github.com/jubatus/jubatus/issues/499))
-    * Show cause of error when MIX is failed ([#478](https://github.com/jubatus/jubatus/issues/478))
-    * Stop loading invalid model file ([#468](https://github.com/jubatus/jubatus/issues/468))
-    * Output logs that server was stopped by signal ([#505](https://github.com/jubatus/jubatus/issues/505), [#515](https://github.com/jubatus/jubatus/issues/515))
-    * Jubatus servers should be terminated gracefully when ZK session expired ([#504](https://github.com/jubatus/jubatus/issues/504), [#519](https://github.com/jubatus/jubatus/issues/519))
-    * Do not install proxy related headers when disabled zookeeper built ([#517](https://github.com/jubatus/jubatus/issues/517), [#526](https://github.com/jubatus/jubatus/issues/526))
-    * jenerator ([#174](https://github.com/jubatus/jubatus/issues/174), [#205](https://github.com/jubatus/jubatus/issues/205), [#306](https://github.com/jubatus/jubatus/issues/306), [#357](https://github.com/jubatus/jubatus/issues/357), [#359](https://github.com/jubatus/jubatus/issues/359), [#378](https://github.com/jubatus/jubatus/issues/378), [#399](https://github.com/jubatus/jubatus/issues/399), [#402](https://github.com/jubatus/jubatus/issues/402), [#431](https://github.com/jubatus/jubatus/issues/431), [#432](https://github.com/jubatus/jubatus/issues/432), [#434](https://github.com/jubatus/jubatus/issues/434), [#453](https://github.com/jubatus/jubatus/issues/453), [#456](https://github.com/jubatus/jubatus/issues/456), [#466](https://github.com/jubatus/jubatus/issues/466), [#501](https://github.com/jubatus/jubatus/issues/501))
-    * [#412](https://github.com/jubatus/jubatus/issues/412), [#450](https://github.com/jubatus/jubatus/issues/450), [#447](https://github.com/jubatus/jubatus/issues/447), [#438](https://github.com/jubatus/jubatus/issues/438), [#426](https://github.com/jubatus/jubatus/issues/426)
-
+0 * Improvements
+ 1    * Replace re2 with oniguruma regular expression library ([#361](https://github.com/jubatus/jubatus/issues/361), [#465](https://github.com/jubatus/jubatus/issues/465), [#471](https://github.com/jubatus/jubatus/issues/471), [#494](https://github.com/jubatus/jubatus/issues/494))
+07    * Remove pficommon dependency ([#467](https://github.com/jubatus/jubatus/issues/467))
+6    * Activate options for distributed mode in standalone mode ([#445](https://github.com/jubatus/jubatus/issues/445))
+0      * Report redundant configuration as error ([#484](https://github.com/jubatus/jubatus/issues/484), [#489](https://github.com/jubatus/jubatus/issues/489))
+      * Optional configuration ([#134](https://github.com/jubatus/jubatus/issues/134), [#491](https://github.com/jubatus/jubatus/issues/491))
+      * Action that actor node is deleted from zookeeper should means server shutdown ([#492](https://github.com/jubatus/jubatus/issues/492), [#499](https://github.com/jubatus/jubatus/issues/499))
+0    * Show cause of error when MIX is failed ([#478](https://github.com/jubatus/jubatus/issues/478))
+     * Stop loading invalid model file ([#468](https://github.com/jubatus/jubatus/issues/468))
+     * Output logs that server was stopped by signal ([#505](https://github.com/jubatus/jubatus/issues/505), [#515](https://github.com/jubatus/jubatus/issues/515))
+0:    * Jubatus servers should be terminated gracefully when ZK session expired ([#504](https://github.com/jubatus/jubatus/issues/504), [#519](https://github.com/jubatus/jubatus/issues/519))
+00    * Do not install proxy related headers when disabled zookeeper built ([#517](https://github.com/jubatus/jubatus/issues/517), [#526](https://github.com/jubatus/jubatus/issues/526))
+:02  0:00:0    * jenerator ([#174](https://github.com/jubatus/jubatus/issues/174), [#205](https://github.com/jubatus/jubatus/issues/205), [#306](https://github.com/jubatus/jubatus/issues/306), [#357](https://github.com/jubatus/jubatus/issues/357), [#359](https://github.com/jubatus/jubatus/issues/359), [#378](https://github.com/jubatus/jubatus/issues/378), [#399](https://github.com/jubatus/jubatus/issues/399), [#402](https://github.com/jubatus/jubatus/issues/402), [#431](https://github.com/jubatus/jubatus/issues/431), [#432](https://github.com/jubatus/jubatus/issues/432), [#434](https://github.com/jubatus/jubatus/issues/434), [#453](https://github.com/jubatus/jubatus/issues/453), [#456](https://github.com/jubatus/jubatus/issues/456), [#466](https://github.com/jubatus/jubatus/issues/466), [#501](https://github.com/jubatus/jubatus/issues/501))
+2 -    * [#412](https://github.com/jubatus/jubatus/issues/412), [#450](https://github.com/jubatus/jubatus/issues/450), [#447](https://github.com/jubatus/jubatus/issues/447), [#438](https://github.com/jubatus/jubatus/issues/438), [#426](https://github.com/jubatus/jubatus/issues/426)
+-
 * Bugfix
-    * Make complete_row not weight similarities ([#413](https://github.com/jubatus/jubatus/issues/413), [#452](https://github.com/jubatus/jubatus/issues/452))
-    * Fix corrupted DLOG output in zk::remove ([#423](https://github.com/jubatus/jubatus/issues/423), [#424](https://github.com/jubatus/jubatus/issues/424))
-    * C++ client round down the timeout ([#269](https://github.com/jubatus/jubatus/issues/269))
-    * Fix invalid use of iterator in inverted_index_storage ([#498](https://github.com/jubatus/jubatus/issues/498))
-    * Check if a plugin dose not return null ([#44](https://github.com/jubatus/jubatus/issues/44)
+:    * Make complete_row not weight similarities ([#413](https://github.com/jubatus/jubatus/issues/413), [#452](https://github.com/jubatus/jubatus/issues/452))
+--    * Fix corrupted DLOG output in zk::remove ([#423](https://github.com/jubatus/jubatus/issues/423), [#424](https://github.com/jubatus/jubatus/issues/424))
+:-    * C++ client round down the timeout ([#269](https://github.com/jubatus/jubatus/issues/269))
+- 8    * Fix invalid use of iterator in inverted_index_storage ([#498](https://github.com/jubatus/jubatus/issues/498))
+59    * Check if a plugin dose not return null ([#44](https://github.com/jubatus/jubatus/issues/44)
+49
 
 
 Release 0.4.5 - 2013/07/22
