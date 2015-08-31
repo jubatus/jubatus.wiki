@@ -10,7 +10,7 @@ We are testing Jubatus under the following version of libraries.
 .. _oniguruma: http://www.geocities.jp/kosako3/oniguruma/index.html
 .. _re2: http://code.google.com/p/re2/
 .. _mecab: http://code.google.com/p/mecab/
-.. _ux-trie: http://code.google.com/p/ux-trie/
+.. _ux-trie: https://github.com/hillbig/ux-trie
 .. _ZooKeeper: http://zookeeper.apache.org/
 
 .. _commit-d44b82: https://github.com/pfi/pficommon/commit/d44b82d315ecde6a713b801e81b1d7ad603539ec
@@ -24,7 +24,9 @@ We are testing Jubatus under the following version of libraries.
 +=========+===============+==========+===============+======================+==========+=========+==============+==========+==========+==========+============+==========================+
 | develop | develop       | 0.5.9    | develop       | develop              | 0.10.0   | \-      | 5.9.6        | 20150601 | 0.996    | 0.1.9    | 3.4.6      | \-                       |
 +---------+---------------+          +---------------+----------------------+          +         +              +          +          +          +            +                          +
-| 0.8.1   | 0.2.1         |          | 0.4.5         | 0.4.4                |          |         |              |          |          |          |            |                          |
+| 0.8.2   | 0.2.2         |          | 0.4.5         | 0.4.4                |          |         |              |          |          |          |            |                          |
++---------+---------------+          +               +                      +          +         +              +          +          +          +            +                          +
+| 0.8.1   | 0.2.1         |          |               |                      |          |         |              |          |          |          |            |                          |
 +---------+---------------+          +               +                      +          +         +              +          +          +          +            +                          +
 | 0.8.0   | 0.2.0         |          |               |                      |          |         |              |          |          |          |            |                          |
 +---------+---------------+          +               +                      +          +         +--------------+----------+          +          +            +                          +
