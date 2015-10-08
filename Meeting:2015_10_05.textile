@@ -1,14 +1,14 @@
 h2. Development Team Meeting
 
-* Date & Time: 2015-09-28 14:00-15:00
+* Date & Time: 2015-10-05 14:00-15:00
 * Location: NTT Software Office
 * Attendees: @torash, @TkrUdagawa, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
 
 * 0.8.4 リリース
-** コードフリーズ: 
-** リリース: 
+** コードフリーズ: 10/22(木)
+** リリース: 10/26(月)
 
 h3. Status of Action Items from Last Week
 
@@ -19,9 +19,13 @@ h3. Issues & Pull-Requests
 * 毎週の棚卸し (前回打合せからの差分)
 ** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc
 
+* リリース後の棚卸し
+
+* 中期リリース計画について
+
 * 今回リリースがターゲットとなっている Issue & Pull-Request
-** "jubatus":https://github.com/jubatus/jubatus/milestones/0.8.3
-** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.2.3
+** "jubatus":https://github.com/jubatus/jubatus/milestones/0.8.4
+** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.2.4
 
 h3. Discussion
 
