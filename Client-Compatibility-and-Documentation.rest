@@ -2,6 +2,7 @@ Each Jubatus versions are compatible with the following versions of the client l
 You can also download the HTML documentation (snapshot of the website) for the version.
 
 .. _Online: http://jubat.us/
+.. _0.8.3: https://github.com/jubatus/jubatus.github.com/archive/c3585692ca3a8fa4e0e3a0488df1f2e62c75190a.tar.gz
 .. _0.8.2: https://github.com/jubatus/jubatus.github.com/archive/36504c696ccb895f424b99eb14c20abf4afa13e1.tar.gz
 .. _0.8.1: https://github.com/jubatus/jubatus.github.com/archive/73bd119715ec25891dd98c23cbbe1cf1a59851c9.tar.gz
 .. _0.8.0: https://github.com/jubatus/jubatus.github.com/archive/dcaf50ad7de8e70b7ccd8d336418b689c8011eb3.tar.gz
@@ -35,7 +36,9 @@ You can also download the HTML documentation (snapshot of the website) for the v
 |  Jubatus  +----------+----------+----------+----------+  Documentation  |
 |           |  Python  |   Ruby   |   Java   |    Go    |                 |
 +===========+==========+==========+==========+==========+=================+
-| 0.8.3     | 0.8.2    | 0.8.0    | 0.8.0    | 0.8.0    | Online_         |
+| 0.8.4     | 0.8.2    | 0.8.0    | 0.8.0    | 0.8.0    | Online_         |
++-----------+          +          +          +          +-----------------+
+| 0.8.3     |          |          |          |          | 0.8.3_          |
 +-----------+          +          +          +          +-----------------+
 | 0.8.2     |          |          |          |          | 0.8.2_          |
 +-----------+----------+          +          +          +-----------------+
