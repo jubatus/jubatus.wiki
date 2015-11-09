@@ -1,44 +1,52 @@
 # ログ出力ポリシ
 
-google-glog を利用してログを出力する。
+log4cxx を利用してログを出力する。
 
 ## 出力形式
 
-起動時のオプションにより、以下の2つが選択可能である。
+* Jubatus のログは log4cxx の設定 (起動時のコマンドラインオプション ``--log_config`` で指定された XML ファイル) に従って出力される。
+  設定が指定されない場合は標準出力に出力される。
+  * サンプルの log4cxx 設定ファイルは $JUBATUS_HOME/share/jubatus/example/log/log4cxx.xml にインストールされている。内容は以下の通り。
+  * 設定ファイル中では、${JUBATUS_PROCESS}, ${JUBATUS_HOST}, ${JUBATUS_PORT}, ${JUBATUS_PID} の 4 つがファイル名のパラメタとして利用できる。
 
-1. 標準エラー出力 (ログディレクトリが `-l` で指定されなかった場合、空文字が指定された場合)
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE log4j:configuration SYSTEM "log4j.dtd">
+<log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/" >
 
-2. ファイル出力
+  <appender name="stdout" class="org.apache.log4j.ConsoleAppender">
+    <param name="Target" value="System.out" />
+    <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d %X{tid} %-5p [%F:%L] %m%n" />
+    </layout>
+  </appender>
 
-  * 全てのログファイルは、`-l` で指定されたログディレクトリ以下に作成される。
+  <appender name="file" class="org.apache.log4j.FileAppender">
+    <param name="File" value="${JUBATUS_PROCESS}.${JUBATUS_HOST}_${JUBATUS_PORT}.jubatus.log.${JUBATUS_PID}" />
+    <param name="Append" value="true" />
+    <layout class="org.apache.log4j.PatternLayout">
+      <param name="ConversionPattern" value="%d %X{tid} %-5p [%F:%L] %m%n" />
+    </layout>
+  </appender>
 
-  * 出力ファイル名は以下の形式とする。(`google::SetLogDestination` 指定)
+  <root>
+    <priority value="info" />
+    <!-- <appender-ref ref="stdout" /> -->
+    <appender-ref ref="file" />
+  </root>
 
-        [プロセス名].[IP]_[ポート番号].[name].log.[YYYYMMDD-hhmmss].[pid]
+</log4j:configuration>
+```
 
-      * _[name]_ が 空の場合は、 `[name].` は付与しない。
-      * _[YYYYMMDD-hhmmss]_ と _[pid]_ は google-glog により自動的に付与される。
-
-  * 最新のログファイルへのシンボリックリンク名は以下の形式とする。(`google::SetLogSymlink` 指定)
-
-        [プロセス名].[IP]_[ポート].[pid].[ServerityName]
-
-    * _[ServerityName]_ はコマンドラインで指定したログレベル(後述)である。
-    * ポートの衝突が起きた際に、シンボリックリンクが起動失敗したプロセスに向いてしまうので、 _[pid]_ を設定する。
-
-  * ZooKeeper のクライアントの出力ファイル名は以下の形式とする。
-
-        [プロセス名].[IP]_[ポート番号].zklog.[pid]
-          
-    * _[IP]_ と _[ポート番号]_ は、Zookeeper に登録されているものとする。
-
-なお、将来的には fluentd に出力できるようにすることを想定。(`LogSink` を利用)
+* ZooKeeper クライアントのログは、起動時のコマンドラインオプション ``-l`` で指定されたディレクトリに、ファイル名 ``[プロセス名].[IP]_[ポート番号].zklog.[pid]`` で出力する。
+  ただし、 ``_[IP]_`` と ``_[ポート番号]_`` は、Zookeeper に登録されているものが使用される。
 
 ## ログレベル
 
-* デフォルトではすべてのログを LOG() を出力する。DLOG() は出力しない。
-* `--enable-debug` でビルドされた場合は、DLOG() も出力する。
-* 実行時に `-e` で指定したログレベル未満のログは出力しない。デフォルト値は INFO (0) であり、全レベルのログを出力する。
+* LOG(FATAL), LOG(ERROR), LOG(WARN), LOG(INFO), LOG(DEBUG), LOG(TRACE) の 6 レベルがある。
+  * INFO レベル未満のログはコンパイル時に取り払われる。ただし、 `--enable-debug` でビルドされた場合は全てのログが出力される。
+  * DLOG() は deprecated (google-glog の名残)。LOG(DEBUG) 相当で動作する。
+* 出力するログレベルは log4cxx の設定に準じる。
 
 ## 出力内容
 
@@ -51,6 +59,8 @@ google-glog を利用してログを出力する。
 * 必ず出力する内容
     * どの終了処理内で終了したか
     * なぜ終了するのか
+
+FATAL ログは出力 = 即 abort となる点に注意。(Jubatus 独自仕様)
 
 ### ERROR
 
@@ -115,7 +125,3 @@ google-glog を利用してログを出力する。
         * keeper からの server へのリクエスト
         * mix
         * graph エンジン内のレプリカ作成
-
-## 参考情報
-
-* glogについて: https://gist.github.com/3930022
