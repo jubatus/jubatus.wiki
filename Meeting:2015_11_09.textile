@@ -21,7 +21,11 @@ h3. Issues & Pull-Requests
 
 * リリース後の棚卸し
 
-* ポリシー見直しについて
+* ポリシー見直しについて(コミュニティ) 審議
+
+* ポリシー見直しについて(開発ポリシー) 結果の共有
+** https://github.com/jubatus/jubatus/wiki/Jubatus-Developer's-Guide-%28ja%29
+** https://github.com/jubatus/jubatus/wiki/Logging-policy-%28ja%29
 
 * CLA について
 
