@@ -1,7 +1,7 @@
 h2. Development Team Meeting
 
-* Date & Time: 2015-11-09 14:00-15:00
-* Location: NTT Software Office
+* Date & Time: 2015-11-09 13:15-14:00
+* Location: Telephone Conference
 * Attendees: @yukimori, @torash, @TkrUdagawa, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
