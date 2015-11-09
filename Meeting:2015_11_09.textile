@@ -22,16 +22,23 @@ h3. Issues & Pull-Requests
 * リリース後の棚卸し
 
 * ポリシー見直しについて(コミュニティ) 審議
+** 次回までにコメント(各自)
 
 * ポリシー見直しについて(開発ポリシー) 結果の共有
 ** https://github.com/jubatus/jubatus/wiki/Jubatus-Developer's-Guide-%28ja%29
 ** https://github.com/jubatus/jubatus/wiki/Logging-policy-%28ja%29
+** 次回までにコメント(各自)
 
 * CLA について
+** 専用メールアドレスを作成して運用
 
 * 今回リリースがターゲットとなっている Issue & Pull-Request
 ** "jubatus":https://github.com/jubatus/jubatus/milestones/0.8.5
 ** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.2.5
+
+* 今月の打ち合わせ予定
+** 9/16(月) 14:00- @ NTTソフト 
+** 9/24(火) 15:00- @ NTTソフト(+電話会議)
 
 h3. Discussion
 
