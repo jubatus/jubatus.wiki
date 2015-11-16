@@ -30,7 +30,7 @@ h3. Issues & Pull-Requests
 ** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.2.5
 
 * 次回打ち合わせ予定
-** 9/24(火) 15:00- @ NTTソフト(+電話会議)
+** 11/24(火) 15:00- @ NTTソフト(+電話会議)
 
 h3. Discussion
 
