@@ -16,7 +16,6 @@ For Developers and Contributors
     - [[General|Policy:General (ja)]]
     - [[Issue|Policy:Issue (ja)]]
     - [[Pull-Request|Policy:Pull Request (ja)]]
-    - [[Reviewers|Policy:Reviewers (ja)]]
     - [[Documentation|Policy:Documentation (ja)]]
 - Development Policy
     - [[Jubatus Developer's Guide (Japanese)|Jubatus-Developer's-Guide-(ja)]]
