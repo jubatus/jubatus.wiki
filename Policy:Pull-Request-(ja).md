@@ -4,7 +4,7 @@ Pull-Request の取扱いについて定める。なお、Pull-Request には Is
 
 ## マージの判断
 
-- Pull-Request はレビュアー([各領域の担当者](./Policy:Reviewers (ja\))) 1 名の LGTM コメントをもってマージ可能とする (設定されたマイルストーンに合わせた時期にマージする)。
+- Pull-Request はレビュアー 1 名の LGTM コメントをもってマージ可能とする (設定されたマイルストーンに合わせた時期にマージする)。
 - レビュアーの判断で以下のいずれかを選択する。
   - マージを行う (LGTM)
   - マージを行った後、レビュアーの責任で修正する (LGTM)
@@ -19,8 +19,7 @@ Pull-Request の取扱いについて定める。なお、Pull-Request には Is
 - 全体
   - 全体の戦略/方針に照らして、必要な機能であるか
   - コミットログが適切か (issueの場合は番号が #NN 形式で入っていること) 
-  - pull-request 先のブランチは適切か
-		- master ブランチのバージョンが X.Y.Z のときの X.(Y+1).0 へのマージに対して、develop (X.Y.(Z+1)) にも適用すべき bug-fix が含まれていないか
+  - pull-request 先のブランチは適切か (developであるか)
   - 第三者権利の侵害はないか (注1)
 
 - 品質
@@ -48,3 +47,4 @@ Pull-Request の取扱いについて定める。なお、Pull-Request には Is
 
 (注1) 第三者権利の侵害が疑われる場合、例えマージ後であっても予告なく該当部分の除外を行う可能性がある。 
 (注2) 個別観点は、各リリースで行う振り返りのプロセスから適宜抽出して追加することで、発生しがちな問題を共有して再発を防止する。cf.  [Scalaのレビュー観点](https://github.com/scala/scala/wiki/Pull-Request-Policy), [Hadoopのレビュー観点](http://wiki.apache.org/hadoop/CodeReviewChecklist)
+
