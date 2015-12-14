@@ -19,14 +19,14 @@
   1. 公式サポート環境を用意する
   2. バイナリパッケージをインストールする
     - RHEL の場合は jubatus-devel を一緒にインストールする
-  3. 開発用の環境設定ファイルを用意する (どこにおいてもよいが、ここでは ~/.jubatus-devel.profile とする)
-  4. jubatus/jubatus-core などを開発する前に環境設定ファイルを読み込む開発する
-    - Ubuntu の場合: source /opt/jubatus/profile; source ~/.jubatus-devel.profile
-    - RHEL の場合: source ~/.jubatus-devel.profile
+  3. 開発用の環境設定ファイル(以下参照)を用意する (どこにおいてもよいが、ここでは ~/.jubatus-devel.profile とする)
+  4. jubatus/jubatus-core などのビルドを行う前に環境設定ファイルを読み込む
+    - Ubuntu の場合: `source /opt/jubatus/profile; source ~/.jubatus-devel.profile`
+    - RHEL の場合: `source ~/.jubatus-devel.profile`
   5. jubatus/jubatus-core を configure する際に --prefix=${JUBATUS_HOME} とする
-    - 例: ./waf configure --prefix=${JUBATUS_HOME} --enable-zookeeper && ./waf install
-  6. このようにすることで、開発に必要なライブラリはバイナリパッケージ由来のファイルを参照しつつ、上書きしたいもの (自身で改造した部分) だけ ${JUBATUS_HOME} (/tmp/jubatus) にインストールしたファイルで上書きすることができる
-    - ただしヘッダファイルを削除する場合、ライブラリの構成を変える場合などは工夫が必要
+    - 例: `./waf configure --prefix=${JUBATUS_HOME} --enable-zookeeper && ./waf install`
+  6. このようにすることで、開発に必要なライブラリはバイナリパッケージ由来のファイル (Ubuntu であれば /opt/jubatus 配下、RHEL　であれば /usr 配下)を参照しつつ、上書きしたいもの (自身で改造した部分) だけ `${JUBATUS_HOME} (/tmp/jubatus)` にインストールしたファイルで上書きすることができる
+    - ただしヘッダファイルを削除する場合やライブラリの構成を変える場合などは、少し工夫が必要
 
 ```sh
 # 開発用の環境設定ファイルを作成する
