@@ -1,0 +1,32 @@
+h2. Development Team Meeting
+
+* Date & Time: 2015-12-14 14:00-15:00
+* Location: NTT Software Office
+* Attendees: @torash, @TkrUdagawa, @rimms, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
+
+* 0.8.6 リリース
+** コードフリーズ: 12/21(月)
+** リリース: 12/24(木)
+
+h3. Status of Action Items from Last Week
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し (前回打合せからの差分)
+** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc
+
+* 今回リリースがターゲットとなっている Issue & Pull-Request
+** "jubatus":https://github.com/jubatus/jubatus/milestones/0.8.6
+** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.2.6
+
+* 次回打ち合わせ予定
+** 12/21(月) 14:00- @ NTTS
+
+h3. Discussion
+
+
+h3. Action Items
