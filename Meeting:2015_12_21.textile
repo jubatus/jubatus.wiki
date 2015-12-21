@@ -23,8 +23,10 @@ h3. Issues & Pull-Requests
 ** "jubatus":https://github.com/jubatus/jubatus/milestones/0.8.6
 ** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.2.6
 
+* もくもく会 2/27(土)
+
 * 次回打ち合わせ予定
-** TBD
+** 1/4(月) 週で調整
 
 h3. Discussion
 
