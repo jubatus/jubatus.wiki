@@ -1,0 +1,32 @@
+h2. Development Team Meeting
+
+* Date & Time: 2016-01-07 10:00-11:00
+* Location: NTT Software Office
+* Attendees: @torash, @TkrUdagawa, @rimms, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
+
+* 0.8.7 リリース
+** コードフリーズ: 
+** リリース: 
+
+h3. Status of Action Items from Last Week
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し (前回打合せからの差分)
+** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc
+
+* Issueの棚卸し
+
+* もくもく会
+
+* 次回打ち合わせ予定
+** 未定
+
+h3. Discussion
+
+
+h3. Action Items
