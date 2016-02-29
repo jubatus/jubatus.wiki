@@ -1,3 +1,22 @@
+Release 0.8.8 - 2016/02/29
+--------------------------
+
+* Improvements
+    * Support extracting base form in MeCab plugin ([#1074](https://github.com/jubatus/jubatus/issues/1074), [#1085](https://github.com/jubatus/jubatus/issues/1085))
+    * Compare configuration string semantically on load ([#1080](https://github.com/jubatus/jubatus/issues/1080), 1087)
+    * Add example configuration file for Recommender (inverted_index_euclid with unlearner) ([#1090](https://github.com/jubatus/jubatus/issues/1090))
+    * Fix email address of DEB package ([#1082](https://github.com/jubatus/jubatus/issues/1082), [#1088](https://github.com/jubatus/jubatus/issues/1088))
+
+* Bug fixes
+    * Fix printing logs multiple times after receiving SIGHUP ([#962](https://github.com/jubatus/jubatus/issues/962), [#1084](https://github.com/jubatus/jubatus/issues/1084), [#1086](https://github.com/jubatus/jubatus/issues/1086))
+
+Release 0.8.7 - 2016/01/25
+--------------------------
+
+* Improvements
+    * Add example configuration file for Recommender (MinHash with unlearner) ([#1077](https://github.com/jubatus/jubatus/issues/1077))
+    * Add example configuration file for Recommender and Anomaly (inverted_index_euclid) ([#1079](https://github.com/jubatus/jubatus/issues/1079))
+
 Release 0.8.6 - 2015/12/25
 --------------------------
 
