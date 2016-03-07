@@ -7,6 +7,8 @@ h2. Development Team Meeting
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
 
 * 0.8.9 リリース
+** コードフリーズ: 2016/3/24(木)
+** リリース: 2016/3/28(月)
 
 h3. Status of Action Items from Last Week
 
@@ -28,6 +30,7 @@ h3. Issues & Pull-Requests
 
 * 次回打ち合わせ予定
 ** 2016-03-14 14:00-15:00 @ NTT Software
+** 2016-03-23 14:00-15:00 @ Telephone Conference
 
 h3. Discussion
 
