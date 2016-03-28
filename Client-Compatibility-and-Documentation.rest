@@ -5,6 +5,7 @@ You can also download the HTML documentation (snapshot of the website) for the v
 You can also download the HTML documentation (snapshot of the website) for the version.
 
 .. _Online: http://jubat.us/
+.. _0.8.8: https://github.com/jubatus/jubatus.github.com/archive/16bff391f71b7158674b374194edf979f88e34d7.tar.gz
 .. _0.8.7: https://github.com/jubatus/jubatus.github.com/archive/413cfa7e7478fe65af10d5d9b33e5f02662e6ffd.tar.gz
 .. _0.8.6: https://github.com/jubatus/jubatus.github.com/archive/4ad6633cb3d21abe85726abd9a5e0184bfaee805.tar.gz
 .. _0.8.5: https://github.com/jubatus/jubatus.github.com/archive/8769367a6ad7be08b6657de6e4fa58ad2ec6ffdd.tar.gz
@@ -43,112 +44,11 @@ You can also download the HTML documentation (snapshot of the website) for the v
 |  Jubatus  +----------+----------+----------+----------+  Documentation  |
 |           |  Python  |   Ruby   |   Java   |    Go    |                 |
 +===========+==========+==========+==========+==========+=================+
-| 0.8.8     | 0.8.2    | 0.8.0    | 0.8.0    | 0.8.0    | Online_         |
+| 0.8.9     | 0.8.2    | 0.8.0    | 0.8.0    | 0.8.0    | Online_         |
++-----------+          +          +          +          +-----------------+
+| 0.8.8     |          |          |          |          | 0.8.8_          |
 +-----------+          +          +          +          +-----------------+
 | 0.8.7     |          |          |          |          | 0.8.7_          |
-+-----------+          +          +          +          +-----------------+
-| 0.8.6     |          |          |          |          | 0.8.6_          |
-+-----------+          +          +          +          +-----------------+
-| 0.8.5     |          |          |          |          | 0.8.5_          |
-+-----------+          +          +          +          +-----------------+
-| 0.8.4     |          |          |          |          | 0.8.4_          |
-+-----------+          +          +          +          +-----------------+
-| 0.8.3     |          |          |          |          | 0.8.3_          |
-+-----------+          +          +          +          +-----------------+
-| 0.8.2     |          |          |          |          | 0.8.2_          |
-+-----------+----------+          +          +          +-----------------+
-| 0.8.1     | 0.8.1    |          |          |          | 0.8.1_          |
-+-----------+----------+          +          +          +-----------------+
-| 0.8.0     | 0.8.0    |          |          |          | 0.8.0_          |
-+-----------+----------+----------+----------+----------+-----------------+
-| 0.7.2     | 0.7.1    | 0.7.1    | 0.7.1    | 0.7.1    | 0.7.2_          |
-+-----------+          +          +          +          +-----------------+
-| 0.7.1     |          |          |          |          | 0.7.1_          |
-+-----------+----------+----------+----------+----------+-----------------+
-| 0.7.0     | 0.7.0    | 0.7.0    | 0.7.0    | 0.7.0    | 0.7.0_          |
-+-----------+----------+----------+----------+----------+-----------------+
-| 0.6.6     | 0.6.1    | 0.6.2    | 0.6.1    | \-       | 0.6.6_          |
-+-----------+          +          +          +          +-----------------+
-| 0.6.5     |          |          |          |          | 0.6.5_          |
-+-----------+          +          +          +          +-----------------+
-| 0.6.4     |          +          +          |          | 0.6.4_          |
-+-----------+----------+----------+----------+          +-----------------+
-| 0.6.3     | 0.6.0    | 0.6.1    | 0.6.0    |          | 0.6.3_          |
-+-----------+          +          +          +          +-----------------+
-| 0.6.2     |          |          |          |          | 0.6.2_          |
-+-----------+          +          +          +          +-----------------+
-| 0.6.1     |          |          |          |          | 0.6.1_          |
-+-----------+          +----------+          +          +-----------------+
-| 0.6.0     |          | 0.6.0    |          |          | 0.6.0_          |
-+-----------+----------+----------+----------+          +-----------------+
-| 0.5.4     | 0.5.4    | 0.5.4    | 0.5.3    |          | 0.5.4_          |
-+-----------+----------+----------+----------+          +-----------------+
-| 0.5.3     | 0.5.2    | 0.5.3    | 0.5.2    |          | 0.5.3_          |
-+-----------+----------+----------+----------+          +-----------------+
-| 0.5.2     | 0.5.1    | 0.5.2    | 0.5.1    |          | 0.5.2_          |
-+-----------+          +          +          +          +-----------------+
-| 0.5.1     |          |          |          |          | 0.5.1_          |
-+-----------+----------+----------+----------+          +-----------------+
-| 0.5.0     | 0.5.0    | 0.5.1    | 0.5.0    |          | 0.5.0_          |
-+-----------+----------+----------+----------+          +-----------------+
-| 0.4.5     | 0.4.1    | 0.4.1    | 0.4.2    |          | 0.4.5_          |
-+-----------+          +          +          +          +-----------------+
-| 0.4.4     |          |          |          |          | 0.4.4_          |
-+-----------+          +          +          +          +-----------------+
-| 0.4.3     |          |          |          |          | 0.4.3_          |
-+-----------+          +          +          +          +-----------------+
-| 0.4.2     |          |          |          |          | 0.4.2_          |
-+-----------+----------+----------+----------+          +-----------------+
-| 0.4.1     | 0.4.0-p1 | 0.4.0    | 0.4.1    |          | 0.4.1_          |
-+-----------+          +          +----------+          +-----------------+
-| 0.4.0     |          |          | 0.4.0    |          | 0.4.0_          |
-+-----------+----------+----------+----------+          +-----------------+
-| 0.3.4     | 0.3.1-p1 | 0.1.0    | 0.3.2    |          | 0.3.4_          |
-+-----------+          +          +          +          +-----------------+
-| 0.3.3     |          |          |          |          | 0.3.3_          |
-+-----------+          +          +          +          +-----------------+
-| 0.3.2     |          |          |          |          | 0.3.2_          |
-+-----------+----------+----------+----------+----------+-----------------+
-
-Older client libraries are available via `our download site <http://download.jubat.us/>`_ (not supported).
-.. _0.8.6: https://github.com/jubatus/jubatus.github.com/archive/4ad6633cb3d21abe85726abd9a5e0184bfaee805.tar.gz
-.. _0.8.5: https://github.com/jubatus/jubatus.github.com/archive/8769367a6ad7be08b6657de6e4fa58ad2ec6ffdd.tar.gz
-.. _0.8.4: https://github.com/jubatus/jubatus.github.com/archive/c9f48b9f3ac17d640d6540a37a46ad49bf468723.tar.gz
-.. _0.8.3: https://github.com/jubatus/jubatus.github.com/archive/c3585692ca3a8fa4e0e3a0488df1f2e62c75190a.tar.gz
-.. _0.8.2: https://github.com/jubatus/jubatus.github.com/archive/36504c696ccb895f424b99eb14c20abf4afa13e1.tar.gz
-.. _0.8.1: https://github.com/jubatus/jubatus.github.com/archive/73bd119715ec25891dd98c23cbbe1cf1a59851c9.tar.gz
-.. _0.8.0: https://github.com/jubatus/jubatus.github.com/archive/dcaf50ad7de8e70b7ccd8d336418b689c8011eb3.tar.gz
-.. _0.7.2: https://github.com/jubatus/jubatus.github.com/archive/3807f40031af09d81bd04a8b18f4eac5ee7a6608.tar.gz
-.. _0.7.1: https://github.com/jubatus/jubatus.github.com/archive/900a172f2dd930942faf6fa1ad2d531e0cefa9db.tar.gz
-.. _0.7.0: https://github.com/jubatus/jubatus.github.com/archive/7b58de54475f2def7908c2fcf3226dd1b651b0ed.tar.gz
-.. _0.6.6: https://github.com/jubatus/jubatus.github.com/archive/f79bf0c1a23c1e6db73862d1350d4cfb76dda1ef.tar.gz
-.. _0.6.5: https://github.com/jubatus/jubatus.github.com/archive/52db404fde01c2264c7dc54513304f4f8388ef21.tar.gz
-.. _0.6.4: https://github.com/jubatus/jubatus.github.com/archive/20d8148e029197047e6544d0fbfdc76f94b00b57.tar.gz
-.. _0.6.3: https://github.com/jubatus/jubatus.github.com/archive/fb4b23d0d3bf82f4b73463f5c8944aad6c371a45.tar.gz
-.. _0.6.2: https://github.com/jubatus/jubatus.github.com/archive/2780145c02fb78e3915197466df7c1c4768318a0.tar.gz
-.. _0.6.1: https://github.com/jubatus/jubatus.github.com/archive/0f8c48ee01f5ad52eed9065413bcefcf8e91fd48.tar.gz
-.. _0.6.0: https://github.com/jubatus/jubatus.github.com/archive/00a90ae5df2a409423c02ffc314abce886738b02.tar.gz
-.. _0.5.4: https://github.com/jubatus/jubatus.github.com/archive/711ffe977cb947e2174998b3bc4a10e6d4568a79.tar.gz
-.. _0.5.3: https://github.com/jubatus/jubatus.github.com/archive/8abcdca06700dc33a6f6f8cb8722dbaa1aef8bab.tar.gz
-.. _0.5.2: https://github.com/jubatus/jubatus.github.com/archive/a7d45d700a4bcff3e471d9acc61f25a9c7b0b03f.tar.gz
-.. _0.5.1: https://github.com/jubatus/jubatus.github.com/archive/7bc7916df78a8415cdfba0c1237fbf4ee8bedb89.tar.gz
-.. _0.5.0: https://github.com/jubatus/jubatus.github.com/archive/8ff4ee549b3881963f75360cb6fff7be0d5707d2.tar.gz
-.. _0.4.5: https://github.com/jubatus/jubatus.github.com/archive/b84808210e0dc7fe0bc65770030833ed77346c6c.tar.gz
-.. _0.4.4: https://github.com/jubatus/jubatus.github.com/archive/69452ed1808c66737512cd276dd57c565a2cab96.tar.gz
-.. _0.4.3: https://github.com/jubatus/jubatus.github.com/archive/7590e78dcdddeba20fbfadd1a4f01d77dc524c7c.tar.gz
-.. _0.4.2: https://github.com/jubatus/jubatus.github.com/archive/f67658314cf1eb56076c9ce668f163910487ea97.tar.gz
-.. _0.4.1: https://github.com/jubatus/jubatus.github.com/archive/6c30e2eae99ccd5ee30dbba0dc391d05053fe2d8.tar.gz
-.. _0.4.0: https://github.com/jubatus/jubatus.github.com/archive/09e05d70259bc51ea7b13ca5d0b7e32f5decd665.tar.gz
-.. _0.3.4: https://github.com/jubatus/jubatus.github.com/archive/f20f6785d4b0eed0d9efd79c2e8e68fc1973622e.tar.gz
-.. _0.3.3: https://github.com/jubatus/jubatus.github.com/archive/f83807fbcdff3a27a76d153a8fa6cbfa76656884.tar.gz
-.. _0.3.2: https://github.com/jubatus/jubatus.github.com/archive/b6d4446fc445f94c3c9bfa2b8c61b853d4cee1da.tar.gz
-
-+-----------+----------+----------+----------+----------+-----------------+
-|           | Client                                    |                 |
-|  Jubatus  +----------+----------+----------+----------+  Documentation  |
-|           |  Python  |   Ruby   |   Java   |    Go    |                 |
-+===========+==========+==========+==========+==========+=================+
-| 0.8.7     | 0.8.2    | 0.8.0    | 0.8.0    | 0.8.0    | Online_         |
 +-----------+          +          +          +          +-----------------+
 | 0.8.6     |          |          |          |          | 0.8.6_          |
 +-----------+          +          +          +          +-----------------+
