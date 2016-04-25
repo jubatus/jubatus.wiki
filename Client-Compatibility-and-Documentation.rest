@@ -1,10 +1,8 @@
 Each Jubatus versions are compatible with the following versions of the client library.
 You can also download the HTML documentation (snapshot of the website) for the version.
 
-.. _Online: http://jubat.us/あEach Jubatus versions are compatible with the following versions of the client library.
-You can also download the HTML documentation (snapshot of the website) for the version.
-
 .. _Online: http://jubat.us/
+.. _0.8.9: https://github.com/jubatus/jubatus.github.com/archive/b75449f1e9cd80a80a0d28621bdeb16278fda790.tar.gz
 .. _0.8.8: https://github.com/jubatus/jubatus.github.com/archive/16bff391f71b7158674b374194edf979f88e34d7.tar.gz
 .. _0.8.7: https://github.com/jubatus/jubatus.github.com/archive/413cfa7e7478fe65af10d5d9b33e5f02662e6ffd.tar.gz
 .. _0.8.6: https://github.com/jubatus/jubatus.github.com/archive/4ad6633cb3d21abe85726abd9a5e0184bfaee805.tar.gz
@@ -44,7 +42,9 @@ You can also download the HTML documentation (snapshot of the website) for the v
 |  Jubatus  +----------+----------+----------+----------+  Documentation  |
 |           |  Python  |   Ruby   |   Java   |    Go    |                 |
 +===========+==========+==========+==========+==========+=================+
-| 0.8.9     | 0.8.2    | 0.8.0    | 0.8.0    | 0.8.0    | Online_         |
+| 0.9.0     | 0.9.0    | 0.9.0    | 0.9.0    | 0.9.0    | Online_         |
++-----------+----------+----------+----------+----------+-----------------+
+| 0.8.9     | 0.8.2    | 0.8.0    | 0.8.0    | 0.8.0    | 0.8.9_          |
 +-----------+          +          +          +          +-----------------+
 | 0.8.8     |          |          |          |          | 0.8.8_          |
 +-----------+          +          +          +          +-----------------+
@@ -113,4 +113,4 @@ You can also download the HTML documentation (snapshot of the website) for the v
 | 0.3.2     |          |          |          |          | 0.3.2_          |
 +-----------+----------+----------+----------+----------+-----------------+
 
-Older client libraries are available via `our download site <http://download.jubat.us/>`_ (not supported).
+Older client libraries are available via `our download sidownload.jubat.us/>`_ (not supported).
