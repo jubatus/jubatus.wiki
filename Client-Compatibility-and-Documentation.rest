@@ -113,7 +113,7 @@ You can also download the HTML documentation (snapshot of the website) for the v
 | 0.3.2     |          |          |          |          | 0.3.2_          |
 +-----------+----------+----------+----------+----------+-----------------+
 
-Older client libraries are available via `our download sidownload.jubat.us/>`_ (not supported).
+Older client libraries are available via `our download site <http://download.jubat.us/>`_ (not supported).
 
 Jubakit
 ===============
