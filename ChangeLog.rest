@@ -2,220 +2,220 @@ Release 0.9.0 - 2016/04/25
 --------------------------
 
 * New feature
-    * `jubakit <https://github.com/jubatus/jubakit>`_: Python module to easily evaluate precision of models (#1044)
+    * `jubakit <https://github.com/jubatus/jubakit>`_: Python module to easily evaluate precision of models (`#1044 <https://github.com/jubatus/jubatus/issues/1044>`_)
 
 * Changes to Supported Systems
-    * Ubuntu 14.04 LTS is now officially supported (#1071)
+    * Ubuntu 14.04 LTS is now officially supported (`#1071 <https://github.com/jubatus/jubatus/issues/1071>`_)
 
 * Improvements
-    * classifier: improve get_labels API to return number of trained instances (#1109)
-    * Add example configuration file for Nearest Neighbor (multi-threaded LSH) (#1111)
-    * Add example configuration file for Classifier (cosine / euclidean) (#1108)
-    * Add example configuration file for Recommender (euclid_lsh with unlearner) (#1108)
-    * Configuration in model is used when loading model file on startup (#1081, #1107)
-    * Improve compatibility with FreeBSD 9 (#1099)
-    * Update manpages (#1112)
-    * Code cleanup (#1102)
+    * classifier: improve get_labels API to return number of trained instances (`#1109 <https://github.com/jubatus/jubatus/issues/1109>`_)
+    * Add example configuration file for Nearest Neighbor (multi-threaded LSH) (`#1111 <https://github.com/jubatus/jubatus/issues/1111>`_)
+    * Add example configuration file for Classifier (cosine / euclidean) (`#1108 <https://github.com/jubatus/jubatus/issues/1108>`_)
+    * Add example configuration file for Recommender (euclid_lsh with unlearner) (`#1108 <https://github.com/jubatus/jubatus/issues/1108>`_)
+    * Configuration in model is used when loading model file on startup (`#1081 <https://github.com/jubatus/jubatus/issues/1081>`_, `#1107 <https://github.com/jubatus/jubatus/issues/1107>`_)
+    * Improve compatibility with FreeBSD 9 (`#1099 <https://github.com/jubatus/jubatus/issues/1099>`_)
+    * Update manpages (`#1112 <https://github.com/jubatus/jubatus/issues/1112>`_)
+    * Code cleanup (`#1102 <https://github.com/jubatus/jubatus/issues/1102>`_)
 
 * Bug fixes
-    * Fix jenerator test (#1103)
+    * Fix jenerator test (`#1103 <https://github.com/jubatus/jubatus/issues/1103>`_)
 
 Release 0.8.9 - 2016/03/28
 --------------------------
 
 * Improvements
-    * Support extracting specific part-of-speech in MeCab plugin (#1073, #1098)
-    * Improved proxy to log timeout errors (#1048, #1095)
+    * Support extracting specific part-of-speech in MeCab plugin (`#1073 <https://github.com/jubatus/jubatus/issues/1073>`_, `#1098 <https://github.com/jubatus/jubatus/issues/1098>`_)
+    * Improved proxy to log timeout errors (`#1048 <https://github.com/jubatus/jubatus/issues/1048>`_, `#1095 <https://github.com/jubatus/jubatus/issues/1095>`_)
 
 * Bug fixes
-    * Fix "jubactl -c save" not working (#1094)
+    * Fix "jubactl -c save" not working (`#1094 <https://github.com/jubatus/jubatus/issues/1094>`_)
 
 Release 0.8.8 - 2016/02/29
 --------------------------
 
 * Improvements
-    * Support extracting base form in MeCab plugin (#1074, #1085)
-    * Compare configuration string semantically on load (#1080, 1087)
-    * Add example configuration file for Recommender (inverted_index_euclid with unlearner) (#1090)
-    * Fix email address of DEB package (#1082, #1088)
+    * Support extracting base form in MeCab plugin (`#1074 <https://github.com/jubatus/jubatus/issues/1074>`_, `#1085 <https://github.com/jubatus/jubatus/issues/1085>`_)
+    * Compare configuration string semantically on load (`#1080 <https://github.com/jubatus/jubatus/issues/1080>`_, 1087)
+    * Add example configuration file for Recommender (inverted_index_euclid with unlearner) (`#1090 <https://github.com/jubatus/jubatus/issues/1090>`_)
+    * Fix email address of DEB package (`#1082 <https://github.com/jubatus/jubatus/issues/1082>`_, `#1088 <https://github.com/jubatus/jubatus/issues/1088>`_)
 
 * Bug fixes
-    * Fix printing logs multiple times after receiving SIGHUP (#962, #1084, #1086)
+    * Fix printing logs multiple times after receiving SIGHUP (`#962 <https://github.com/jubatus/jubatus/issues/962>`_, `#1084 <https://github.com/jubatus/jubatus/issues/1084>`_, `#1086 <https://github.com/jubatus/jubatus/issues/1086>`_)
 
 Release 0.8.7 - 2016/01/25
 --------------------------
 
 * Improvements
-    * Add example configuration file for Recommender (MinHash with unlearner) (#1077)
-    * Add example configuration file for Recommender and Anomaly (inverted_index_euclid) (#1079)
+    * Add example configuration file for Recommender (MinHash with unlearner) (`#1077 <https://github.com/jubatus/jubatus/issues/1077>`_)
+    * Add example configuration file for Recommender and Anomaly (inverted_index_euclid) (`#1079 <https://github.com/jubatus/jubatus/issues/1079>`_)
 
 Release 0.8.6 - 2015/12/25
 --------------------------
 
 * Improvements
-    * Support morpheme n-gram in mecab plugin (#1054, #1070)
+    * Support morpheme n-gram in mecab plugin (`#1054 <https://github.com/jubatus/jubatus/issues/1054>`_, `#1070 <https://github.com/jubatus/jubatus/issues/1070>`_)
 
 * Bug fixes
-    * Fix typos in exception and log messages (#1068, #1069)
+    * Fix typos in exception and log messages (`#1068 <https://github.com/jubatus/jubatus/issues/1068>`_, `#1069 <https://github.com/jubatus/jubatus/issues/1069>`_)
 
 Release 0.8.5 - 2015/11/30
 --------------------------
 
 * Improvements
-    * improve client tests to work on Python 3 (#1043, #1063)
-    * improve build script (#1064)
-    * recommender: fix typo of calc_similarity function name (#1065)
-    * recommender: add example config for LSH with unlearner (#1066)
-    * update man pages (#1067)
+    * improve client tests to work on Python 3 (`#1043 <https://github.com/jubatus/jubatus/issues/1043>`_, `#1063 <https://github.com/jubatus/jubatus/issues/1063>`_)
+    * improve build script (`#1064 <https://github.com/jubatus/jubatus/issues/1064>`_)
+    * recommender: fix typo of calc_similarity function name (`#1065 <https://github.com/jubatus/jubatus/issues/1065>`_)
+    * recommender: add example config for LSH with unlearner (`#1066 <https://github.com/jubatus/jubatus/issues/1066>`_)
+    * update man pages (`#1067 <https://github.com/jubatus/jubatus/issues/1067>`_)
 
 * Bug fixes
-    * Fix RPM package errors (#1059, #1060, #1061, #1062)
+    * Fix RPM package errors (`#1059 <https://github.com/jubatus/jubatus/issues/1059>`_, `#1060 <https://github.com/jubatus/jubatus/issues/1060>`_, `#1061 <https://github.com/jubatus/jubatus/issues/1061>`_, `#1062 <https://github.com/jubatus/jubatus/issues/1062>`_)
 
 Release 0.8.4 - 2015/10/26
 --------------------------
 
 * Improvements
-    * nearest_neighbor: improve analysis methods performance by eliminating giant lock (#1051)
+    * nearest_neighbor: improve analysis methods performance by eliminating giant lock (`#1051 <https://github.com/jubatus/jubatus/issues/1051>`_)
 
 * Bug fixes
-    * Fix loading model files via command line option not working (#1055, #1057)
+    * Fix loading model files via command line option not working (`#1055 <https://github.com/jubatus/jubatus/issues/1055>`_, `#1057 <https://github.com/jubatus/jubatus/issues/1057>`_)
 
 Release 0.8.3 - 2015/09/28
 --------------------------
 
 * Improvements
-    * clustering: add seed option to example configuration files (#1047)
-    * Fix packaging tools to use new oniguruma URL (#1045, #1046)
+    * clustering: add seed option to example configuration files (`#1047 <https://github.com/jubatus/jubatus/issues/1047>`_)
+    * Fix packaging tools to use new oniguruma URL (`#1045 <https://github.com/jubatus/jubatus/issues/1045>`_, `#1046 <https://github.com/jubatus/jubatus/issues/1046>`_)
 
 * Bug fixes
-    * nearest_neighbor: fix argument type (#1042, #1049, #1050)
+    * nearest_neighbor: fix argument type (`#1042 <https://github.com/jubatus/jubatus/issues/1042>`_, `#1049 <https://github.com/jubatus/jubatus/issues/1049>`_, `#1050 <https://github.com/jubatus/jubatus/issues/1050>`_)
 
 Release 0.8.2 - 2015/08/31
 --------------------------
 
 * Improvements
-    * Add Dockerfile (#904)
-    * Support add aggregator in jenerator (#1022, #1040)
-    * Migrate ux-trie packaging from Google Code to GitHub (#1037)
+    * Add Dockerfile (`#904 <https://github.com/jubatus/jubatus/issues/904>`_)
+    * Support add aggregator in jenerator (`#1022 <https://github.com/jubatus/jubatus/issues/1022>`_, `#1040 <https://github.com/jubatus/jubatus/issues/1040>`_)
+    * Migrate ux-trie packaging from Google Code to GitHub (`#1037 <https://github.com/jubatus/jubatus/issues/1037>`_)
 
 * Bug fixes
-    * Fix proxies incorrectly create negative cache (#1035, #1036)
-    * Fix save RPC creating empty file when empty ID is given (#1038, #1039)
-    * clustering: fix ID conflict in distributed mode (#1041)
-    * Fix C++ client test conditions (#1019, #1034)
+    * Fix proxies incorrectly create negative cache (`#1035 <https://github.com/jubatus/jubatus/issues/1035>`_, `#1036 <https://github.com/jubatus/jubatus/issues/1036>`_)
+    * Fix save RPC creating empty file when empty ID is given (`#1038 <https://github.com/jubatus/jubatus/issues/1038>`_, `#1039 <https://github.com/jubatus/jubatus/issues/1039>`_)
+    * clustering: fix ID conflict in distributed mode (`#1041 <https://github.com/jubatus/jubatus/issues/1041>`_)
+    * Fix C++ client test conditions (`#1019 <https://github.com/jubatus/jubatus/issues/1019>`_, `#1034 <https://github.com/jubatus/jubatus/issues/1034>`_)
 
 Release 0.8.1 - 2015/07/27
 --------------------------
 
 * Improvements
-    * Expose status information of linear_mixer (#1030)
-    * Support building with Python 3.x (#841, #1025)
-    * Add example config file for recommender inverted_index with unlearner (#1031)
-    * Code cleanup (#1032)
+    * Expose status information of linear_mixer (`#1030 <https://github.com/jubatus/jubatus/issues/1030>`_)
+    * Support building with Python 3.x (`#841 <https://github.com/jubatus/jubatus/issues/841>`_, `#1025 <https://github.com/jubatus/jubatus/issues/1025>`_)
+    * Add example config file for recommender inverted_index with unlearner (`#1031 <https://github.com/jubatus/jubatus/issues/1031>`_)
+    * Code cleanup (`#1032 <https://github.com/jubatus/jubatus/issues/1032>`_)
 
 * Bug fixes
-    * classifier: fix MIX not triggered by update count (#1023, #1024)
+    * classifier: fix MIX not triggered by update count (`#1023 <https://github.com/jubatus/jubatus/issues/1023>`_, `#1024 <https://github.com/jubatus/jubatus/issues/1024>`_)
 
 Release 0.8.0 - 2015/06/29
 --------------------------
 
 * Changes to Supported Systems
-    * Red Hat Enterprise Linux (RHEL) 7 is now officially supported (#940, #1004)
+    * Red Hat Enterprise Linux (RHEL) 7 is now officially supported (`#940 <https://github.com/jubatus/jubatus/issues/940>`_, `#1004 <https://github.com/jubatus/jubatus/issues/1004>`_)
 
 * Improvements
-    * save RPC now returns the path to the saved model file (#562, #971, #1015, #1020)
-    * Support non-commutative functions in combination feature plug-in (#999)
-    * classifier: improve performance by removing giant lock (#968, #976)
-    * Improve push mixer performance (#989, #1008)
-    * Improve error handling of proxies (#985, #993)
-    * Add man pages for commands (#1005, #1011)
-    * Code cleanup (#1003)
+    * save RPC now returns the path to the saved model file (`#562 <https://github.com/jubatus/jubatus/issues/562>`_, `#971 <https://github.com/jubatus/jubatus/issues/971>`_, `#1015 <https://github.com/jubatus/jubatus/issues/1015>`_, `#1020 <https://github.com/jubatus/jubatus/issues/1020>`_)
+    * Support non-commutative functions in combination feature plug-in (`#999 <https://github.com/jubatus/jubatus/issues/999>`_)
+    * classifier: improve performance by removing giant lock (`#968 <https://github.com/jubatus/jubatus/issues/968>`_, `#976 <https://github.com/jubatus/jubatus/issues/976>`_)
+    * Improve push mixer performance (`#989 <https://github.com/jubatus/jubatus/issues/989>`_, `#1008 <https://github.com/jubatus/jubatus/issues/1008>`_)
+    * Improve error handling of proxies (`#985 <https://github.com/jubatus/jubatus/issues/985>`_, `#993 <https://github.com/jubatus/jubatus/issues/993>`_)
+    * Add man pages for commands (`#1005 <https://github.com/jubatus/jubatus/issues/1005>`_, `#1011 <https://github.com/jubatus/jubatus/issues/1011>`_)
+    * Code cleanup (`#1003 <https://github.com/jubatus/jubatus/issues/1003>`_)
 
 * Bug fixes
-    * bandit: fix reset API returns false when called before MIX (#994, #1007)
-    * bandit: CHT replication level changed to 1 to avoid double counting (#1017)
-    * classifier: set_label is now merged using all_and in distributed environment (#1002, #1006)
-    * nearest_neighbor: fix to print config on startup (#984, #986)
-    * bandit: fix bandit client is not included in client.hpp (#996)
-    * Fix push mixer not mixing rows correctly (#990, #991)
-    * Fix skip mixer not choosing peers correctly (#915, #995, #997)
-    * Fix error reporting of failures occured before initializing logger (#982, #987)
-    * Fix sigwait thread race condition (#988, #992)
-    * Fix cleanup race condition when ZooKeeper session expiry (#967, #998)
-    * Fix IDL files missing from installation (#1009, #1010)
-    * Fix C++ client tests not working (#959, #1018)
-    * Fix RPM packages does not declare clear version dependency (#933, #1001)
-    * Fix RPM packages to correctly generate debuginfo packages (#970, #1000)
+    * bandit: fix reset API returns false when called before MIX (`#994 <https://github.com/jubatus/jubatus/issues/994>`_, `#1007 <https://github.com/jubatus/jubatus/issues/1007>`_)
+    * bandit: CHT replication level changed to 1 to avoid double counting (`#1017 <https://github.com/jubatus/jubatus/issues/1017>`_)
+    * classifier: set_label is now merged using all_and in distributed environment (`#1002 <https://github.com/jubatus/jubatus/issues/1002>`_, `#1006 <https://github.com/jubatus/jubatus/issues/1006>`_)
+    * nearest_neighbor: fix to print config on startup (`#984 <https://github.com/jubatus/jubatus/issues/984>`_, `#986 <https://github.com/jubatus/jubatus/issues/986>`_)
+    * bandit: fix bandit client is not included in client.hpp (`#996 <https://github.com/jubatus/jubatus/issues/996>`_)
+    * Fix push mixer not mixing rows correctly (`#990 <https://github.com/jubatus/jubatus/issues/990>`_, `#991 <https://github.com/jubatus/jubatus/issues/991>`_)
+    * Fix skip mixer not choosing peers correctly (`#915 <https://github.com/jubatus/jubatus/issues/915>`_, `#995 <https://github.com/jubatus/jubatus/issues/995>`_, `#997 <https://github.com/jubatus/jubatus/issues/997>`_)
+    * Fix error reporting of failures occured before initializing logger (`#982 <https://github.com/jubatus/jubatus/issues/982>`_, `#987 <https://github.com/jubatus/jubatus/issues/987>`_)
+    * Fix sigwait thread race condition (`#988 <https://github.com/jubatus/jubatus/issues/988>`_, `#992 <https://github.com/jubatus/jubatus/issues/992>`_)
+    * Fix cleanup race condition when ZooKeeper session expiry (`#967 <https://github.com/jubatus/jubatus/issues/967>`_, `#998 <https://github.com/jubatus/jubatus/issues/998>`_)
+    * Fix IDL files missing from installation (`#1009 <https://github.com/jubatus/jubatus/issues/1009>`_, `#1010 <https://github.com/jubatus/jubatus/issues/1010>`_)
+    * Fix C++ client tests not working (`#959 <https://github.com/jubatus/jubatus/issues/959>`_, `#1018 <https://github.com/jubatus/jubatus/issues/1018>`_)
+    * Fix RPM packages does not declare clear version dependency (`#933 <https://github.com/jubatus/jubatus/issues/933>`_, `#1001 <https://github.com/jubatus/jubatus/issues/1001>`_)
+    * Fix RPM packages to correctly generate debuginfo packages (`#970 <https://github.com/jubatus/jubatus/issues/970>`_, `#1000 <https://github.com/jubatus/jubatus/issues/1000>`_)
 
 Release 0.7.2 - 2015/04/27
 --------------------------
 
 * Improvements
-    * Improve jubaconv to accept configurations using plug-ins (#963)
-    * Add example configuration files for combination feature (#953, #983)
-    * bandit: update example configuration files to use assume_unrewarded option (#972)
-    * classifier: fix set_label to use broadcast distribution (#850, #979)
-    * Improve ZooKeeper connection log on reconnection (#913, #977)
+    * Improve jubaconv to accept configurations using plug-ins (`#963 <https://github.com/jubatus/jubatus/issues/963>`_)
+    * Add example configuration files for combination feature (`#953 <https://github.com/jubatus/jubatus/issues/953>`_, `#983 <https://github.com/jubatus/jubatus/issues/983>`_)
+    * bandit: update example configuration files to use assume_unrewarded option (`#972 <https://github.com/jubatus/jubatus/issues/972>`_)
+    * classifier: fix set_label to use broadcast distribution (`#850 <https://github.com/jubatus/jubatus/issues/850>`_, `#979 <https://github.com/jubatus/jubatus/issues/979>`_)
+    * Improve ZooKeeper connection log on reconnection (`#913 <https://github.com/jubatus/jubatus/issues/913>`_, `#977 <https://github.com/jubatus/jubatus/issues/977>`_)
 
 * Bug fixes
-    * nearest_neighbor: fix uninitialized status values (#883, #978)
-    * anomaly: fix get_all_rows API returning duplicated rows (#974, #975)
-    * Fix server does not stop when MIX protocol version mismatch was detected (#955, #961)
+    * nearest_neighbor: fix uninitialized status values (`#883 <https://github.com/jubatus/jubatus/issues/883>`_, `#978 <https://github.com/jubatus/jubatus/issues/978>`_)
+    * anomaly: fix get_all_rows API returning duplicated rows (`#974 <https://github.com/jubatus/jubatus/issues/974>`_, `#975 <https://github.com/jubatus/jubatus/issues/975>`_)
+    * Fix server does not stop when MIX protocol version mismatch was detected (`#955 <https://github.com/jubatus/jubatus/issues/955>`_, `#961 <https://github.com/jubatus/jubatus/issues/961>`_)
 
 Release 0.7.1 - 2015/03/30
 --------------------------
 
 * Improvements
-    * burst: Add clear API (#919, #946)
-    * ZooKeeper logs can be rotated on SIGHUP (#876, #896)
-    * get_status and get_diff can work in parallel (#912, #941)
-    * jenerator refactoring (#929)
-    * Change default ports used for RPC tests (#934)
-    * Codes cleanup (#917, #922, #938, #942, #965)
-    * Add language declarations to wscript (#925, #930)
-    * Update to the latest waf-unittest (#952)
+    * burst: Add clear API (`#919 <https://github.com/jubatus/jubatus/issues/919>`_, `#946 <https://github.com/jubatus/jubatus/issues/946>`_)
+    * ZooKeeper logs can be rotated on SIGHUP (`#876 <https://github.com/jubatus/jubatus/issues/876>`_, `#896 <https://github.com/jubatus/jubatus/issues/896>`_)
+    * get_status and get_diff can work in parallel (`#912 <https://github.com/jubatus/jubatus/issues/912>`_, `#941 <https://github.com/jubatus/jubatus/issues/941>`_)
+    * jenerator refactoring (`#929 <https://github.com/jubatus/jubatus/issues/929>`_)
+    * Change default ports used for RPC tests (`#934 <https://github.com/jubatus/jubatus/issues/934>`_)
+    * Codes cleanup (`#917 <https://github.com/jubatus/jubatus/issues/917>`_, `#922 <https://github.com/jubatus/jubatus/issues/922>`_, `#938 <https://github.com/jubatus/jubatus/issues/938>`_, `#942 <https://github.com/jubatus/jubatus/issues/942>`_, `#965 <https://github.com/jubatus/jubatus/issues/965>`_)
+    * Add language declarations to wscript (`#925 <https://github.com/jubatus/jubatus/issues/925>`_, `#930 <https://github.com/jubatus/jubatus/issues/930>`_)
+    * Update to the latest waf-unittest (`#952 <https://github.com/jubatus/jubatus/issues/952>`_)
 
 * Bug fixes
-    * Fix segmentation fault on MIX failure (#949)
-    * Fix RPC server to shutdown gracefully when ZK session expired (#954, #960)
-    * Fix signal handling to always accept SIGTERM / SIGINT (#956, #966)
-    * Fix proxies to exit with correct status (#928, #936)
-    * Fix "stopping mixer thread" log displayed in standalone mode (#916, #935)
-    * Fix jenerator test to work (#937)
+    * Fix segmentation fault on MIX failure (`#949 <https://github.com/jubatus/jubatus/issues/949>`_)
+    * Fix RPC server to shutdown gracefully when ZK session expired (`#954 <https://github.com/jubatus/jubatus/issues/954>`_, `#960 <https://github.com/jubatus/jubatus/issues/960>`_)
+    * Fix signal handling to always accept SIGTERM / SIGINT (`#956 <https://github.com/jubatus/jubatus/issues/956>`_, `#966 <https://github.com/jubatus/jubatus/issues/966>`_)
+    * Fix proxies to exit with correct status (`#928 <https://github.com/jubatus/jubatus/issues/928>`_, `#936 <https://github.com/jubatus/jubatus/issues/936>`_)
+    * Fix "stopping mixer thread" log displayed in standalone mode (`#916 <https://github.com/jubatus/jubatus/issues/916>`_, `#935 <https://github.com/jubatus/jubatus/issues/935>`_)
+    * Fix jenerator test to work (`#937 <https://github.com/jubatus/jubatus/issues/937>`_)
 
 Release 0.7.0 - 2015/02/23
 --------------------------
 
 * New machine learning service
-    * Distributed Multi-Armed Bandit (jubabandit) (#932)
+    * Distributed Multi-Armed Bandit (jubabandit) (`#932 <https://github.com/jubatus/jubatus/issues/932>`_)
 
 * Improvements
-    * Add golang client (experimental) (#870, #907, #909, #923, )
-    * Add support for combination feature (#925)
-    * nearest_neighbor: Implement get_all_rows API (#918)
-    * classifier: Add example file for NN-based classifier (#921)
-    * Upgrade to MessagePack 0.5.9 (#926)
-    * Update copyright (#906, #920, #927)
+    * Add golang client (experimental) (`#870 <https://github.com/jubatus/jubatus/issues/870>`_, `#907 <https://github.com/jubatus/jubatus/issues/907>`_, `#909 <https://github.com/jubatus/jubatus/issues/909>`_, `#923 <https://github.com/jubatus/jubatus/issues/923>`_, )
+    * Add support for combination feature (`#925 <https://github.com/jubatus/jubatus/issues/925>`_)
+    * nearest_neighbor: Implement get_all_rows API (`#918 <https://github.com/jubatus/jubatus/issues/918>`_)
+    * classifier: Add example file for NN-based classifier (`#921 <https://github.com/jubatus/jubatus/issues/921>`_)
+    * Upgrade to MessagePack 0.5.9 (`#926 <https://github.com/jubatus/jubatus/issues/926>`_)
+    * Update copyright (`#906 <https://github.com/jubatus/jubatus/issues/906>`_, `#920 <https://github.com/jubatus/jubatus/issues/920>`_, `#927 <https://github.com/jubatus/jubatus/issues/927>`_)
 
 * Bug fixes
-    * Fix memory leak when doing MIX (#914)
-    * Fix RPC tests occasionally fails (#905)
+    * Fix memory leak when doing MIX (`#914 <https://github.com/jubatus/jubatus/issues/914>`_)
+    * Fix RPC tests occasionally fails (`#905 <https://github.com/jubatus/jubatus/issues/905>`_)
 
 Release 0.6.6 - 2014/12/22
 --------------------------
 
 * Improvements
-    * Detect logger configuration error on startup (#895, #902)
+    * Detect logger configuration error on startup (`#895 <https://github.com/jubatus/jubatus/issues/895>`_, `#902 <https://github.com/jubatus/jubatus/issues/902>`_)
 
 Release 0.6.5 - 2014/11/25
 --------------------------
 
 * Improvements
-    * Enable libstdc++ debug mode when configured using `--enable-debug` (#887, #889)
+    * Enable libstdc++ debug mode when configured using `--enable-debug` (`#887 <https://github.com/jubatus/jubatus/issues/887>`_, `#889 <https://github.com/jubatus/jubatus/issues/889>`_)
 
 * Buf fixes
-    * Fix thread ID in logs not printed properly on OS X (#874, #894)
-    * Remove unused `--disable-eigen` configure option (#890, #893)
+    * Fix thread ID in logs not printed properly on OS X (`#874 <https://github.com/jubatus/jubatus/issues/874>`_, `#894 <https://github.com/jubatus/jubatus/issues/894>`_)
+    * Remove unused `--disable-eigen` configure option (`#890 <https://github.com/jubatus/jubatus/issues/890>`_, `#893 <https://github.com/jubatus/jubatus/issues/893>`_)
 
 Release 0.6.4 - 2014/10/20
 --------------------------
@@ -224,163 +224,163 @@ Release 0.6.4 - 2014/10/20
     * Distributed Burst Detection (jubaburst)
 
 * Improvements
-    * Compatibility verification when joining to cluster (#864, #882)
+    * Compatibility verification when joining to cluster (`#864 <https://github.com/jubatus/jubatus/issues/864>`_, `#882 <https://github.com/jubatus/jubatus/issues/882>`_)
 
 Release 0.6.3 - 2014/09/29
 --------------------------
 
 * Improvements
-    * Add jubadump to RPM / DEB package (#856)
+    * Add jubadump to RPM / DEB package (`#856 <https://github.com/jubatus/jubatus/issues/856>`_)
 
 * Bug fixes
-    * Fix jubactl to work without specifying "-X" option (#872)
-    * Fix log4cxx error message displayed on startup (#873)
+    * Fix jubactl to work without specifying "-X" option (`#872 <https://github.com/jubatus/jubatus/issues/872>`_)
+    * Fix log4cxx error message displayed on startup (`#873 <https://github.com/jubatus/jubatus/issues/873>`_)
 
 Release 0.6.2 - 2014/08/25
 --------------------------
 
 * Improvements
-    * Reload logging configuration on SIGHUP (#838, #861)
-    * Display plugin version when loaded (#740, #865)
-    * Register itself as active after server is started (#854, #863)
-    * Push mixers now excludes himself from MIX peer candidates (#842, #860)
+    * Reload logging configuration on SIGHUP (`#838 <https://github.com/jubatus/jubatus/issues/838>`_, `#861 <https://github.com/jubatus/jubatus/issues/861>`_)
+    * Display plugin version when loaded (`#740 <https://github.com/jubatus/jubatus/issues/740>`_, `#865 <https://github.com/jubatus/jubatus/issues/865>`_)
+    * Register itself as active after server is started (`#854 <https://github.com/jubatus/jubatus/issues/854>`_, `#863 <https://github.com/jubatus/jubatus/issues/863>`_)
+    * Push mixers now excludes himself from MIX peer candidates (`#842 <https://github.com/jubatus/jubatus/issues/842>`_, `#860 <https://github.com/jubatus/jubatus/issues/860>`_)
 * Bug fixes
-    * anomaly: Fix add requets returing error when using light_lof (#849, #853)
-    * Fix proxies does not work with push_mixer (#803)
-    * Do not block update RPC request while acquiring ZooKeeper lock (#618, #862)
-    * Fix IDL errors (#851, #858, #859)
-    * Remove unused core_headers reference (#811, #848)
+    * anomaly: Fix add requets returing error when using light_lof (`#849 <https://github.com/jubatus/jubatus/issues/849>`_, `#853 <https://github.com/jubatus/jubatus/issues/853>`_)
+    * Fix proxies does not work with push_mixer (`#803 <https://github.com/jubatus/jubatus/issues/803>`_)
+    * Do not block update RPC request while acquiring ZooKeeper lock (`#618 <https://github.com/jubatus/jubatus/issues/618>`_, `#862 <https://github.com/jubatus/jubatus/issues/862>`_)
+    * Fix IDL errors (`#851 <https://github.com/jubatus/jubatus/issues/851>`_, `#858 <https://github.com/jubatus/jubatus/issues/858>`_, `#859 <https://github.com/jubatus/jubatus/issues/859>`_)
+    * Remove unused core_headers reference (`#811 <https://github.com/jubatus/jubatus/issues/811>`_, `#848 <https://github.com/jubatus/jubatus/issues/848>`_)
 
 Release 0.6.1 - 2014/07/22
 --------------------------
 
 * Improvements
-    * Support for OS X Mavericks (#833)
-    * Add sanity check configure option (#835)
-    * Fix linear_mixer to use interconnect_timeout (#720)
-    * Add ABI version number to object file (#812)
-    * #825, #832, #847
+    * Support for OS X Mavericks (`#833 <https://github.com/jubatus/jubatus/issues/833>`_)
+    * Add sanity check configure option (`#835 <https://github.com/jubatus/jubatus/issues/835>`_)
+    * Fix linear_mixer to use interconnect_timeout (`#720 <https://github.com/jubatus/jubatus/issues/720>`_)
+    * Add ABI version number to object file (`#812 <https://github.com/jubatus/jubatus/issues/812>`_)
+    * `#825 <https://github.com/jubatus/jubatus/issues/825>`_, `#832 <https://github.com/jubatus/jubatus/issues/832>`_, `#847 <https://github.com/jubatus/jubatus/issues/847>`_
 * Bug fixes
-    * Fix timed-out connection instances are left in the pool (#836, #837)
+    * Fix timed-out connection instances are left in the pool (`#836 <https://github.com/jubatus/jubatus/issues/836>`_, `#837 <https://github.com/jubatus/jubatus/issues/837>`_)
 
 Release 0.6.0 - 2014/06/23
 --------------------------
 
 * New Features
-    * Add unlearning feature with sticky ID handling (#741, #756)
-    * Extend string_rules plug-in interface to support arbitrary values (#658, #703)
-    * classifier: Add delete_class RPC method (#364)
-    * recommender: Support clear_row RPC method when using nearest_neighbor_recommender (#797)
+    * Add unlearning feature with sticky ID handling (`#741 <https://github.com/jubatus/jubatus/issues/741>`_, `#756 <https://github.com/jubatus/jubatus/issues/756>`_)
+    * Extend string_rules plug-in interface to support arbitrary values (`#658 <https://github.com/jubatus/jubatus/issues/658>`_, `#703 <https://github.com/jubatus/jubatus/issues/703>`_)
+    * classifier: Add delete_class RPC method (`#364 <https://github.com/jubatus/jubatus/issues/364>`_)
+    * recommender: Support clear_row RPC method when using nearest_neighbor_recommender (`#797 <https://github.com/jubatus/jubatus/issues/797>`_)
 * Improvements
     * Separate algorithm components as jubatus_core repository
-    * Change logging library to log4cxx (#746, #807, #821)
-    * Improve availability when ZooKeeper failover occurs (#52, #776)
-    * Strict validation of configuration parameter (#547, #627, #754, #755)
-    * Improve error handling regarding RPC connection errors (#734, #782, #783)
-    * Default number of threads for proxies changed to 4 (#753, #810)
-    * Name of saved model files now contain engine name (#709, #765)
-    * Log message improvements (#791, #822)
-    * Log path of loaded plugins (#713, #771)
-    * More example config files added (#795, #818)
-    * nearest_neighbor: method name changed from {similar,neighbor}_row_from_data to {similar,neighbor}_row_from_datum to be consistent with recommender (#564, #809)
-    * anomaly: add RPC method now works with both lof and light_lof (#737)
-    * #645, #742, #767, #772, #773, #774, #777, #784, #789, #794, #823, #830
+    * Change logging library to log4cxx (`#746 <https://github.com/jubatus/jubatus/issues/746>`_, `#807 <https://github.com/jubatus/jubatus/issues/807>`_, `#821 <https://github.com/jubatus/jubatus/issues/821>`_)
+    * Improve availability when ZooKeeper failover occurs (`#52 <https://github.com/jubatus/jubatus/issues/52>`_, `#776 <https://github.com/jubatus/jubatus/issues/776>`_)
+    * Strict validation of configuration parameter (`#547 <https://github.com/jubatus/jubatus/issues/547>`_, `#627 <https://github.com/jubatus/jubatus/issues/627>`_, `#754 <https://github.com/jubatus/jubatus/issues/754>`_, `#755 <https://github.com/jubatus/jubatus/issues/755>`_)
+    * Improve error handling regarding RPC connection errors (`#734 <https://github.com/jubatus/jubatus/issues/734>`_, `#782 <https://github.com/jubatus/jubatus/issues/782>`_, `#783 <https://github.com/jubatus/jubatus/issues/783>`_)
+    * Default number of threads for proxies changed to 4 (`#753 <https://github.com/jubatus/jubatus/issues/753>`_, `#810 <https://github.com/jubatus/jubatus/issues/810>`_)
+    * Name of saved model files now contain engine name (`#709 <https://github.com/jubatus/jubatus/issues/709>`_, `#765 <https://github.com/jubatus/jubatus/issues/765>`_)
+    * Log message improvements (`#791 <https://github.com/jubatus/jubatus/issues/791>`_, `#822 <https://github.com/jubatus/jubatus/issues/822>`_)
+    * Log path of loaded plugins (`#713 <https://github.com/jubatus/jubatus/issues/713>`_, `#771 <https://github.com/jubatus/jubatus/issues/771>`_)
+    * More example config files added (`#795 <https://github.com/jubatus/jubatus/issues/795>`_, `#818 <https://github.com/jubatus/jubatus/issues/818>`_)
+    * nearest_neighbor: method name changed from {similar,neighbor}_row_from_data to {similar,neighbor}_row_from_datum to be consistent with recommender (`#564 <https://github.com/jubatus/jubatus/issues/564>`_, `#809 <https://github.com/jubatus/jubatus/issues/809>`_)
+    * anomaly: add RPC method now works with both lof and light_lof (`#737 <https://github.com/jubatus/jubatus/issues/737>`_)
+    * `#645 <https://github.com/jubatus/jubatus/issues/645>`_, `#742 <https://github.com/jubatus/jubatus/issues/742>`_, `#767 <https://github.com/jubatus/jubatus/issues/767>`_, `#772 <https://github.com/jubatus/jubatus/issues/772>`_, `#773 <https://github.com/jubatus/jubatus/issues/773>`_, `#774 <https://github.com/jubatus/jubatus/issues/774>`_, `#777 <https://github.com/jubatus/jubatus/issues/777>`_, `#784 <https://github.com/jubatus/jubatus/issues/784>`_, `#789 <https://github.com/jubatus/jubatus/issues/789>`_, `#794 <https://github.com/jubatus/jubatus/issues/794>`_, `#823 <https://github.com/jubatus/jubatus/issues/823>`_, `#830 <https://github.com/jubatus/jubatus/issues/830>`_
 * Bug fixes
-    * binary_rule now accept ``except`` key (#792)
-    * Calling do_mix RPC method for standalone mode now returns error correctly (#798, #808)
-    * Jubatus servers now leave cluster before RPC server shutdown (#593, #813)
+    * binary_rule now accept ``except`` key (`#792 <https://github.com/jubatus/jubatus/issues/792>`_)
+    * Calling do_mix RPC method for standalone mode now returns error correctly (`#798 <https://github.com/jubatus/jubatus/issues/798>`_, `#808 <https://github.com/jubatus/jubatus/issues/808>`_)
+    * Jubatus servers now leave cluster before RPC server shutdown (`#593 <https://github.com/jubatus/jubatus/issues/593>`_, `#813 <https://github.com/jubatus/jubatus/issues/813>`_)
 
 Release 0.5.4 - 2014/04/28
 --------------------------
 
 * New Features  
-    * clustering: Add clear RPC method (#579)
+    * clustering: Add clear RPC method (`#579 <https://github.com/jubatus/jubatus/issues/579>`_)
 * Improvements  
-    * server: Fix loading order of plugin (#743)
-    * server: Result of get_status RPC now contains absolute path (#749)
-    * clustering: Remove unneeded debug code(#671)
+    * server: Fix loading order of plugin (`#743 <https://github.com/jubatus/jubatus/issues/743>`_)
+    * server: Result of get_status RPC now contains absolute path (`#749 <https://github.com/jubatus/jubatus/issues/749>`_)
+    * clustering: Remove unneeded debug code(`#671 <https://github.com/jubatus/jubatus/issues/671>`_)
 * Bug fixes  
-    * server: Linear mixer did not terminated in correct order (#732)
-    * clustering: Fix forgetting factor's behavior (#704)
+    * server: Linear mixer did not terminated in correct order (`#732 <https://github.com/jubatus/jubatus/issues/732>`_)
+    * clustering: Fix forgetting factor's behavior (`#704 <https://github.com/jubatus/jubatus/issues/704>`_)
 
 Release 0.5.3 - 2014/03/31
 --------------------------
 
 * New Features
-    * classifier: Getter/setter methods to labelset of classifier (#655)
-    * client: Add accessors to get/set cluster name in C++ client (#668)
-    * client: Add do_mix RPC method in client (#700)
+    * classifier: Getter/setter methods to labelset of classifier (`#655 <https://github.com/jubatus/jubatus/issues/655>`_)
+    * client: Add accessors to get/set cluster name in C++ client (`#668 <https://github.com/jubatus/jubatus/issues/668>`_)
+    * client: Add do_mix RPC method in client (`#700 <https://github.com/jubatus/jubatus/issues/700>`_)
 
 * Improvements
-    * core: Eliminate cmath (#677)
-    * fv_converter: Avoid using types depends on CPU arch (64-bit/32-bit) for serialized members (#692)
-    * jenerator: Use relative import for python 3 (#712)
-    * server: Disable checking ID when loading models (#679)
-    * server: Detect IO errors in save (#698)
-    * server: Refine mix counting message (#552)
-    * server: MIX runs only updated model (#181)
-    * server: Remove unused annotations in IDL (#714)
-    * proxy: Print log when error occurred during proxy is forwarding requests (#733)
+    * core: Eliminate cmath (`#677 <https://github.com/jubatus/jubatus/issues/677>`_)
+    * fv_converter: Avoid using types depends on CPU arch (64-bit/32-bit) for serialized members (`#692 <https://github.com/jubatus/jubatus/issues/692>`_)
+    * jenerator: Use relative import for python 3 (`#712 <https://github.com/jubatus/jubatus/issues/712>`_)
+    * server: Disable checking ID when loading models (`#679 <https://github.com/jubatus/jubatus/issues/679>`_)
+    * server: Detect IO errors in save (`#698 <https://github.com/jubatus/jubatus/issues/698>`_)
+    * server: Refine mix counting message (`#552 <https://github.com/jubatus/jubatus/issues/552>`_)
+    * server: MIX runs only updated model (`#181 <https://github.com/jubatus/jubatus/issues/181>`_)
+    * server: Remove unused annotations in IDL (`#714 <https://github.com/jubatus/jubatus/issues/714>`_)
+    * proxy: Print log when error occurred during proxy is forwarding requests (`#733 <https://github.com/jubatus/jubatus/issues/733>`_)
 
 * Bugfix
-    * clustering: Fix clustering test (#690)
-    * clustering: Eliminate random number without seed in clustering tests (#718)
-    * recommender: Fix recommender get_all_rows distribution mode to random (#683)
-    * recommender: Fix bit_index_storage to erase rows with empty vector on MIX (#684)
-    * recommender: Fix bit_index and inverted_index erase rows locally (#659)
-    * recommender: Modify behavior of remove_row of lsh_index_storage before/after MIX (#681)
-    * server: Fix mixer can go to infinite loop (#711)
-    * server: Fix dead-lock caused by re-entrant lock acquisition over put_diff RPC (#723)
-    * server: Fix RPC error handling in linear_mixer (#729)
-    * server: Fix load RPC breaks model  (#721)
+    * clustering: Fix clustering test (`#690 <https://github.com/jubatus/jubatus/issues/690>`_)
+    * clustering: Eliminate random number without seed in clustering tests (`#718 <https://github.com/jubatus/jubatus/issues/718>`_)
+    * recommender: Fix recommender get_all_rows distribution mode to random (`#683 <https://github.com/jubatus/jubatus/issues/683>`_)
+    * recommender: Fix bit_index_storage to erase rows with empty vector on MIX (`#684 <https://github.com/jubatus/jubatus/issues/684>`_)
+    * recommender: Fix bit_index and inverted_index erase rows locally (`#659 <https://github.com/jubatus/jubatus/issues/659>`_)
+    * recommender: Modify behavior of remove_row of lsh_index_storage before/after MIX (`#681 <https://github.com/jubatus/jubatus/issues/681>`_)
+    * server: Fix mixer can go to infinite loop (`#711 <https://github.com/jubatus/jubatus/issues/711>`_)
+    * server: Fix dead-lock caused by re-entrant lock acquisition over put_diff RPC (`#723 <https://github.com/jubatus/jubatus/issues/723>`_)
+    * server: Fix RPC error handling in linear_mixer (`#729 <https://github.com/jubatus/jubatus/issues/729>`_)
+    * server: Fix load RPC breaks model  (`#721 <https://github.com/jubatus/jubatus/issues/721>`_)
 
 
 Release 0.5.2 - 2014/02/24
 --------------------------
 
 * Improvements
-    * Fault-tolerant weight-manager (#660)
-    * Add do_mix RPC to manually trigger MIX in distributed mode (#653)
-    * Allow config file more than 1 KiB in distributed mode (#617, #624)
-    * Print model version on MIX (#479, #649)
-    * ``classifier`` does not return results whose scores are zero (#216)
-    * Remove unused fields and functions (#639, #643)
-    * More test code added for nearest neighbor (#529, #652)
-    * More test code added for clustering (#650)
-    * Code style and portability fix (#632, #647)
-    * Automatically test if all the IDL elements exist in API reference (#175)
+    * Fault-tolerant weight-manager (`#660 <https://github.com/jubatus/jubatus/issues/660>`_)
+    * Add do_mix RPC to manually trigger MIX in distributed mode (`#653 <https://github.com/jubatus/jubatus/issues/653>`_)
+    * Allow config file more than 1 KiB in distributed mode (`#617 <https://github.com/jubatus/jubatus/issues/617>`_, `#624 <https://github.com/jubatus/jubatus/issues/624>`_)
+    * Print model version on MIX (`#479 <https://github.com/jubatus/jubatus/issues/479>`_, `#649 <https://github.com/jubatus/jubatus/issues/649>`_)
+    * ``classifier`` does not return results whose scores are zero (`#216 <https://github.com/jubatus/jubatus/issues/216>`_)
+    * Remove unused fields and functions (`#639 <https://github.com/jubatus/jubatus/issues/639>`_, `#643 <https://github.com/jubatus/jubatus/issues/643>`_)
+    * More test code added for nearest neighbor (`#529 <https://github.com/jubatus/jubatus/issues/529>`_, `#652 <https://github.com/jubatus/jubatus/issues/652>`_)
+    * More test code added for clustering (`#650 <https://github.com/jubatus/jubatus/issues/650>`_)
+    * Code style and portability fix (`#632 <https://github.com/jubatus/jubatus/issues/632>`_, `#647 <https://github.com/jubatus/jubatus/issues/647>`_)
+    * Automatically test if all the IDL elements exist in API reference (`#175 <https://github.com/jubatus/jubatus/issues/175>`_)
 
 * Bug fix
-    * IDs are mistakenly reused after save/load in jubaanomaly (#613, #661)
-    * Fix forgetting parameter in jubaclustering (#673)
-    * Fix misuse of C math functions (#663, #664)
-    * Some header files are not installed (#666, #674, #678)
-    * jubatus_clustering library is missing in pkg-config (#631, #665)
-    * Fix JSON unit test failure under 32-bit Linux environment (#636)
-    * Jubatus logo is broken (#635)
+    * IDs are mistakenly reused after save/load in jubaanomaly (`#613 <https://github.com/jubatus/jubatus/issues/613>`_, `#661 <https://github.com/jubatus/jubatus/issues/661>`_)
+    * Fix forgetting parameter in jubaclustering (`#673 <https://github.com/jubatus/jubatus/issues/673>`_)
+    * Fix misuse of C math functions (`#663 <https://github.com/jubatus/jubatus/issues/663>`_, `#664 <https://github.com/jubatus/jubatus/issues/664>`_)
+    * Some header files are not installed (`#666 <https://github.com/jubatus/jubatus/issues/666>`_, `#674 <https://github.com/jubatus/jubatus/issues/674>`_, `#678 <https://github.com/jubatus/jubatus/issues/678>`_)
+    * jubatus_clustering library is missing in pkg-config (`#631 <https://github.com/jubatus/jubatus/issues/631>`_, `#665 <https://github.com/jubatus/jubatus/issues/665>`_)
+    * Fix JSON unit test failure under 32-bit Linux environment (`#636 <https://github.com/jubatus/jubatus/issues/636>`_)
+    * Jubatus logo is broken (`#635 <https://github.com/jubatus/jubatus/issues/635>`_)
 
 
 Release 0.5.1 - 2014/01/27
 --------------------------
 
 * Improvements
-    * Add get_status to proxy (#78, #612)
-    * Daemon option (#409)
-    * Add a build option to disable including Eigen (#542)
-    * Fix compile error in Mac OS X (#553)
-    * online model copy in classifier (#590)
-    * Check permission of directory specified by --datadir (#599)
-    * Raise exception if unsupported mix strategy name is specified (#611, #600)
-    * Disabling mix if parameter 0 is given (#623)
-    * Validate range of command-line option (#626)
-    * #270, #477, #574, #622
+    * Add get_status to proxy (`#78 <https://github.com/jubatus/jubatus/issues/78>`_, `#612 <https://github.com/jubatus/jubatus/issues/612>`_)
+    * Daemon option (`#409 <https://github.com/jubatus/jubatus/issues/409>`_)
+    * Add a build option to disable including Eigen (`#542 <https://github.com/jubatus/jubatus/issues/542>`_)
+    * Fix compile error in Mac OS X (`#553 <https://github.com/jubatus/jubatus/issues/553>`_)
+    * online model copy in classifier (`#590 <https://github.com/jubatus/jubatus/issues/590>`_)
+    * Check permission of directory specified by --datadir (`#599 <https://github.com/jubatus/jubatus/issues/599>`_)
+    * Raise exception if unsupported mix strategy name is specified (`#611 <https://github.com/jubatus/jubatus/issues/611>`_, `#600 <https://github.com/jubatus/jubatus/issues/600>`_)
+    * Disabling mix if parameter 0 is given (`#623 <https://github.com/jubatus/jubatus/issues/623>`_)
+    * Validate range of command-line option (`#626 <https://github.com/jubatus/jubatus/issues/626>`_)
+    * `#270 <https://github.com/jubatus/jubatus/issues/270>`_, `#477 <https://github.com/jubatus/jubatus/issues/477>`_, `#574 <https://github.com/jubatus/jubatus/issues/574>`_, `#622 <https://github.com/jubatus/jubatus/issues/622>`_
 
 * Bugfix
-    * Segfault related with ZooKeeper connection (#483, #486, #484)
-    * fixed_size_heap may cause access violation (#573)
-    * save/load of nearest_neighbor does not work correctly (#567)
-    * nearest_neighbor_num is set to reverse_nearest_neighbor_num in lof (#563)
-    * Not work correctly when specified --rpc-port=0 (#605)
+    * Segfault related with ZooKeeper connection (`#483 <https://github.com/jubatus/jubatus/issues/483>`_, `#486 <https://github.com/jubatus/jubatus/issues/486>`_, `#484 <https://github.com/jubatus/jubatus/issues/484>`_)
+    * fixed_size_heap may cause access violation (`#573 <https://github.com/jubatus/jubatus/issues/573>`_)
+    * save/load of nearest_neighbor does not work correctly (`#567 <https://github.com/jubatus/jubatus/issues/567>`_)
+    * nearest_neighbor_num is set to reverse_nearest_neighbor_num in lof (`#563 <https://github.com/jubatus/jubatus/issues/563>`_)
+    * Not work correctly when specified --rpc-port=0 (`#605 <https://github.com/jubatus/jubatus/issues/605>`_)
 
 
 Release 0.5.0 - 2013/11/22
@@ -391,131 +391,131 @@ Release 0.5.0 - 2013/11/22
     * Distributed Clustering (jubaclustering)
 
 * New Features
-    * Load model data on server startup (#222, #65)
-    * Binary feature in datum (#137, #473)
-    * Provide jubadump command (#178)
+    * Load model data on server startup (`#222 <https://github.com/jubatus/jubatus/issues/222>`_, `#65 <https://github.com/jubatus/jubatus/issues/65>`_)
+    * Binary feature in datum (`#137 <https://github.com/jubatus/jubatus/issues/137>`_, `#473 <https://github.com/jubatus/jubatus/issues/473>`_)
+    * Provide jubadump command (`#178 <https://github.com/jubatus/jubatus/issues/178>`_)
 
       * https://github.com/jubatus/jubadump
 
 * Backward Incompatible Changes
-    * New model data format (#400, #475)
-    * Rename jubakeeper to jubaproxy (#260, #451)
-    * Unify config parameter name to "hash_num", old names were bit_num, bitnum and lsh_num (#446, #454)
+    * New model data format (`#400 <https://github.com/jubatus/jubatus/issues/400>`_, `#475 <https://github.com/jubatus/jubatus/issues/475>`_)
+    * Rename jubakeeper to jubaproxy (`#260 <https://github.com/jubatus/jubatus/issues/260>`_, `#451 <https://github.com/jubatus/jubatus/issues/451>`_)
+    * Unify config parameter name to "hash_num", old names were bit_num, bitnum and lsh_num (`#446 <https://github.com/jubatus/jubatus/issues/446>`_, `#454 <https://github.com/jubatus/jubatus/issues/454>`_)
     * New client interface
 
 * Improvements
-    * Replace re2 with oniguruma regular expression library (#361, #465, #471, #494)
-    * Remove pficommon dependency (#467)
-    * Activate options for distributed mode in standalone mode (#445)
-    * Report redundant configuration as error (#484, #489)
-    * Optional configuration (#134, #491)
-    * Action that actor node is deleted from zookeeper should means server shutdown (#492, #499)
-    * Show cause of error when MIX is failed (#478)
-    * Stop loading invalid model file (#468)
-    * Output logs that server was stopped by signal (#505, #515)
-    * Jubatus servers should be terminated gracefully when ZK session expired (#504, #519)
-    * Do not install proxy related headers when disabled zookeeper built (#517, #526)
-    * jenerator (#174, #205, #306, #357, #359, #378, #399, #402, #431, #432, #434, #453, #456, #466, #501)
-    * #412, #450, #447, #438, #426
+    * Replace re2 with oniguruma regular expression library (`#361 <https://github.com/jubatus/jubatus/issues/361>`_, `#465 <https://github.com/jubatus/jubatus/issues/465>`_, `#471 <https://github.com/jubatus/jubatus/issues/471>`_, `#494 <https://github.com/jubatus/jubatus/issues/494>`_)
+    * Remove pficommon dependency (`#467 <https://github.com/jubatus/jubatus/issues/467>`_)
+    * Activate options for distributed mode in standalone mode (`#445 <https://github.com/jubatus/jubatus/issues/445>`_)
+    * Report redundant configuration as error (`#484 <https://github.com/jubatus/jubatus/issues/484>`_, `#489 <https://github.com/jubatus/jubatus/issues/489>`_)
+    * Optional configuration (`#134 <https://github.com/jubatus/jubatus/issues/134>`_, `#491 <https://github.com/jubatus/jubatus/issues/491>`_)
+    * Action that actor node is deleted from zookeeper should means server shutdown (`#492 <https://github.com/jubatus/jubatus/issues/492>`_, `#499 <https://github.com/jubatus/jubatus/issues/499>`_)
+    * Show cause of error when MIX is failed (`#478 <https://github.com/jubatus/jubatus/issues/478>`_)
+    * Stop loading invalid model file (`#468 <https://github.com/jubatus/jubatus/issues/468>`_)
+    * Output logs that server was stopped by signal (`#505 <https://github.com/jubatus/jubatus/issues/505>`_, `#515 <https://github.com/jubatus/jubatus/issues/515>`_)
+    * Jubatus servers should be terminated gracefully when ZK session expired (`#504 <https://github.com/jubatus/jubatus/issues/504>`_, `#519 <https://github.com/jubatus/jubatus/issues/519>`_)
+    * Do not install proxy related headers when disabled zookeeper built (`#517 <https://github.com/jubatus/jubatus/issues/517>`_, `#526 <https://github.com/jubatus/jubatus/issues/526>`_)
+    * jenerator (`#174 <https://github.com/jubatus/jubatus/issues/174>`_, `#205 <https://github.com/jubatus/jubatus/issues/205>`_, `#306 <https://github.com/jubatus/jubatus/issues/306>`_, `#357 <https://github.com/jubatus/jubatus/issues/357>`_, `#359 <https://github.com/jubatus/jubatus/issues/359>`_, `#378 <https://github.com/jubatus/jubatus/issues/378>`_, `#399 <https://github.com/jubatus/jubatus/issues/399>`_, `#402 <https://github.com/jubatus/jubatus/issues/402>`_, `#431 <https://github.com/jubatus/jubatus/issues/431>`_, `#432 <https://github.com/jubatus/jubatus/issues/432>`_, `#434 <https://github.com/jubatus/jubatus/issues/434>`_, `#453 <https://github.com/jubatus/jubatus/issues/453>`_, `#456 <https://github.com/jubatus/jubatus/issues/456>`_, `#466 <https://github.com/jubatus/jubatus/issues/466>`_, `#501 <https://github.com/jubatus/jubatus/issues/501>`_)
+    * `#412 <https://github.com/jubatus/jubatus/issues/412>`_, `#450 <https://github.com/jubatus/jubatus/issues/450>`_, `#447 <https://github.com/jubatus/jubatus/issues/447>`_, `#438 <https://github.com/jubatus/jubatus/issues/438>`_, `#426 <https://github.com/jubatus/jubatus/issues/426>`_
 
 * Bugfix
-    * Make complete_row not weight similarities (#413, #452)
-    * Fix corrupted DLOG output in zk::remove (#423, #424)
-    * C++ client round down the timeout (#269)
-    * Fix invalid use of iterator in inverted_index_storage (#498)
-    * Check if a plugin dose not return null (#44
+    * Make complete_row not weight similarities (`#413 <https://github.com/jubatus/jubatus/issues/413>`_, `#452 <https://github.com/jubatus/jubatus/issues/452>`_)
+    * Fix corrupted DLOG output in zk::remove (`#423 <https://github.com/jubatus/jubatus/issues/423>`_, `#424 <https://github.com/jubatus/jubatus/issues/424>`_)
+    * C++ client round down the timeout (`#269 <https://github.com/jubatus/jubatus/issues/269>`_)
+    * Fix invalid use of iterator in inverted_index_storage (`#498 <https://github.com/jubatus/jubatus/issues/498>`_)
+    * Check if a plugin dose not return null (`#44 <https://github.com/jubatus/jubatus/issues/44>`_
 
 
 Release 0.4.5 - 2013/07/22
 --------------------------
 
 * Improvements
-    * Add options to specify ZooKeeper/Interconnect timeout to server/keeper (#344)
-    * Test failure on 32bit ubuntu (#349, #396)
-    * Fix jenerate install path (#355, #404)
-    * Change error message when mecab.h is not found (#408)
-    * Fix include file (#169, #410)
-    * #416
+    * Add options to specify ZooKeeper/Interconnect timeout to server/keeper (`#344 <https://github.com/jubatus/jubatus/issues/344>`_)
+    * Test failure on 32bit ubuntu (`#349 <https://github.com/jubatus/jubatus/issues/349>`_, `#396 <https://github.com/jubatus/jubatus/issues/396>`_)
+    * Fix jenerate install path (`#355 <https://github.com/jubatus/jubatus/issues/355>`_, `#404 <https://github.com/jubatus/jubatus/issues/404>`_)
+    * Change error message when mecab.h is not found (`#408 <https://github.com/jubatus/jubatus/issues/408>`_)
+    * Fix include file (`#169 <https://github.com/jubatus/jubatus/issues/169>`_, `#410 <https://github.com/jubatus/jubatus/issues/410>`_)
+    * `#416 <https://github.com/jubatus/jubatus/issues/416>`_
 
 * Bugfix
-    * Implement graceful exit  (#317, #411, #419)
-    * Fix mix interval_{sec,count} added by 1 (#340)
-    * Fix get_status returns uninitialized values issue (#377, #406)
-    * Generate random vectors in make_random. fixes (#398, #401)
-    * Fix insufficient -l flags in jubatus.pc (#403)
-    * Fix linear_mixer.ticktime returns not integer  (#418)
-    * #394
+    * Implement graceful exit  (`#317 <https://github.com/jubatus/jubatus/issues/317>`_, `#411 <https://github.com/jubatus/jubatus/issues/411>`_, `#419 <https://github.com/jubatus/jubatus/issues/419>`_)
+    * Fix mix interval_{sec,count} added by 1 (`#340 <https://github.com/jubatus/jubatus/issues/340>`_)
+    * Fix get_status returns uninitialized values issue (`#377 <https://github.com/jubatus/jubatus/issues/377>`_, `#406 <https://github.com/jubatus/jubatus/issues/406>`_)
+    * Generate random vectors in make_random. fixes (`#398 <https://github.com/jubatus/jubatus/issues/398>`_, `#401 <https://github.com/jubatus/jubatus/issues/401>`_)
+    * Fix insufficient -l flags in jubatus.pc (`#403 <https://github.com/jubatus/jubatus/issues/403>`_)
+    * Fix linear_mixer.ticktime returns not integer  (`#418 <https://github.com/jubatus/jubatus/issues/418>`_)
+    * `#394 <https://github.com/jubatus/jubatus/issues/394>`_
 
 
 Release 0.4.4 - 2013/06/21
 --------------------------
 
 * Improvements
-    * Refactor (#323, #332, #367)
-    * Make juba.*keeper to allow 30 seconds or over as timeout time (#330)
-    * New jenerator (#373)
-    * Add CONTRIBUTING.md (#376, #387)
-    * #188, #322, #333, #354, #390
+    * Refactor (`#323 <https://github.com/jubatus/jubatus/issues/323>`_, `#332 <https://github.com/jubatus/jubatus/issues/332>`_, `#367 <https://github.com/jubatus/jubatus/issues/367>`_)
+    * Make juba.*keeper to allow 30 seconds or over as timeout time (`#330 <https://github.com/jubatus/jubatus/issues/330>`_)
+    * New jenerator (`#373 <https://github.com/jubatus/jubatus/issues/373>`_)
+    * Add CONTRIBUTING.md (`#376 <https://github.com/jubatus/jubatus/issues/376>`_, `#387 <https://github.com/jubatus/jubatus/issues/387>`_)
+    * `#188 <https://github.com/jubatus/jubatus/issues/188>`_, `#322 <https://github.com/jubatus/jubatus/issues/322>`_, `#333 <https://github.com/jubatus/jubatus/issues/333>`_, `#354 <https://github.com/jubatus/jubatus/issues/354>`_, `#390 <https://github.com/jubatus/jubatus/issues/390>`_
 
 * Bugfix
-    * Fix jubavisor to detect child process' exec failure (#215, #362)
-    * Eliminate deadlock (#329, #331, #375)
-    * Fix jubactl's save and load (#342, #383, #384)
-    * Fix jubactl's segfault when using -N option (#363, #388)
-    * #315, #319, #320, #327, #348, #358, #381, #385, #386
+    * Fix jubavisor to detect child process' exec failure (`#215 <https://github.com/jubatus/jubatus/issues/215>`_, `#362 <https://github.com/jubatus/jubatus/issues/362>`_)
+    * Eliminate deadlock (`#329 <https://github.com/jubatus/jubatus/issues/329>`_, `#331 <https://github.com/jubatus/jubatus/issues/331>`_, `#375 <https://github.com/jubatus/jubatus/issues/375>`_)
+    * Fix jubactl's save and load (`#342 <https://github.com/jubatus/jubatus/issues/342>`_, `#383 <https://github.com/jubatus/jubatus/issues/383>`_, `#384 <https://github.com/jubatus/jubatus/issues/384>`_)
+    * Fix jubactl's segfault when using -N option (`#363 <https://github.com/jubatus/jubatus/issues/363>`_, `#388 <https://github.com/jubatus/jubatus/issues/388>`_)
+    * `#315 <https://github.com/jubatus/jubatus/issues/315>`_, `#319 <https://github.com/jubatus/jubatus/issues/319>`_, `#320 <https://github.com/jubatus/jubatus/issues/320>`_, `#327 <https://github.com/jubatus/jubatus/issues/327>`_, `#348 <https://github.com/jubatus/jubatus/issues/348>`_, `#358 <https://github.com/jubatus/jubatus/issues/358>`_, `#381 <https://github.com/jubatus/jubatus/issues/381>`_, `#385 <https://github.com/jubatus/jubatus/issues/385>`_, `#386 <https://github.com/jubatus/jubatus/issues/386>`_
 
 Release 0.4.3 - 2013/04/19
 --------------------------
 
 * Improvements
-    * Support Python 2.4 for building (#296)
+    * Support Python 2.4 for building (`#296 <https://github.com/jubatus/jubatus/issues/296>`_)
     * Code generator 'jenerator' supports Ruby and Python Client
-    * Divide server into ML module and RPC server (#264, #311)
-    * Fixed Naming rule on some machine learning algorithms (#257, #299)
-    * #95, #249, #290, #293, #303, #304, #307, #312, #313, #314, #318
+    * Divide server into ML module and RPC server (`#264 <https://github.com/jubatus/jubatus/issues/264>`_, `#311 <https://github.com/jubatus/jubatus/issues/311>`_)
+    * Fixed Naming rule on some machine learning algorithms (`#257 <https://github.com/jubatus/jubatus/issues/257>`_, `#299 <https://github.com/jubatus/jubatus/issues/299>`_)
+    * `#95 <https://github.com/jubatus/jubatus/issues/95>`_, `#249 <https://github.com/jubatus/jubatus/issues/249>`_, `#290 <https://github.com/jubatus/jubatus/issues/290>`_, `#293 <https://github.com/jubatus/jubatus/issues/293>`_, `#303 <https://github.com/jubatus/jubatus/issues/303>`_, `#304 <https://github.com/jubatus/jubatus/issues/304>`_, `#307 <https://github.com/jubatus/jubatus/issues/307>`_, `#312 <https://github.com/jubatus/jubatus/issues/312>`_, `#313 <https://github.com/jubatus/jubatus/issues/313>`_, `#314 <https://github.com/jubatus/jubatus/issues/314>`_, `#318 <https://github.com/jubatus/jubatus/issues/318>`_
 
 * Bugfix
-    * anomaly: doesn't use weight_manager in fv_converter (#309)
-    * classifier: PA2 doesn't use config (#302)
-    * #301
+    * anomaly: doesn't use weight_manager in fv_converter (`#309 <https://github.com/jubatus/jubatus/issues/309>`_)
+    * classifier: PA2 doesn't use config (`#302 <https://github.com/jubatus/jubatus/issues/302>`_)
+    * `#301 <https://github.com/jubatus/jubatus/issues/301>`_
 
 
 Release 0.4.2 - 2013/03/15
 --------------------------
 
 * Improvements
-    * Feature extraction configration supports exception rules (#253)
-    * Add 'clear' method for classifier, regression and stat (#200, #279)
-    * Keeper supports configuration of session pool (#266)
-    * Add 'get_client' method for each clients (related #244)
-    * Check if thread local variables are enable in configure (#283)
-    * Output logs when server started (#258)
-    * Output logs when server received signal (#208)
+    * Feature extraction configration supports exception rules (`#253 <https://github.com/jubatus/jubatus/issues/253>`_)
+    * Add 'clear' method for classifier, regression and stat (`#200 <https://github.com/jubatus/jubatus/issues/200>`_, `#279 <https://github.com/jubatus/jubatus/issues/279>`_)
+    * Keeper supports configuration of session pool (`#266 <https://github.com/jubatus/jubatus/issues/266>`_)
+    * Add 'get_client' method for each clients (related `#244 <https://github.com/jubatus/jubatus/issues/244>`_)
+    * Check if thread local variables are enable in configure (`#283 <https://github.com/jubatus/jubatus/issues/283>`_)
+    * Output logs when server started (`#258 <https://github.com/jubatus/jubatus/issues/258>`_)
+    * Output logs when server received signal (`#208 <https://github.com/jubatus/jubatus/issues/208>`_)
 
 * Bugfix
-    * fv_converter may revert wrong feature (#247)
-    * Fix PA update equation (#254)
-    * Fix CW update equation (#277)
-    * Segfaults when point-to-point (tap) interface is installed (#273)
-    * recommender/anomaly: does not call clear() for weight manager (#282)
-    * ux_splitter plug-in does not raise error when directory is specified for dict_path (#286)
-    * #229, #263, #267, #271, #278
+    * fv_converter may revert wrong feature (`#247 <https://github.com/jubatus/jubatus/issues/247>`_)
+    * Fix PA update equation (`#254 <https://github.com/jubatus/jubatus/issues/254>`_)
+    * Fix CW update equation (`#277 <https://github.com/jubatus/jubatus/issues/277>`_)
+    * Segfaults when point-to-point (tap) interface is installed (`#273 <https://github.com/jubatus/jubatus/issues/273>`_)
+    * recommender/anomaly: does not call clear() for weight manager (`#282 <https://github.com/jubatus/jubatus/issues/282>`_)
+    * ux_splitter plug-in does not raise error when directory is specified for dict_path (`#286 <https://github.com/jubatus/jubatus/issues/286>`_)
+    * `#229 <https://github.com/jubatus/jubatus/issues/229>`_, `#263 <https://github.com/jubatus/jubatus/issues/263>`_, `#267 <https://github.com/jubatus/jubatus/issues/267>`_, `#271 <https://github.com/jubatus/jubatus/issues/271>`_, `#278 <https://github.com/jubatus/jubatus/issues/278>`_
 
 
 Release 0.4.1 - 2013/02/15
 --------------------------
 
 * Improvements
-    * New code generator 'jenerator' for framework users (#240)
+    * New code generator 'jenerator' for framework users (`#240 <https://github.com/jubatus/jubatus/issues/240>`_)
     * Applied coding rules based on Google C++ Style Guide
-    * jubaconv accepts v0.4.x configuration format (#223, #241)
-    * jubaconfig validates JSON syntax of configuration (#226, #245)
-    * server/keeper behaves more stably in distributed mode when failed to start listening (#201)
-    * pkg-config manifest for Jubatus clients (#228)
+    * jubaconv accepts v0.4.x configuration format (`#223 <https://github.com/jubatus/jubatus/issues/223>`_, `#241 <https://github.com/jubatus/jubatus/issues/241>`_)
+    * jubaconfig validates JSON syntax of configuration (`#226 <https://github.com/jubatus/jubatus/issues/226>`_, `#245 <https://github.com/jubatus/jubatus/issues/245>`_)
+    * server/keeper behaves more stably in distributed mode when failed to start listening (`#201 <https://github.com/jubatus/jubatus/issues/201>`_)
+    * pkg-config manifest for Jubatus clients (`#228 <https://github.com/jubatus/jubatus/issues/228>`_)
 
 * Bugfix
-    * jubastat returns min/max from values only the current window (#238, #242)
-    * #230, #231, #233, #234, #235, #237, #248
+    * jubastat returns min/max from values only the current window (`#238 <https://github.com/jubatus/jubatus/issues/238>`_, `#242 <https://github.com/jubatus/jubatus/issues/242>`_)
+    * `#230 <https://github.com/jubatus/jubatus/issues/230>`_, `#231 <https://github.com/jubatus/jubatus/issues/231>`_, `#233 <https://github.com/jubatus/jubatus/issues/233>`_, `#234 <https://github.com/jubatus/jubatus/issues/234>`_, `#235 <https://github.com/jubatus/jubatus/issues/235>`_, `#237 <https://github.com/jubatus/jubatus/issues/237>`_, `#248 <https://github.com/jubatus/jubatus/issues/248>`_
 
 
 Release 0.4.0 - 2013/01/11
@@ -526,37 +526,37 @@ Release 0.4.0 - 2013/01/11
         * Calculate anomaly measure value
 
 * Improvements
-    * Change RPC implementation to msgpack-rpc based (#27)
+    * Change RPC implementation to msgpack-rpc based (`#27 <https://github.com/jubatus/jubatus/issues/27>`_)
         * [ATTENTION] Requires jubatus-mpio and jubatus-msgpack-rpc to install
-        * Add mpidl's output converter 'mpidlconv' (#210)
+        * Add mpidl's output converter 'mpidlconv' (`#210 <https://github.com/jubatus/jubatus/issues/210>`_)
     * Remove set_config API
         * Standalone mode: specify config file using command option '-f, --configpath'
-        * Multinode mode: store config data to Zookeeper using jubaconfig (#164)
-    * More flexible configration (#38)
-        * Support hyper-parameters (#197)
-    * Commonize name of variables and functions (#203)
+        * Multinode mode: store config data to Zookeeper using jubaconfig (`#164 <https://github.com/jubatus/jubatus/issues/164>`_)
+    * More flexible configration (`#38 <https://github.com/jubatus/jubatus/issues/38>`_)
+        * Support hyper-parameters (`#197 <https://github.com/jubatus/jubatus/issues/197>`_)
+    * Commonize name of variables and functions (`#203 <https://github.com/jubatus/jubatus/issues/203>`_)
     * Add or Change command options
-        * Add bind IP address option '-b, --listen_addr' (#152)
-        * Add bind network interfance option '-B, --listen_if' (#152, #214)
-        * Check if logging directory specified by '-l, --logdir' is writeable (#206)
-        * Add verbosity of log messages option '-e, --loglevel' (#207)
+        * Add bind IP address option '-b, --listen_addr' (`#152 <https://github.com/jubatus/jubatus/issues/152>`_)
+        * Add bind network interfance option '-B, --listen_if' (`#152 <https://github.com/jubatus/jubatus/issues/152>`_, `#214 <https://github.com/jubatus/jubatus/issues/214>`_)
+        * Check if logging directory specified by '-l, --logdir' is writeable (`#206 <https://github.com/jubatus/jubatus/issues/206>`_)
+        * Add verbosity of log messages option '-e, --loglevel' (`#207 <https://github.com/jubatus/jubatus/issues/207>`_)
         * Add configuration file option '-f, --configpath'
-        * Change '-d, --tmpdir' to '-d, --datadir' (#198)
+        * Change '-d, --tmpdir' to '-d, --datadir' (`#198 <https://github.com/jubatus/jubatus/issues/198>`_)
     * Improve logging
-        * Not separate log file for each log level (#207)
-        * Add start save/load logs (#195)
+        * Not separate log file for each log level (`#207 <https://github.com/jubatus/jubatus/issues/207>`_)
+        * Add start save/load logs (`#195 <https://github.com/jubatus/jubatus/issues/195>`_)
         * Add many debug logs
 
 * Bugfix
-    * Client symbols may conflict because of using same namespace (#84)
-    * Fix shortest_path when target is found before reaching landmark (#177)
-    * Commonize RPC return types and values (#193)
-    * Segfaults when plugin throws JUBATUS_EXCEPTION (#211)
-    * Fix classifier AROW hyper-parameter conversion (#225)
-    * #86, #184, #204, #213, #219
+    * Client symbols may conflict because of using same namespace (`#84 <https://github.com/jubatus/jubatus/issues/84>`_)
+    * Fix shortest_path when target is found before reaching landmark (`#177 <https://github.com/jubatus/jubatus/issues/177>`_)
+    * Commonize RPC return types and values (`#193 <https://github.com/jubatus/jubatus/issues/193>`_)
+    * Segfaults when plugin throws JUBATUS_EXCEPTION (`#211 <https://github.com/jubatus/jubatus/issues/211>`_)
+    * Fix classifier AROW hyper-parameter conversion (`#225 <https://github.com/jubatus/jubatus/issues/225>`_)
+    * `#86 <https://github.com/jubatus/jubatus/issues/86>`_, `#184 <https://github.com/jubatus/jubatus/issues/184>`_, `#204 <https://github.com/jubatus/jubatus/issues/204>`_, `#213 <https://github.com/jubatus/jubatus/issues/213>`_, `#219 <https://github.com/jubatus/jubatus/issues/219>`_
 
 * Refactoring
-    * #186, #187, #191, #192, #199
+    * `#186 <https://github.com/jubatus/jubatus/issues/186>`_, `#187 <https://github.com/jubatus/jubatus/issues/187>`_, `#191 <https://github.com/jubatus/jubatus/issues/191>`_, `#192 <https://github.com/jubatus/jubatus/issues/192>`_, `#199 <https://github.com/jubatus/jubatus/issues/199>`_
 
 
 Release 0.3.4 - 2012/11/26
@@ -564,58 +564,58 @@ Release 0.3.4 - 2012/11/26
 
 * Improvements
     * Add --logdir option
-    * Add --enable-debug option to configure (#130)
-    * Catch bad cast of fv_converter (#170)
+    * Add --enable-debug option to configure (`#130 <https://github.com/jubatus/jubatus/issues/130>`_)
+    * Catch bad cast of fv_converter (`#170 <https://github.com/jubatus/jubatus/issues/170>`_)
 
 * Bugfix
-    * Plugin basename specification does not work correctly (#57)
-    * MIX put_diff/get_diff and update/analyze RPC can be executed on the same time (#171)
-    * #121, #131, #136, #150, #155, #156, #157, #160, #163, #165, #167, #172, #179, #180
+    * Plugin basename specification does not work correctly (`#57 <https://github.com/jubatus/jubatus/issues/57>`_)
+    * MIX put_diff/get_diff and update/analyze RPC can be executed on the same time (`#171 <https://github.com/jubatus/jubatus/issues/171>`_)
+    * `#121 <https://github.com/jubatus/jubatus/issues/121>`_, `#131 <https://github.com/jubatus/jubatus/issues/131>`_, `#136 <https://github.com/jubatus/jubatus/issues/136>`_, `#150 <https://github.com/jubatus/jubatus/issues/150>`_, `#155 <https://github.com/jubatus/jubatus/issues/155>`_, `#156 <https://github.com/jubatus/jubatus/issues/156>`_, `#157 <https://github.com/jubatus/jubatus/issues/157>`_, `#160 <https://github.com/jubatus/jubatus/issues/160>`_, `#163 <https://github.com/jubatus/jubatus/issues/163>`_, `#165 <https://github.com/jubatus/jubatus/issues/165>`_, `#167 <https://github.com/jubatus/jubatus/issues/167>`_, `#172 <https://github.com/jubatus/jubatus/issues/172>`_, `#179 <https://github.com/jubatus/jubatus/issues/179>`_, `#180 <https://github.com/jubatus/jubatus/issues/180>`_
 
 
 Release 0.3.3 - 2012/10/29
 --------------------------
 
 * Improvements
-    * deb package (#14)
-    * Jubatus loads plugin from default directory (#57)
-    * Add hash_max_size option to learn in fixed-size memory (#67)
-    * OS X Homebrew packaging (#116)
-    * GCC compilation version <= 4.2 when zookeeper enabled (#60)
-    * Experimental support for Clang compilation (#100)
+    * deb package (`#14 <https://github.com/jubatus/jubatus/issues/14>`_)
+    * Jubatus loads plugin from default directory (`#57 <https://github.com/jubatus/jubatus/issues/57>`_)
+    * Add hash_max_size option to learn in fixed-size memory (`#67 <https://github.com/jubatus/jubatus/issues/67>`_)
+    * OS X Homebrew packaging (`#116 <https://github.com/jubatus/jubatus/issues/116>`_)
+    * GCC compilation version <= 4.2 when zookeeper enabled (`#60 <https://github.com/jubatus/jubatus/issues/60>`_)
+    * Experimental support for Clang compilation (`#100 <https://github.com/jubatus/jubatus/issues/100>`_)
     * Make the timeout smaller in unittest
     * libmecab_splitter works well in multi-thread environment, and now only support mecab ver. 0.99 or later
     * word_splitter::split method is now constant
-    * global_id_generator(standalone-mode) for graph, that supports 32 bit environment (#135)
+    * global_id_generator(standalone-mode) for graph, that supports 32 bit environment (`#135 <https://github.com/jubatus/jubatus/issues/135>`_)
     * Use (document_frequency + 1) to calculate IDF weight to avoid inifinity
 
 * Bugfix
-    * #94, #104, #106, #108, #110, #111, #113, #114, #117, #118, #124, #126, #129, #133, #138, #139, #146, #148
+    * `#94 <https://github.com/jubatus/jubatus/issues/94>`_, `#104 <https://github.com/jubatus/jubatus/issues/104>`_, `#106 <https://github.com/jubatus/jubatus/issues/106>`_, `#108 <https://github.com/jubatus/jubatus/issues/108>`_, `#110 <https://github.com/jubatus/jubatus/issues/110>`_, `#111 <https://github.com/jubatus/jubatus/issues/111>`_, `#113 <https://github.com/jubatus/jubatus/issues/113>`_, `#114 <https://github.com/jubatus/jubatus/issues/114>`_, `#117 <https://github.com/jubatus/jubatus/issues/117>`_, `#118 <https://github.com/jubatus/jubatus/issues/118>`_, `#124 <https://github.com/jubatus/jubatus/issues/124>`_, `#126 <https://github.com/jubatus/jubatus/issues/126>`_, `#129 <https://github.com/jubatus/jubatus/issues/129>`_, `#133 <https://github.com/jubatus/jubatus/issues/133>`_, `#138 <https://github.com/jubatus/jubatus/issues/138>`_, `#139 <https://github.com/jubatus/jubatus/issues/139>`_, `#146 <https://github.com/jubatus/jubatus/issues/146>`_, `#148 <https://github.com/jubatus/jubatus/issues/148>`_
 
 
 Release 0.3.2 - 2012/09/21
 --------------------------
 
 * Improvements
-    * jubavisor/jubactl support jubatus server options (#75)
-    * jubadoc: document generator (.idl => .rst) (#88)
+    * jubavisor/jubactl support jubatus server options (`#75 <https://github.com/jubatus/jubatus/issues/75>`_)
+    * jubadoc: document generator (.idl => .rst) (`#88 <https://github.com/jubatus/jubatus/issues/88>`_)
     * jenerator: enabled -o option to specify output directory
-    * yum (RPM) packaging (#40)
+    * yum (RPM) packaging (`#40 <https://github.com/jubatus/jubatus/issues/40>`_)
 
 * Bugfix
-    * #51, #76, #77, #79, #83, #90, #91, #96, #98, #99, #100, #101, #102, #103
+    * `#51 <https://github.com/jubatus/jubatus/issues/51>`_, `#76 <https://github.com/jubatus/jubatus/issues/76>`_, `#77 <https://github.com/jubatus/jubatus/issues/77>`_, `#79 <https://github.com/jubatus/jubatus/issues/79>`_, `#83 <https://github.com/jubatus/jubatus/issues/83>`_, `#90 <https://github.com/jubatus/jubatus/issues/90>`_, `#91 <https://github.com/jubatus/jubatus/issues/91>`_, `#96 <https://github.com/jubatus/jubatus/issues/96>`_, `#98 <https://github.com/jubatus/jubatus/issues/98>`_, `#99 <https://github.com/jubatus/jubatus/issues/99>`_, `#100 <https://github.com/jubatus/jubatus/issues/100>`_, `#101 <https://github.com/jubatus/jubatus/issues/101>`_, `#102 <https://github.com/jubatus/jubatus/issues/102>`_, `#103 <https://github.com/jubatus/jubatus/issues/103>`_
 
 
 Release 0.3.1 - 2012/07/20
 --------------------------
 
 * Improvements
-    * RPC enhances to many exceptions and provide new error handling interface (#49)
-    * JSON interface for set_config APIs (#44)
-    * jubavisor close zk connection correctly (#74)
+    * RPC enhances to many exceptions and provide new error handling interface (`#49 <https://github.com/jubatus/jubatus/issues/49>`_)
+    * JSON interface for set_config APIs (`#44 <https://github.com/jubatus/jubatus/issues/44>`_)
+    * jubavisor close zk connection correctly (`#74 <https://github.com/jubatus/jubatus/issues/74>`_)
 
 * Bugfix
-    * #73, #69, #66, #65
+    * `#73 <https://github.com/jubatus/jubatus/issues/73>`_, `#69 <https://github.com/jubatus/jubatus/issues/69>`_, `#66 <https://github.com/jubatus/jubatus/issues/66>`_, `#65 <https://github.com/jubatus/jubatus/issues/65>`_
 
 
 Release 0.3.0 - 2012/06/29
@@ -626,14 +626,14 @@ Release 0.3.0 - 2012/06/29
         * Centrality computation
         * Shortest path search
     * New neighbor-search algorithm for recommender: minhash
-    * installs pkgconfig file (#42, jubatus.pc)
-    * jubavisor handling signal (#53)
-    * Exception handling and error outputs (#55)
+    * installs pkgconfig file (`#42 <https://github.com/jubatus/jubatus/issues/42>`_, jubatus.pc)
+    * jubavisor handling signal (`#53 <https://github.com/jubatus/jubatus/issues/53>`_)
+    * Exception handling and error outputs (`#55 <https://github.com/jubatus/jubatus/issues/55>`_)
 
 * Bugfix
-    * internal API get_storage implemented again (#21)
-    * Forgot ignoring signal in keeper #47
-    * #54, #45, #15
+    * internal API get_storage implemented again (`#21 <https://github.com/jubatus/jubatus/issues/21>`_)
+    * Forgot ignoring signal in keeper `#47 <https://github.com/jubatus/jubatus/issues/47>`_
+    * `#54 <https://github.com/jubatus/jubatus/issues/54>`_, `#45 <https://github.com/jubatus/jubatus/issues/45>`_, `#15 <https://github.com/jubatus/jubatus/issues/15>`_
 
 
 Release 0.2.3 - 2012/06/08
@@ -646,10 +646,10 @@ Release 0.2.3 - 2012/06/08
     * Timeout in unittest expanded
 
 * Bugfix
-    * jubactl doesn't work ver 0.2 and later #13
-    * jubavisor doesn't work on daemon mode #5
+    * jubactl doesn't work ver 0.2 and later `#13 <https://github.com/jubatus/jubatus/issues/13>`_
+    * jubavisor doesn't work on daemon mode `#5 <https://github.com/jubatus/jubatus/issues/5>`_
     * Asynchronous mprpc client critical bug
-    * #47, #50, #34, #36, #37, #31, #19, and other small bugfix
+    * `#47 <https://github.com/jubatus/jubatus/issues/47>`_, `#50 <https://github.com/jubatus/jubatus/issues/50>`_, `#34 <https://github.com/jubatus/jubatus/issues/34>`_, `#36 <https://github.com/jubatus/jubatus/issues/36>`_, `#37 <https://github.com/jubatus/jubatus/issues/37>`_, `#31 <https://github.com/jubatus/jubatus/issues/31>`_, `#19 <https://github.com/jubatus/jubatus/issues/19>`_, and other small bugfix
 
 
 Release 0.2.2 - 2012/04/06
@@ -666,14 +666,14 @@ Release 0.2.2 - 2012/04/06
     * A bit more tested than previous releases
 
 * Bugfix
-    * #30, #29, #22
+    * `#30 <https://github.com/jubatus/jubatus/issues/30>`_, `#29 <https://github.com/jubatus/jubatus/issues/29>`_, `#22 <https://github.com/jubatus/jubatus/issues/22>`_
 
 
 Release 0.2.1 - 2012/03/13
 --------------------------
 
 * Bugfix
-    * #28
+    * `#28 <https://github.com/jubatus/jubatus/issues/28>`_
 
 
 Release 0.2.0 - 2012/02/16
