@@ -115,6 +115,7 @@ You can also download the HTML documentation (snapshot of the website) for the v
 
 Older client libraries are available via `our download sidownload.jubat.us/>`_ (not supported).
 
-# Jubakit
+Jubakit
+===============
 
 * Jubakit 0.1.0 is compatibile with Jubatus 0.8.0 or later.
