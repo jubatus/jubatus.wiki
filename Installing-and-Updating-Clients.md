@@ -41,4 +41,4 @@ For example, if you are using Maven, the configuration can be written as follows
 ### C++
 
 C++ clients are included in the Jubatus distribution.
-You can also manually copy client header files of version $VERSION from `https://github.com/jubatus/jubatus/tree/$VERSION/jubatus/client` (e.g., [0.9.0](https://github.com/jubatus/jubatus/tree/0.9.0/jubatus/client)) to your project.
+You can also manually copy client header files of version `$VERSION` from `https://github.com/jubatus/jubatus/tree/$VERSION/jubatus/client` (e.g., [0.9.0](https://github.com/jubatus/jubatus/tree/0.9.0/jubatus/client)) to your project.
