@@ -17,7 +17,7 @@ If you need to install or upgrade Jubatus Client, please refer to the following 
 
 ### Java
 
-Set your build tools to use the Jubatus Maven repository and add a dependency to `jubatus` artifact.
+Set your build tools to use the Jubatus Maven repository and add a dependency to the specific version of `jubatus` artifact.
 For example, if you are using Maven, the configuration can be written as follows:
 
 ```xml
