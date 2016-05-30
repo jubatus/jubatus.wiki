@@ -41,4 +41,4 @@ Jubatus クライアントのインストールとアップデートの手順は
 ### C++
 
 C++ クライアントは Jubatus の一部として配布されています。
-バージョン `$VERSION` のクライアントヘッダファイルを `https://github.com/jubatus/jubatus/tree/$VERSION/jubatus/client` (例: [0.9.0](https://github.com/jubatus/jubatus/tree/0.9.0/jubatus/client) からあなたのプロジェクトにコピーすることもできます。
+バージョン `$VERSION` のクライアントヘッダファイルを `https://github.com/jubatus/jubatus/tree/$VERSION/jubatus/client` (例: [0.9.0](https://github.com/jubatus/jubatus/tree/0.9.0/jubatus/client)) からあなたのプロジェクトにコピーすることもできます。
