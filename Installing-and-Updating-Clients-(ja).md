@@ -1,5 +1,3 @@
-クライアントのインストールと更新
-
 Jubatus の各バージョンは、対応するバージョンの Jubatus クライアントと互換性があります。
 互換性の対応関係は [Client Compatibility and Documentation](Client Compatibility and Documentation) をご覧ください。
 
