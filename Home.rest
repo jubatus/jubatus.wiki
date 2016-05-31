@@ -7,7 +7,7 @@ Jubatus Wiki
 
 * [[Client Compatibility and Documentation|Client-Compatibility-and-Documentation]]
 * [[Supported Library Versions|Supported-Library-Versions]]
-* [[Meeting Notes|Meeting Notes]]
+* [[Installing and Updating Clients]] ([[ja|Installing and Updating Clients (ja)]])
 
 For Developers and Contributors
 -----------------------------------
@@ -25,3 +25,8 @@ For Developers and Contributors
     - [[Jubatus Client Developer's Guide (Japanese)|Jubatus-Client-Developer's-Guide-(ja)]]
     - [[Save and Load Policy (Japanese)|Save-and-Load-Policy-(ja)]]
     - [[ZooKeeper Connection Handling (Japanese)|ZooKeeper-Connection-Handling-(ja)]]
+
+Community
+-----------------------------------
+
+* [[Meeting Notes|Meeting Notes]]
