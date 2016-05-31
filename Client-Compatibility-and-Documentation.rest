@@ -121,5 +121,5 @@ Older client libraries are available via `our download site <http://download.jub
 Jubakit
 ===============
 
-* Jubakit 0.2.0 is compatibile with Jubatus 0.8.0 or later.  Some features (`Weight` service) require Jubatus 0.9.1 or later.
+* Jubakit 0.2.0 is compatibile with Jubatus 0.8.0 or later.  `Anomaly` service requires Jubatus 0.9.0 or later.  `Weight` service requires Jubatus 0.9.1 or later.
 * Jubakit 0.1.0 is compatibile with Jubatus 0.8.0 or later.
