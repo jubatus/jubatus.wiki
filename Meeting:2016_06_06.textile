@@ -6,7 +6,7 @@ h2. Development Team Meeting
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
 
-* 1.0.0 リリース
+* 0.9.2 リリース
 ** コードフリーズ: 2016/06/23(木)
 ** リリース: 2016/06/27(月)
 
@@ -20,8 +20,8 @@ h3. Issues & Pull-Requests
 ** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc
 
 * 今回リリースがターゲットとなっている Issue & Pull-Request
-** "jubatus":https://github.com/jubatus/jubatus/milestones/1.0.0
-** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/1.0.0
+** "jubatus":https://github.com/jubatus/jubatus/milestones/0.9.2
+** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/0.9.2
 
 * ユーザ対応など
 
