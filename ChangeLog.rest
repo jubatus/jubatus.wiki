@@ -527,61 +527,60 @@ Release 0.4.2 - 2013/03/15
 
 
 Release 0.4.1 - 2013/02/15
-10--------------------------
-0 
-2* Improvements
-7569    * New code generator 'jenerator' for framework users (`#240 <https://github.com/jubatus/jubatus/issues/240>`_)
-     * Applied coding rules based on Google C++ Style Guide
- 1    * jubaconv accepts v0.4.x configuration format (`#223 <https://github.com/jubatus/jubatus/issues/223>`_, `#241 <https://github.com/jubatus/jubatus/issues/241>`_)
-00    * jubaconfig validates JSON syntax of configuration (`#226 <https://github.com/jubatus/jubatus/issues/226>`_, `#245 <https://github.com/jubatus/jubatus/issues/245>`_)
-     * server/keeper behaves more stably in distributed mode when failed to start listening (`#201 <https://github.com/jubatus/jubatus/issues/201>`_)
-27    * pkg-config manifest for Jubatus clients (`#228 <https://github.com/jubatus/jubatus/issues/228>`_)
-5
-* Bugfix
-69     * jubastat returns min/max from values only the current window (`#238 <https://github.com/jubatus/jubatus/issues/238>`_, `#242 <https://github.com/jubatus/jubatus/issues/242>`_)
-   0      * `#230 <https://github.com/jubatus/jubatus/issues/230>`_, `#231 <https://github.com/jubatus/jubatus/issues/231>`_, `#233 <https://github.com/jubatus/jubatus/issues/233>`_, `#234 <https://github.com/jubatus/jubatus/issues/234>`_, `#235 <https://github.com/jubatus/jubatus/issues/235>`_, `#237 <https://github.com/jubatus/jubatus/issues/237>`_, `#248 <https://github.com/jubatus/jubatus/issues/248>`_
+--------------------------
 
- 
+* Improvements
+    * New code generator 'jenerator' for framework users (`#240 <https://github.com/jubatus/jubatus/issues/240>`_)
+    * Applied coding rules based on Google C++ Style Guide
+    * jubaconv accepts v0.4.x configuration format (`#223 <https://github.com/jubatus/jubatus/issues/223>`_, `#241 <https://github.com/jubatus/jubatus/issues/241>`_)
+    * jubaconfig validates JSON syntax of configuration (`#226 <https://github.com/jubatus/jubatus/issues/226>`_, `#245 <https://github.com/jubatus/jubatus/issues/245>`_)
+    * server/keeper behaves more stably in distributed mode when failed to start listening (`#201 <https://github.com/jubatus/jubatus/issues/201>`_)
+    * pkg-config manifest for Jubatus clients (`#228 <https://github.com/jubatus/jubatus/issues/228>`_)
+
+* Bugfix
+    * jubastat returns min/max from values only the current window (`#238 <https://github.com/jubatus/jubatus/issues/238>`_, `#242 <https://github.com/jubatus/jubatus/issues/242>`_)
+    * `#230 <https://github.com/jubatus/jubatus/issues/230>`_, `#231 <https://github.com/jubatus/jubatus/issues/231>`_, `#233 <https://github.com/jubatus/jubatus/issues/233>`_, `#234 <https://github.com/jubatus/jubatus/issues/234>`_, `#235 <https://github.com/jubatus/jubatus/issues/235>`_, `#237 <https://github.com/jubatus/jubatus/issues/237>`_, `#248 <https://github.com/jubatus/jubatus/issues/248>`_
+
+
 Release 0.4.0 - 2013/01/11
- --------------------------
+--------------------------
 
- * New machine learning service
-0    * Distributed Anomaly Detection (jubaanomaly)
-         * Calculate anomaly measure value
+* New machine learning service
+    * Distributed Anomaly Detection (jubaanomaly)
+        * Calculate anomaly measure value
 
- 1* Improvements
-22    * Change RPC implementation to msgpack-rpc based (`#27 <https://github.com/jubatus/jubatus/issues/27>`_)
-4        * [ATTENTION] Requires jubatus-mpio and jubatus-msgpack-rpc to install
-1         * Add mpidl's output converter 'mpidlconv' (`#210 <https://github.com/jubatus/jubatus/issues/210>`_)
-     * Remove set_config API
+* Improvements
+    * Change RPC implementation to msgpack-rpc based (`#27 <https://github.com/jubatus/jubatus/issues/27>`_)
+        * [ATTENTION] Requires jubatus-mpio and jubatus-msgpack-rpc to install
+        * Add mpidl's output converter 'mpidlconv' (`#210 <https://github.com/jubatus/jubatus/issues/210>`_)
+    * Remove set_config API
         * Standalone mode: specify config file using command option '-f, --configpath'
-          * Multinode mode: store config data to Zookeeper using jubaconfig (`#164 <https://github.com/jubatus/jubatus/issues/164>`_)
-      * More flexible configration (`#38 <https://github.com/jubatus/jubatus/issues/38>`_)
-0         * Support hyper-parameters (`#197 <https://github.com/jubatus/jubatus/issues/197>`_)
- 0    * Commonize name of variables and functions (`#203 <https://github.com/jubatus/jubatus/issues/203>`_)
+        * Multinode mode: store config data to Zookeeper using jubaconfig (`#164 <https://github.com/jubatus/jubatus/issues/164>`_)
+    * More flexible configration (`#38 <https://github.com/jubatus/jubatus/issues/38>`_)
+        * Support hyper-parameters (`#197 <https://github.com/jubatus/jubatus/issues/197>`_)
+    * Commonize name of variables and functions (`#203 <https://github.com/jubatus/jubatus/issues/203>`_)
     * Add or Change command options
-:        * Add bind IP address option '-b, --listen_addr' (`#152 <https://github.com/jubatus/jubatus/issues/152>`_)
-00:        * Add bind network interfance option '-B, --listen_if' (`#152 <https://github.com/jubatus/jubatus/issues/152>`_, `#214 <https://github.com/jubatus/jubatus/issues/214>`_)
-02        * Check if logging directory specified by '-l, --logdir' is writeable (`#206 <https://github.com/jubatus/jubatus/issues/206>`_)
-          * Add verbosity of log messages option '-e, --loglevel' (`#207 <https://github.com/jubatus/jubatus/issues/207>`_)
-0        * Add configuration file option '-f, --configpath'
-:        * Change '-d, --tmpdir' to '-d, --datadir' (`#198 <https://github.com/jubatus/jubatus/issues/198>`_)
-0    * Improve logging
-0        * Not separate log file for each log level (`#207 <https://github.com/jubatus/jubatus/issues/207>`_)
-:0        * Add start save/load logs (`#195 <https://github.com/jubatus/jubatus/issues/195>`_)
+        * Add bind IP address option '-b, --listen_addr' (`#152 <https://github.com/jubatus/jubatus/issues/152>`_)
+        * Add bind network interfance option '-B, --listen_if' (`#152 <https://github.com/jubatus/jubatus/issues/152>`_, `#214 <https://github.com/jubatus/jubatus/issues/214>`_)
+        * Check if logging directory specified by '-l, --logdir' is writeable (`#206 <https://github.com/jubatus/jubatus/issues/206>`_)
+        * Add verbosity of log messages option '-e, --loglevel' (`#207 <https://github.com/jubatus/jubatus/issues/207>`_)
+        * Add configuration file option '-f, --configpath'
+        * Change '-d, --tmpdir' to '-d, --datadir' (`#198 <https://github.com/jubatus/jubatus/issues/198>`_)
+    * Improve logging
+        * Not separate log file for each log level (`#207 <https://github.com/jubatus/jubatus/issues/207>`_)
+        * Add start save/load logs (`#195 <https://github.com/jubatus/jubatus/issues/195>`_)
         * Add many debug logs
-2
+
 * Bugfix
- -    * Client symbols may conflict because of using same namespace (`#84 <https://github.com/jubatus/jubatus/issues/84>`_)
+    * Client symbols may conflict because of using same namespace (`#84 <https://github.com/jubatus/jubatus/issues/84>`_)
     * Fix shortest_path when target is found before reaching landmark (`#177 <https://github.com/jubatus/jubatus/issues/177>`_)
     * Commonize RPC return types and values (`#193 <https://github.com/jubatus/jubatus/issues/193>`_)
     * Segfaults when plugin throws JUBATUS_EXCEPTION (`#211 <https://github.com/jubatus/jubatus/issues/211>`_)
--:    * Fix classifier AROW hyper-parameter conversion (`#225 <https://github.com/jubatus/jubatus/issues/225>`_)
---:--    * `#86 <https://github.com/jubatus/jubatus/issues/86>`_, `#184 <https://github.com/jubatus/jubatus/issues/184>`_, `#204 <https://github.com/jubatus/jubatus/issues/204>`_, `#213 <https://github.com/jubatus/jubatus/issues/213>`_, `#219 <https://github.com/jubatus/jubatus/issues/219>`_
- 
-* Refactoring
- 263k    * `#186 <https://github.com/jubatus/jubatus/issues/186>`_, `#187 <https://github.com/jubatus/jubatus/issues/187>`_, `#191 <https://github.com/jubatus/jubatus/issues/191>`_, `#192 <https://github.com/jubatus/jubatus/issues/192>`_, `#199 <https://github.com/jubatus/jubatus/issues/199>`_
+    * Fix classifier AROW hyper-parameter conversion (`#225 <https://github.com/jubatus/jubatus/issues/225>`_)
+    * `#86 <https://github.com/jubatus/jubatus/issues/86>`_, `#184 <https://github.com/jubatus/jubatus/issues/184>`_, `#204 <https://github.com/jubatus/jubatus/issues/204>`_, `#213 <https://github.com/jubatus/jubatus/issues/213>`_, `#219 <https://github.com/jubatus/jubatus/issues/219>`_
 
+* Refactoring
+    * `#186 <https://github.com/jubatus/jubatus/issues/186>`_, `#187 <https://github.com/jubatus/jubatus/issues/187>`_, `#191 <https://github.com/jubatus/jubatus/issues/191>`_, `#192 <https://github.com/jubatus/jubatus/issues/192>`_, `#199 <https://github.com/jubatus/jubatus/issues/199>`_
 
 
 Release 0.3.4 - 2012/11/26
