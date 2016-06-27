@@ -2,7 +2,7 @@ Each Jubatus versions are compatible with the following versions of the client l
 You can also download the HTML documentation (snapshot of the website) for the version.
 
 .. _Online: http://jubat.us/
-.. _0.9.1: https://github.com/jubatus/jubatus.github.com/archive/dac7920ec6b4bf196d2f811ad36b454b4a594645.tar.gz
+.. _0.9.1: https://github.com/jubatus/jubatus.github.com/archive/411ff109c4a60e1684720c2b9a84c94a85d29dca.tar.gz
 .. _0.9.0: https://github.com/jubatus/jubatus.github.com/archive/290b46b1272e933152ed9932e17dde14db14c9c1.tar.gz
 .. _0.8.9: https://github.com/jubatus/jubatus.github.com/archive/b75449f1e9cd80a80a0d28621bdeb16278fda790.tar.gz
 .. _0.8.8: https://github.com/jubatus/jubatus.github.com/archive/16bff391f71b7158674b374194edf979f88e34d7.tar.gz
