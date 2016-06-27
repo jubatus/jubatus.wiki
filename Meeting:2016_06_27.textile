@@ -28,7 +28,7 @@ h3. Issues & Pull-Requests
 * 次回イベント
 
 * 次回打ち合わせ予定
-** 2016-06-27 10:00-12:00 @ Telephone Conference
+** 2016-07-04 10:00-12:00 @ Telephone Conference
 
 h3. Discussion
 
