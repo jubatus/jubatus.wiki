@@ -1,3 +1,16 @@
+Release 0.9.4 - 2016/08/29
+--------------------------
+
+* Improvements
+    * Improve error detection of log4cxx config file (`#891 <https://github.com/jubatus/jubatus/issues/891>`_, `#1142 <https://github.com/jubatus/jubatus/issues/1142>`_)
+    * Print DEBUG logs by default (`#947 <https://github.com/jubatus/jubatus/issues/947>`_, `#1143 <https://github.com/jubatus/jubatus/issues/1143>`_)
+    * Support printing logs in UTF-8 (`#1078 <https://github.com/jubatus/jubatus/issues/1078>`_, `#1140 <https://github.com/jubatus/jubatus/issues/1140>`_)
+    * Improve comment in wscript (`#1138 <https://github.com/jubatus/jubatus/issues/1138>`_, `#1139 <https://github.com/jubatus/jubatus/issues/1139>`_)
+
+* Bug fixes
+    * Fix missing locks in mixer (`#1092 <https://github.com/jubatus/jubatus/issues/1092>`_, `#1135 <https://github.com/jubatus/jubatus/issues/1135>`_)
+    * Fix RPM packaging tool to work on RHEL 6.x (`#1137 <https://github.com/jubatus/jubatus/issues/1137>`_)
+
 Release 0.9.3 - 2016/07/25
 --------------------------
 
