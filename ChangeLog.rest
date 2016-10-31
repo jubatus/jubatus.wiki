@@ -1,3 +1,23 @@
+Release 1.0.0 - 2016/10/31
+--------------------------
+
+* New Features
+    * Add image extraction plug-in (`#843 <https://github.com/jubatus/jubatus/issues/843>`_, `#1150 <https://github.com/jubatus/jubatus/issues/1150>`_)
+    * Add configuration validation feature (`#973 <https://github.com/jubatus/jubatus/issues/973>`_, `#1144 <https://github.com/jubatus/jubatus/issues/1144>`_)
+
+* Improvements
+    * clustering: change APIs to accept ID-based datum (`#1155 <https://github.com/jubatus/jubatus/issues/1155>`_)
+    * Update Dockerfile to use Ubuntu 14.04 (`#1146 <https://github.com/jubatus/jubatus/issues/1146>`_)
+    * Improve ``--daemon`` option of server and proxy to detach from console (`#1072 <https://github.com/jubatus/jubatus/issues/1072>`_, `#1148 <https://github.com/jubatus/jubatus/issues/1148>`_)
+    * classifier: models are now compatible in standalone and distributed mode (`#469 <https://github.com/jubatus/jubatus/issues/469>`_, `#1153 <https://github.com/jubatus/jubatus/issues/1153>`_)
+    * Change the default log level to INFO instead of DEBUG (`#1152 <https://github.com/jubatus/jubatus/issues/1152>`_)
+    * Update example configurations (`#1165 <https://github.com/jubatus/jubatus/issues/1165>`_)
+    * Update manpages (`#1167 <https://github.com/jubatus/jubatus/issues/1167>`_)
+    * Update packaging tools (`#1157 <https://github.com/jubatus/jubatus/issues/1157>`_)
+
+* Bug fixes
+    * graph: fix IDs being reused when loading model file to other server instance in standalone mode (`#1149 <https://github.com/jubatus/jubatus/issues/1149>`_, `#1156 <https://github.com/jubatus/jubatus/issues/1156>`_)
+
 Release 0.9.4 - 2016/08/29
 --------------------------
 
