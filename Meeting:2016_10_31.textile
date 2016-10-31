@@ -30,7 +30,8 @@ h3. Issues & Pull-Requests
 * イベントについて
 
 * 次回打ち合わせ予定
-** 2016-10-31 14:00-15:00 @ Telephone Conference
+** 2016-11-07 14:00-15:00 @ Telephone Conference
+** 2016-11-14 スキップ
 
 h3. Discussion
 
