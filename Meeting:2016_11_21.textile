@@ -1,0 +1,35 @@
+h2. Development Team Meeting
+
+* Date & Time: 2016-11-21 14:00-15:00
+* Location: Telephone Conference
+* Attendees: @yukimori, @torash, @TkrUdagawa, @rimms, @ytobe, @kmaehashi
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
+
+* 1.0.1 リリース
+** コードフリーズ: 2016/12/21(水)
+** リリース: 2016/12/26(月)
+
+h3. Status of Action Items from Last Week
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し (前回打合せからの差分)
+** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc
+
+* 今回リリースがターゲットとなっている Issue & Pull-Request
+** "jubatus":https://github.com/jubatus/jubatus/milestones/1.0.1
+** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/1.0.1
+
+* ユーザ対応など
+
+* イベントについて
+
+* 次回打ち合わせ予定
+** 2016-11-28 14:00-15:00 @ Telephone Conference
+
+h3. Discussion
+
+h3. Action Items
