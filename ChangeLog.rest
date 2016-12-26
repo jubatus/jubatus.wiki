@@ -1,3 +1,11 @@
+Release 1.0.1 - 2016/12/26
+--------------------------
+
+* Improvements
+    * Support OpenCV 2.0 in image extraction plugin (`#1168 <https://github.com/jubatus/jubatus/issues/1168>`_, `#1174 <https://github.com/jubatus/jubatus/issues/1174>`_, `#1175 <https://github.com/jubatus/jubatus/issues/1175>`_)
+    * fv_converter plugin loading code moved to Jubatus Core (`#1171 <https://github.com/jubatus/jubatus/issues/1171>`_)
+    * Improve Dockerfile (`#1170 <https://github.com/jubatus/jubatus/issues/1170>`_, `#1172 <https://github.com/jubatus/jubatus/issues/1172>`_, `#1173 <https://github.com/jubatus/jubatus/issues/1173>`_)
+
 Release 1.0.0 - 2016/10/31
 --------------------------
 
