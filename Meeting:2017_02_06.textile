@@ -2,7 +2,7 @@ h2. Development Team Meeting
 
 * Date & Time: 2017-02-06 14:00-15:00
 * Location: Telephone Conference
-* Attendees: @yukimori, @torash, @TkrUdagawa, @shiodat, @imaimai1125, @rimms, @ytobe
+* Attendees: @yukimori, @torash, @TkrUdagawa, @shiodat, @imaimai1125, @rimms, @kmaehashi, @ytobe
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
 
