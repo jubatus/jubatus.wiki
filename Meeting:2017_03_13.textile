@@ -28,7 +28,7 @@ h3. Issues & Pull-Requests
 * ユーザ対応など
 
 * 次回打ち合わせ予定
-** TBD 2017-03-21 14:00-15:00 @ Telephone Conference
+** 2017-03-21 14:00-15:00 @ Telephone Conference
 
 h3. Discussion
 
