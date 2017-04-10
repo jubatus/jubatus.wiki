@@ -1,6 +1,6 @@
 h2. Development Team Meeting
 
-* Date & Time: 2017-04-10 14:00-15:00
+* Date & Time: 2017-04-03 14:00-15:00
 * Location: Telephone Conference
 * Attendees: @yukimori, @torash, @TkrUdagawa, @shiodat, @imaimai1125, @rimms, @kmaehashi, @ytobe
 
@@ -26,7 +26,7 @@ h3. Issues & Pull-Requests
 * ユーザ対応など
 
 * 次回打ち合わせ予定
-** 2017-04-17 14:00-15:00 @ Telephone Conference
+** 2017-04-10 14:00-15:00 @ Telephone Conference
 
 h3. Discussion
 
