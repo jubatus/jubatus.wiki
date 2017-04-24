@@ -1,3 +1,17 @@
+Release 1.0.3 - 2017/04/24
+--------------------------
+
+* Changes to Supported Systems
+    * Deprecate Ubuntu 12.04 LTS support (`#1189 <https://github.com/jubatus/jubatus/issues/1189>`_)
+
+* Improvements
+    * Validate save/load RPC arguments (`#1188 <https://github.com/jubatus/jubatus/issues/1188>`_, `#1192 <https://github.com/jubatus/jubatus/issues/1192>`_)
+    * Model files generated in earlier versions of Jubatus can now be loaded (`#1179 <https://github.com/jubatus/jubatus/issues/1179>`_, `#1187 <https://github.com/jubatus/jubatus/issues/1187>`_)
+    * Improve packaging process (`#1185 <https://github.com/jubatus/jubatus/issues/1185>`_, `#1186 <https://github.com/jubatus/jubatus/issues/1186>`_)
+
+* Bug fixes
+    * classifier/regression: fix performance regression in standalone mode (`#1190 <https://github.com/jubatus/jubatus/issues/1190>`_, `#1193 <https://github.com/jubatus/jubatus/issues/1193>`_)
+
 Release 1.0.2 - 2017/02/27
 --------------------------
 
