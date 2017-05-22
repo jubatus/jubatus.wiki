@@ -16,9 +16,6 @@ h3. Announcements
 
 h3. Issues & Pull-Requests
 
-* 年度計画
-
-
 * 毎週の棚卸し (前回打合せからの差分)
 ** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc+updated%3A%3E=2017-05-15
 
