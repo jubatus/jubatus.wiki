@@ -1,8 +1,8 @@
 h2. Development Team Meeting
 
 * Date & Time: 2017-07-31 13:00-14:00
-* Location: Telephone Conference
-* Attendees: @yukimori, @torash, @TkrUdagawa, @shiodat, @imaimai1125, @rimms, @kmaehashi, @ytobe
+* Location: NTT Office
+* Attendees: @yu2yamada, @TkrUdagawa, @rimms, @kmaehashi
 
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
 
@@ -27,6 +27,7 @@ h3. Issues & Pull-Requests
 
 * 次回打ち合わせ予定
 ** 2017-08-07 14:00-15:00 @ Telephone Conference
+** 2017-08-14 はスキップ
 
 h3. Discussion
 
