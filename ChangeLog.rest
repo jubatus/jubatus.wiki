@@ -570,50 +570,49 @@ Release 0.4.5 - 2013/07/22
 * Bugfix
     * Implement graceful exit  (`#317 <https://github.com/jubatus/jubatus/issues/317>`_, `#411 <https://github.com/jubatus/jubatus/issues/411>`_, `#419 <https://github.com/jubatus/jubatus/issues/419>`_)
     * Fix mix interval_{sec,count} added by 1 (`#340 <https://github.com/jubatus/jubatus/issues/340>`_)
-1    * Fix get_status returns uninitialized values issue (`#377 <https://github.com/jubatus/jubatus/issues/377>`_, `#406 <https://github.com/jubatus/jubatus/issues/406>`_)
-00    * Generate random vectors in make_random. fixes (`#398 <https://github.com/jubatus/jubatus/issues/398>`_, `#401 <https://github.com/jubatus/jubatus/issues/401>`_)
-     * Fix insufficient -l flags in jubatus.pc (`#403 <https://github.com/jubatus/jubatus/issues/403>`_)
-31    * Fix linear_mixer.ticktime returns not integer  (`#418 <https://github.com/jubatus/jubatus/issues/418>`_)
-0    * `#394 <https://github.com/jubatus/jubatus/issues/394>`_
-9
+    * Fix get_status returns uninitialized values issue (`#377 <https://github.com/jubatus/jubatus/issues/377>`_, `#406 <https://github.com/jubatus/jubatus/issues/406>`_)
+    * Generate random vectors in make_random. fixes (`#398 <https://github.com/jubatus/jubatus/issues/398>`_, `#401 <https://github.com/jubatus/jubatus/issues/401>`_)
+    * Fix insufficient -l flags in jubatus.pc (`#403 <https://github.com/jubatus/jubatus/issues/403>`_)
+    * Fix linear_mixer.ticktime returns not integer  (`#418 <https://github.com/jubatus/jubatus/issues/418>`_)
+    * `#394 <https://github.com/jubatus/jubatus/issues/394>`_
 
-9 Release 0.4.4 - 2013/06/21
- 1--------------------------
-0
+
+Release 0.4.4 - 2013/06/21
+--------------------------
+
 * Improvements
     * Refactor (`#323 <https://github.com/jubatus/jubatus/issues/323>`_, `#332 <https://github.com/jubatus/jubatus/issues/332>`_, `#367 <https://github.com/jubatus/jubatus/issues/367>`_)
-0    * Make juba.*keeper to allow 30 seconds or over as timeout time (`#330 <https://github.com/jubatus/jubatus/issues/330>`_)
- 3    * New jenerator (`#373 <https://github.com/jubatus/jubatus/issues/373>`_)
-10    * Add CONTRIBUTING.md (`#376 <https://github.com/jubatus/jubatus/issues/376>`_, `#387 <https://github.com/jubatus/jubatus/issues/387>`_)
-99     * `#188 <https://github.com/jubatus/jubatus/issues/188>`_, `#322 <https://github.com/jubatus/jubatus/issues/322>`_, `#333 <https://github.com/jubatus/jubatus/issues/333>`_, `#354 <https://github.com/jubatus/jubatus/issues/354>`_, `#390 <https://github.com/jubatus/jubatus/issues/390>`_
+    * Make juba.*keeper to allow 30 seconds or over as timeout time (`#330 <https://github.com/jubatus/jubatus/issues/330>`_)
+    * New jenerator (`#373 <https://github.com/jubatus/jubatus/issues/373>`_)
+    * Add CONTRIBUTING.md (`#376 <https://github.com/jubatus/jubatus/issues/376>`_, `#387 <https://github.com/jubatus/jubatus/issues/387>`_)
+    * `#188 <https://github.com/jubatus/jubatus/issues/188>`_, `#322 <https://github.com/jubatus/jubatus/issues/322>`_, `#333 <https://github.com/jubatus/jubatus/issues/333>`_, `#354 <https://github.com/jubatus/jubatus/issues/354>`_, `#390 <https://github.com/jubatus/jubatus/issues/390>`_
 
-   * Bugfix
-0      * Fix jubavisor to detect child process' exec failure (`#215 <https://github.com/jubatus/jubatus/issues/215>`_, `#362 <https://github.com/jubatus/jubatus/issues/362>`_)
-       * Eliminate deadlock (`#329 <https://github.com/jubatus/jubatus/issues/329>`_, `#331 <https://github.com/jubatus/jubatus/issues/331>`_, `#375 <https://github.com/jubatus/jubatus/issues/375>`_)
-0     * Fix jubactl's save and load (`#342 <https://github.com/jubatus/jubatus/issues/342>`_, `#383 <https://github.com/jubatus/jubatus/issues/383>`_, `#384 <https://github.com/jubatus/jubatus/issues/384>`_)
- 6    * Fix jubactl's segfault when using -N option (`#363 <https://github.com/jubatus/jubatus/issues/363>`_, `#388 <https://github.com/jubatus/jubatus/issues/388>`_)
-4205     * `#315 <https://github.com/jubatus/jubatus/issues/315>`_, `#319 <https://github.com/jubatus/jubatus/issues/319>`_, `#320 <https://github.com/jubatus/jubatus/issues/320>`_, `#327 <https://github.com/jubatus/jubatus/issues/327>`_, `#348 <https://github.com/jubatus/jubatus/issues/348>`_, `#358 <https://github.com/jubatus/jubatus/issues/358>`_, `#381 <https://github.com/jubatus/jubatus/issues/381>`_, `#385 <https://github.com/jubatus/jubatus/issues/385>`_, `#386 <https://github.com/jubatus/jubatus/issues/386>`_
+* Bugfix
+    * Fix jubavisor to detect child process' exec failure (`#215 <https://github.com/jubatus/jubatus/issues/215>`_, `#362 <https://github.com/jubatus/jubatus/issues/362>`_)
+    * Eliminate deadlock (`#329 <https://github.com/jubatus/jubatus/issues/329>`_, `#331 <https://github.com/jubatus/jubatus/issues/331>`_, `#375 <https://github.com/jubatus/jubatus/issues/375>`_)
+    * Fix jubactl's save and load (`#342 <https://github.com/jubatus/jubatus/issues/342>`_, `#383 <https://github.com/jubatus/jubatus/issues/383>`_, `#384 <https://github.com/jubatus/jubatus/issues/384>`_)
+    * Fix jubactl's segfault when using -N option (`#363 <https://github.com/jubatus/jubatus/issues/363>`_, `#388 <https://github.com/jubatus/jubatus/issues/388>`_)
+    * `#315 <https://github.com/jubatus/jubatus/issues/315>`_, `#319 <https://github.com/jubatus/jubatus/issues/319>`_, `#320 <https://github.com/jubatus/jubatus/issues/320>`_, `#327 <https://github.com/jubatus/jubatus/issues/327>`_, `#348 <https://github.com/jubatus/jubatus/issues/348>`_, `#358 <https://github.com/jubatus/jubatus/issues/358>`_, `#381 <https://github.com/jubatus/jubatus/issues/381>`_, `#385 <https://github.com/jubatus/jubatus/issues/385>`_, `#386 <https://github.com/jubatus/jubatus/issues/386>`_
 
 Release 0.4.3 - 2013/04/19
- --------------------------
+--------------------------
 
- 0 -* Improvements
--:    * Support Python 2.4 for building (`#296 <https://github.com/jubatus/jubatus/issues/296>`_)
--    * Code generator 'jenerator' supports Ruby and Python Client
--:-    * Divide server into ML module and RPC server (`#264 <https://github.com/jubatus/jubatus/issues/264>`_, `#311 <https://github.com/jubatus/jubatus/issues/311>`_)
-- -    * Fixed Naming rule on some machine learning algorithms (`#257 <https://github.com/jubatus/jubatus/issues/257>`_, `#299 <https://github.com/jubatus/jubatus/issues/299>`_)
--:--:    * `#95 <https://github.com/jubatus/jubatus/issues/95>`_, `#249 <https://github.com/jubatus/jubatus/issues/249>`_, `#290 <https://github.com/jubatus/jubatus/issues/290>`_, `#293 <https://github.com/jubatus/jubatus/issues/293>`_, `#303 <https://github.com/jubatus/jubatus/issues/303>`_, `#304 <https://github.com/jubatus/jubatus/issues/304>`_, `#307 <https://github.com/jubatus/jubatus/issues/307>`_, `#312 <https://github.com/jubatus/jubatus/issues/312>`_, `#313 <https://github.com/jubatus/jubatus/issues/313>`_, `#314 <https://github.com/jubatus/jubatus/issues/314>`_, `#318 <https://github.com/jubatus/jubatus/issues/318>`_
--
+* Improvements
+    * Support Python 2.4 for building (`#296 <https://github.com/jubatus/jubatus/issues/296>`_)
+    * Code generator 'jenerator' supports Ruby and Python Client
+    * Divide server into ML module and RPC server (`#264 <https://github.com/jubatus/jubatus/issues/264>`_, `#311 <https://github.com/jubatus/jubatus/issues/311>`_)
+    * Fixed Naming rule on some machine learning algorithms (`#257 <https://github.com/jubatus/jubatus/issues/257>`_, `#299 <https://github.com/jubatus/jubatus/issues/299>`_)
+    * `#95 <https://github.com/jubatus/jubatus/issues/95>`_, `#249 <https://github.com/jubatus/jubatus/issues/249>`_, `#290 <https://github.com/jubatus/jubatus/issues/290>`_, `#293 <https://github.com/jubatus/jubatus/issues/293>`_, `#303 <https://github.com/jubatus/jubatus/issues/303>`_, `#304 <https://github.com/jubatus/jubatus/issues/304>`_, `#307 <https://github.com/jubatus/jubatus/issues/307>`_, `#312 <https://github.com/jubatus/jubatus/issues/312>`_, `#313 <https://github.com/jubatus/jubatus/issues/313>`_, `#314 <https://github.com/jubatus/jubatus/issues/314>`_, `#318 <https://github.com/jubatus/jubatus/issues/318>`_
+
 * Bugfix
--     * anomaly: doesn't use weight_manager in fv_converter (`#309 <https://github.com/jubatus/jubatus/issues/309>`_)
---    * classifier: PA2 doesn't use config (`#302 <https://github.com/jubatus/jubatus/issues/302>`_)
-:-    * `#301 <https://github.com/jubatus/jubatus/issues/301>`_
--
+    * anomaly: doesn't use weight_manager in fv_converter (`#309 <https://github.com/jubatus/jubatus/issues/309>`_)
+    * classifier: PA2 doesn't use config (`#302 <https://github.com/jubatus/jubatus/issues/302>`_)
+    * `#301 <https://github.com/jubatus/jubatus/issues/301>`_
 
-:-- 6Release 0.4.2 - 2013/03/15
-4--------------------------
 
-205
+Release 0.4.2 - 2013/03/15
+--------------------------
+
 * Improvements
     * Feature extraction configration supports exception rules (`#253 <https://github.com/jubatus/jubatus/issues/253>`_)
     * Add 'clear' method for classifier, regression and stat (`#200 <https://github.com/jubatus/jubatus/issues/200>`_, `#279 <https://github.com/jubatus/jubatus/issues/279>`_)
