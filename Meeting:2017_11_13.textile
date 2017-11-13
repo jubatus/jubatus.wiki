@@ -23,7 +23,7 @@ h3. Issues & Pull-Requests
 ** "jubatus":https://github.com/jubatus/jubatus/milestones/1.0.7
 ** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/1.0.7
 ** "jubakit":https://github.com/jubatus/jubakit/milestones/0.5.3
-** "jubatus-installer": https://github.com/jubatus/jubatus-installer/milestones/1.0.7
+** "jubatus-installer":https://github.com/jubatus/jubatus-installer/milestones/1.0.7
 
 * ユーザ対応など
 
