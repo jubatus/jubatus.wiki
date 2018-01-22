@@ -21,7 +21,7 @@ h3. Issues & Pull-Requests
 * 今回リリースがターゲットとなっている Issue & Pull-Request
 ** "jubatus":https://github.com/jubatus/jubatus/milestones/1.0.8
 ** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/1.0.8
-** "jubakit":https://github.com/jubatus/jubakit/milestones/0.5.8
+** "jubakit":https://github.com/jubatus/jubakit/milestones/0.5.4
 ** "jubatus-installer":https://github.com/jubatus/jubatus-installer/milestones/1.0.8
 
 * ユーザ対応など
