@@ -1,0 +1,34 @@
+h2. Development Team Meeting
+
+* Date & Time: 2018-02-26 14:00-15:00
+* Location: Telephone Conference
+* Attendees: @TkrUdagawa, @torash, @shiodat, @sakuraikaito, @rimms
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
+
+* 1.0.8 or 1.1.0 リリース
+** コードフリーズ: 2018/02/22(木)
+** リリース: 2018/02/26(月)
+
+h3. Status of Action Items from Last Week
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し (前回打合せからの差分)
+** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc+updated%3A%3E=2018-02-19
+* 今回リリースがターゲットとなっている Issue & Pull-Request
+** "jubatus":https://github.com/jubatus/jubatus/milestones/1.0.8
+** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/1.0.8
+** "jubakit":https://github.com/jubatus/jubakit/milestones/0.5.4
+** "jubatus-installer":https://github.com/jubatus/jubatus-installer/milestones/1.0.8
+
+* ユーザ対応など
+
+* 次回打ち合わせ予定
+** 2018-03-05 14:00-15:00 @ Telephone Conference
+
+h3. Discussion
+
+h3. Action Item
