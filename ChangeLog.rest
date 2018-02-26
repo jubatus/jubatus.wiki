@@ -385,24 +385,23 @@ Release 0.6.2 - 2014/08/25
 * Improvements
     * Reload logging configuration on SIGHUP (`#838 <https://github.com/jubatus/jubatus/issues/838>`_, `#861 <https://github.com/jubatus/jubatus/issues/861>`_)
     * Display plugin version when loaded (`#740 <https://github.com/jubatus/jubatus/issues/740>`_, `#865 <https://github.com/jubatus/jubatus/issues/865>`_)
-100 31414  100    * Register itself as active after server is started (`#854 <https://github.com/jubatus/jubatus/issues/854>`_, `#863 <https://github.com/jubatus/jubatus/issues/863>`_)
- 31414      * Push mixers now excludes himself from MIX peer candidates (`#842 <https://github.com/jubatus/jubatus/issues/842>`_, `#860 <https://github.com/jubatus/jubatus/issues/860>`_)
- * Bug fixes
- 0       * anomaly: Fix add requets returing error when using light_lof (`#849 <https://github.com/jubatus/jubatus/issues/849>`_, `#853 <https://github.com/jubatus/jubatus/issues/853>`_)
-  0      * Fix proxies does not work with push_mixer (`#803 <https://github.com/jubatus/jubatus/issues/803>`_)
- 132k      * Do not block update RPC request while acquiring ZooKeeper lock (`#618 <https://github.com/jubatus/jubatus/issues/618>`_, `#862 <https://github.com/jubatus/jubatus/issues/862>`_)
-    0 --:    * Fix IDL errors (`#851 <https://github.com/jubatus/jubatus/issues/851>`_, `#858 <https://github.com/jubatus/jubatus/issues/858>`_, `#859 <https://github.com/jubatus/jubatus/issues/859>`_)
--    * Remove unused core_headers reference (`#811 <https://github.com/jubatus/jubatus/issues/811>`_, `#848 <https://github.com/jubatus/jubatus/issues/848>`_)
--:
---Release 0.6.1 - 2014/07/22
- ---------------------------
--
-:-* Improvements
--:--    * Support for OS X Mavericks (`#833 <https://github.com/jubatus/jubatus/issues/833>`_)
- --:-    * Add sanity check configure option (`#835 <https://github.com/jubatus/jubatus/issues/835>`_)
--:--     * Fix linear_mixer to use interconnect_timeout (`#720 <https://github.com/jubatus/jubatus/issues/720>`_)
- 132    * Add ABI version number to object file (`#812 <https://github.com/jubatus/jubatus/issues/812>`_)
-k
+    * Register itself as active after server is started (`#854 <https://github.com/jubatus/jubatus/issues/854>`_, `#863 <https://github.com/jubatus/jubatus/issues/863>`_)
+    * Push mixers now excludes himself from MIX peer candidates (`#842 <https://github.com/jubatus/jubatus/issues/842>`_, `#860 <https://github.com/jubatus/jubatus/issues/860>`_)
+* Bug fixes
+    * anomaly: Fix add requets returing error when using light_lof (`#849 <https://github.com/jubatus/jubatus/issues/849>`_, `#853 <https://github.com/jubatus/jubatus/issues/853>`_)
+    * Fix proxies does not work with push_mixer (`#803 <https://github.com/jubatus/jubatus/issues/803>`_)
+    * Do not block update RPC request while acquiring ZooKeeper lock (`#618 <https://github.com/jubatus/jubatus/issues/618>`_, `#862 <https://github.com/jubatus/jubatus/issues/862>`_)
+    * Fix IDL errors (`#851 <https://github.com/jubatus/jubatus/issues/851>`_, `#858 <https://github.com/jubatus/jubatus/issues/858>`_, `#859 <https://github.com/jubatus/jubatus/issues/859>`_)
+    * Remove unused core_headers reference (`#811 <https://github.com/jubatus/jubatus/issues/811>`_, `#848 <https://github.com/jubatus/jubatus/issues/848>`_)
+
+Release 0.6.1 - 2014/07/22
+--------------------------
+
+* Improvements
+    * Support for OS X Mavericks (`#833 <https://github.com/jubatus/jubatus/issues/833>`_)
+    * Add sanity check configure option (`#835 <https://github.com/jubatus/jubatus/issues/835>`_)
+    * Fix linear_mixer to use interconnect_timeout (`#720 <https://github.com/jubatus/jubatus/issues/720>`_)
+    * Add ABI version number to object file (`#812 <https://github.com/jubatus/jubatus/issues/812>`_)
     * `#825 <https://github.com/jubatus/jubatus/issues/825>`_, `#832 <https://github.com/jubatus/jubatus/issues/832>`_, `#847 <https://github.com/jubatus/jubatus/issues/847>`_
 * Bug fixes
     * Fix timed-out connection instances are left in the pool (`#836 <https://github.com/jubatus/jubatus/issues/836>`_, `#837 <https://github.com/jubatus/jubatus/issues/837>`_)
