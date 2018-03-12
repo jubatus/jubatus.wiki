@@ -7,8 +7,8 @@ h2. Development Team Meeting
 h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
 
 * 1.0.9 or 1.1.0 リリース
-** コードフリーズ: 2018/04/26(木)
-** リリース: 2018/04/30(月)
+** コードフリーズ: 2018/04/19(木)
+** リリース: 2018/04/23(月)
 
 h3. Status of Action Items from Last Week
 
