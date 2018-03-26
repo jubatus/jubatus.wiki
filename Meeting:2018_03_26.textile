@@ -32,3 +32,5 @@ h3. Issues & Pull-Requests
 h3. Discussion
 
 h3. Action Item
+
+* maven, yum, deb リポジトリについて
