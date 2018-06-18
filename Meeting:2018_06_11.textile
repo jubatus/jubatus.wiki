@@ -1,6 +1,6 @@
 h2. Development Team Meeting
 
-* Date & Time: 2018-05-28 14:00-15:00
+* Date & Time: 2018-06-11 14:00-15:00
 * Location: Telephone Conference
 * Attendees: @torash, @udagawa, @sakuraikaito, @rimms
 
