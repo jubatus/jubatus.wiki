@@ -1,0 +1,35 @@
+h2. Development Team Meeting
+
+* Date & Time: 2018-10-01 14:00-15:00
+* Location: Telephone Conference
+* Attendees: @shiodat, @trash, @rimms, @sakuraikaito
+
+h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
+
+* 1.1.1
+** コードフリーズ: 2018/10/25(木)
+** リリース: 2018/10/29(月)
+
+h3. Status of Action Items from Last Week
+
+h3. Announcements
+
+h3. Issues & Pull-Requests
+
+* 毎週の棚卸し (前回打合せからの差分)
+** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc+updated%3A%3E=2018-09-18
+
+* リリースがターゲットとなっている Issue & Pull-Request
+** "jubatus":https://github.com/jubatus/jubatus/milestones/1.1.1
+** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/1.1.1
+** "jubatus-java-client":https://github.com/jubatus/jubatus-java-client/milestones/1.1.1
+** "jubatus-ruby-client":https://github.com/jubatus/jubatus-ruby-client/milestones/1.1.1
+
+* ユーザ対応など
+
+* 次回打ち合わせ予定
+** 2018-10-08 14:00-15:00 @ Telephone Conference
+
+h3. Discussion
+
+h3. Action Item
