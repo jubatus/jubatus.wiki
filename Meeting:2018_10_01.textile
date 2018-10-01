@@ -22,6 +22,9 @@ h3. Issues & Pull-Requests
 * リリースがターゲットとなっている Issue & Pull-Request
 ** "jubatus":https://github.com/jubatus/jubatus/milestones/1.1.1
 ** "jubatus_core":https://github.com/jubatus/jubatus_core/milestones/1.1.1
+** "jubakit":https://github.com/jubatus/jubakit/milestone/18
+** "website":https://github.com/jubatus/website/milestone/44
+** "embedded-jubatus-python":https://github.com/jubatus/embedded-jubatus-python/milestone/11
 ** "jubatus-java-client":https://github.com/jubatus/jubatus-java-client/milestones/1.1.1
 ** "jubatus-ruby-client":https://github.com/jubatus/jubatus-ruby-client/milestones/1.1.1
 
