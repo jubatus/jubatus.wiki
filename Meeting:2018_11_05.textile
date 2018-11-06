@@ -32,7 +32,7 @@ h3. Issues & Pull-Requests
 * ユーザ対応など
 
 * 次回打ち合わせ予定
-** 2018-11-12 14:00-15:00 @ Telephone Conference
+** 2018-11-13 17:00-18:00 @ Telephone Conference
 
 h3. Discussion
 
