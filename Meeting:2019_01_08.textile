@@ -33,7 +33,7 @@ h3. Issues & Pull-Requests
 
 * 次回打ち合わせ予定
 
-** 未定
+** 2019/01/15(火) 16:00
 
 h3. Discussion
 
