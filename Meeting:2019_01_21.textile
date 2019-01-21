@@ -32,7 +32,6 @@ h3. Issues & Pull-Requests
 * ユーザ対応など
 
 * 次回打ち合わせ予定
-
 ** 2019/01/28(月) 14:00
 
 h3. Discussion
