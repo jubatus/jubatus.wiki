@@ -19,7 +19,7 @@ h3. Issues & Pull-Requests
 * 毎週の棚卸し (前回打合せからの差分)
 ** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc+updated%3A%3E=2019-05-13
 
-* "staleの棚卸し":https://github.com/issues?q=user:jubatus+label:stale"
+* "staleの棚卸し":https://github.com/issues?q=user:jubatus+label:stale
 
 * リリースがターゲットとなっている Issue & Pull-Request
 ** "jubatus":https://github.com/jubatus/jubatus/milestones/1.1.2
