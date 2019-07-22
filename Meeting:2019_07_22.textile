@@ -17,7 +17,7 @@ h3. Announcements
 h3. Issues & Pull-Requests
 
 * 毎週の棚卸し (前回打合せからの差分)
-** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc+updated%3A%3E=2019-07-03
+** "Issue & Pull-Request":https://github.com/issues?q=user:jubatus+sort:updated-desc+updated%3A%3E=2019-07-10
 
 * "staleの棚卸し":https://github.com/issues?q=user:jubatus+label:stale
 
@@ -34,7 +34,7 @@ h3. Issues & Pull-Requests
 * ユーザ対応など
 
 * 次回打ち合わせ予定
-** 2019/07/22(月) 14:00-15:00
+** 2019/07/30(火) 15:00-16:00
 
 h3. Discussion
 
