@@ -8,7 +8,7 @@ h3. Release Schedule ("Milestone":https://github.com/jubatus/jubatus/milestones)
 
 * 1.1.2
 ** コードフリーズ: 2019/07/29(月)
-** リリース: 2019/07/31(水)
+** リリース: 2019/07/30(火)
 
 h3. Status of Action Items from Last Week
 
